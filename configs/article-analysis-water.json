@@ -1,0 +1,69 @@
+{
+  "mode": "commissioning",
+  "reference_image": "../runs/article-smoke/water/phantom_dose.mhd",
+  "analysis_roi_mm": [
+    [
+      -20,
+      -20,
+      8.0195
+    ],
+    [
+      20,
+      20,
+      48.0195
+    ]
+  ],
+  "fields": [
+    {
+      "name": "egs_water",
+      "dose": "../runs/article-smoke/water/phantom_dose.mhd"
+    }
+  ],
+  "beam_samples": [
+    {
+      "name": "axis",
+      "origin_mm": [
+        0,
+        0,
+        8.0195
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "u_direction": [
+        1,
+        0,
+        0
+      ],
+      "depth_range_mm": [
+        0.625,
+        39.375
+      ],
+      "depth_step_mm": 1.25,
+      "sampling_step_mm": 0.625,
+      "pdd_roi": {
+        "shape": "disk",
+        "radius_mm": 2
+      },
+      "profile_depths_mm": [
+        5,
+        15,
+        25,
+        35
+      ],
+      "profile_range_mm": [
+        -15,
+        15
+      ],
+      "profile_band_mm": 1.25
+    }
+  ],
+  "export_dose_maps": [
+    "egs_water"
+  ],
+  "export_details": [
+    "egs_water"
+  ]
+}

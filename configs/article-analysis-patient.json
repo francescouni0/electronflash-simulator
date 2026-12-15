@@ -1,0 +1,50 @@
+{
+  "mode": "article",
+  "reference_image": "PRIVATE_DATA_ROOT/ct.nii.gz",
+  "reference_dose": {
+    "path": "PRIVATE_DATA_ROOT/reference_RTDOSE.dcm",
+    "format": "rtdose"
+  },
+  "structures": {
+    "Body": "PRIVATE_DATA_ROOT/body.nii.gz",
+    "PTV": "PRIVATE_DATA_ROOT/ptv.nii.gz",
+    "optic_nerve": {
+      "path": "PRIVATE_DATA_ROOT/optic_nerve.nii.gz",
+      "organ_type": "optic_nerve"
+    }
+  },
+  "analysis_roi_mm": [
+    [
+      -100,
+      -100,
+      -100
+    ],
+    [
+      100,
+      100,
+      100
+    ]
+  ],
+  "prescription_Gy": 27,
+  "irradiation_duration_s": null,
+  "fields": [
+    {
+      "name": "field_a",
+      "dose": "PRIVATE_DATA_ROOT/field_a/ct_dose.mhd"
+    },
+    {
+      "name": "field_b",
+      "dose": "PRIVATE_DATA_ROOT/field_b/ct_dose.mhd"
+    }
+  ],
+  "export_details": [
+    "reference",
+    "field_a",
+    "field_b",
+    "pair_field_a_field_b_50_50"
+  ],
+  "export_dose_maps": [
+    "pair_field_a_field_b_50_50"
+  ],
+  "beam_samples": []
+}

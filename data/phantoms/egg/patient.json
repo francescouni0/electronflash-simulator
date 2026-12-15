@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "case": "egg",
+  "ct": "ct.nii.gz",
+  "dicom_directory": "dicom/ct",
+  "ct_series_id": "1.2.826.0.1.3680043.8.498.73990859845850131845050727746312922212",
+  "frame_of_reference_uid": "1.2.826.0.1.3680043.8.498.56029045752850870157510887160224330355",
+  "structures": "structures/structures.json",
+  "rtstruct": "dicom/structures.dcm",
+  "body_mask": "structures/001_BODY.nii.gz",
+  "target_mask": "structures/004_Embryo_EDD6.nii.gz",
+  "default_body": "BODY",
+  "default_target": "Embryo EDD6",
+  "slices": 129,
+  "anonymization": "Whitelisted DICOM fields, research identifier, regenerated linked UIDs; volume and masks retain only physical geometry/pixels",
+  "provenance": "Research egg phantom prepared from the user-uploaded egg/ DICOM series and RTSTRUCT; original upload retained locally",
+  "target_kind": "egg phantom",
+  "material_note": "Generic CT density/tissue mapping is provisional for egg tissues and shell; contours are not material overrides"
+}

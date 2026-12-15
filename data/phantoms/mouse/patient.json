@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "case": "Mouse cortical and tumor ROIs",
+  "ct": "ct.nii.gz",
+  "structures": "structures/structures.json",
+  "body_mask": "structures/001_BODY.nii.gz",
+  "target_mask": "structures/003_Tumore.nii.gz",
+  "default_body": "BODY",
+  "default_target": "Tumore",
+  "ct_instance_interval": [
+    1262,
+    1943
+  ],
+  "body_status": "automatic draft; inspect Body overlay before transport",
+  "ct_material_calibration": "No mouse scanner calibration supplied; existing mapping remains provisional"
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "model": "a*netOD + b*netOD**n",
+  "coefficients": {
+    "a": 29.31498361,
+    "b": 110.36071005,
+    "n": 3.10849762,
+    "max_dose_gy": 40
+  },
+  "provenance": "Coefficients from original GAF notebook; not independently refitted",
+  "film_type": "EBT-XD"
+}

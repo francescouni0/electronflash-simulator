@@ -1,0 +1,25 @@
+{
+  "kind": "experimental FlashDiamond PDD",
+  "energy_MeV": 9,
+  "source": "EGS/SPETTRI/CPFR ELECTRONFLASH 2024 FINALE.xlsx",
+  "sheet": "PDD9MeV",
+  "columns": [
+    "A: stored scan depth (mm); add 3 mm for physical depth",
+    "C: relative reading"
+  ],
+  "archived_export": "runs/saved-model-comparison/flashdiamond-PDD9MeV.csv",
+  "archived_export_sha256": "56a28c164b1146de4bb1b8fb9ccbe338fc4ab4a5017c6becb3de734cc4f899f7",
+  "comparison_applicator_mm": 100,
+  "applicator_provenance": "100 mm selected by user; workbook PDD sheet does not state the applicator",
+  "transport_reference": false,
+  "notes": "Saved legacy reference; measurement, not native EGS simulated dose.",
+  "depth_calibration": {
+    "offset_mm": 3.0,
+    "applied_to_csv": true,
+    "equation": "physical_depth_mm = stored_scan_depth_mm + 3.0",
+    "origin": "User-confirmed on 2026-11-02: the scanner zero is at 3 mm physical depth",
+    "estimation": "Supplied measurement correction; not fitted to simulation",
+    "raw_csv": "data/reference/flashdiamond-PDD9MeV-raw.csv",
+    "raw_csv_sha256": "0af7de77fae94f598b247937dd2c99ee8125b8cd7c7003389e03a3ef662233c6"
+  }
+}

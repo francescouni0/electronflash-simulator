@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+# Start the electronFLASH desktop app (Linux and macOS).
+set -e
+
+fail() { printf '%s\n' "$*" >&2; exit 1; }
+
+# Follow symlinks such as ~/.local/bin/efsim without GNU readlink -f.
+efsim_source="${BASH_SOURCE[0]}"
+while [ -L "$efsim_source" ]; do
+    efsim_link="$(readlink "$efsim_source")"
+    case "$efsim_link" in
+        /*) efsim_source="$efsim_link" ;;
+        *) efsim_source="$(dirname -- "$efsim_source")/$efsim_link" ;;
+    esac
+done
+efsim_repo="$(cd -- "$(dirname -- "$efsim_source")/.." && pwd -P)"
+
+case "$(uname -s)" in
+    Linux) efsim_os=linux ;;
+    Darwin) efsim_os=macos ;;
+    *) fail "Unsupported system $(uname -s)." ;;
+esac
+# shellcheck source-path=SCRIPTDIR source=install/linux.sh
+. "$efsim_repo/scripts/install/$efsim_os.sh"
+
+efsim_env=""
+for efsim_candidate in "$efsim_repo/.venv/efsim" "$efsim_repo/.venv/native-jobs" \
+        "$HOME/TPS/opengate_env" "$HOME/gate/opengate_env"; do
+    if [ -f "$efsim_candidate/bin/activate" ] && [ -x "$efsim_candidate/bin/python" ]; then
+        efsim_env="$efsim_candidate"
+        break
+    fi
+done
+[ -n "$efsim_env" ] || fail "OpenGATE environment missing. Run: bash $efsim_repo/scripts/install.sh"
+
+# shellcheck disable=SC1091
+source "$efsim_env/bin/activate"
+export PYTHONPATH="$efsim_repo/src${PYTHONPATH:+:$PYTHONPATH}"
+efsim_os_environment
+exec "$efsim_env/bin/python" -m minibeam.gui --repo "$efsim_repo" "$@"

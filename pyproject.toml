@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "electronflash-simulator"
+version = "0.4.0"
+description = "electronFLASH Simulator: OpenGATE beam simulations and dosimetry analysis"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "scipy>=1.12,<2", "matplotlib>=3.8,<4", "SimpleITK>=2.3,<3", "tifffile>=2024.1", "uproot>=5,<6", "pydicom>=2.4,<4", "psutil>=5.9,<8; sys_platform == 'darwin'"]
+
+[project.optional-dependencies]
+simulation = ["opengate @ https://github.com/OpenGATE/opengate/archive/2f114462f34d48df2d3847fb6f9334cff3f2668a.zip"]
+notebooks = ["jupyterlab>=4,<5", "ipykernel>=6,<8"]
+article-analysis = ["pydicom>=2.4,<4", "platipy"]
+
+[project.scripts]
+minibeam = "minibeam.cli:main"
+minibeam-gui = "minibeam.gui.app:main"
+efsim-run = "minibeam.cluster:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["minibeam*"]
+
+[tool.setuptools.package-data]
+minibeam = ["resources/*.csv", "simulation/vendor/electron_flash/*.db",
+            "simulation/vendor/electron_flash/*.json", "simulation/vendor/electron_flash/*.md",
+            "simulation/vendor/electron_flash/utils/spectra/*.txt"]

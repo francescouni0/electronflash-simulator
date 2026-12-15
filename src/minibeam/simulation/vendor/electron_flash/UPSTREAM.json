@@ -1,0 +1,26 @@
+{
+  "repository": "https://github.com/OpenGATE/opengate",
+  "revision": "3eef7d60176897a6272d5ee7fb2061b188c3ec53",
+  "geometry_path": "opengate/contrib/linacs/electron_flash/electron_flash.py",
+  "spectrum_path": "opengate/contrib/linacs/electron_flash/utils/spectra/9Mev.txt",
+  "material_path": "opengate/contrib/GateMaterials.db",
+  "modifications": "None; runner adapts source event-count API to OpenGATE 10.0.2.",
+  "files": [
+    {
+      "file": "electron_flash.py",
+      "sha256": "dbd31b39d2fe08129a289993c8c2b83e197c5f14e41aadedd10fd6081f9baf08"
+    },
+    {
+      "file": "utils/spectra/9Mev.txt",
+      "sha256": "e70a90ad1aa2832640fcdcbbab07afadaadb9cd0730a728c455f22f9326c63eb"
+    },
+    {
+      "file": "GateMaterials.db",
+      "sha256": "8626dd42a086fc99867d27ae76397f600406d05fbdcb57305bf1710fb639f31a"
+    },
+    {
+      "file": "LICENSE.md",
+      "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+    }
+  ]
+}

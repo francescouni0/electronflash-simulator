@@ -1,0 +1,213 @@
+{
+  "run_folder": "runs/191011WB1e9",
+  "requested_depths_mm": [
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0
+  ],
+  "sampled_depths_mm": [
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0
+  ],
+  "depth_samples": [
+    {
+      "depth_mm": 1.0,
+      "method": "linear interpolation",
+      "label": "Interpolated at 1 mm",
+      "source_indices": [
+        1,
+        2
+      ],
+      "source_centers_mm": [
+        0.75,
+        1.25
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "depth_mm": 2.0,
+      "method": "linear interpolation",
+      "label": "Interpolated at 2 mm",
+      "source_indices": [
+        3,
+        4
+      ],
+      "source_centers_mm": [
+        1.75,
+        2.25
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "depth_mm": 3.0,
+      "method": "linear interpolation",
+      "label": "Interpolated at 3 mm",
+      "source_indices": [
+        5,
+        6
+      ],
+      "source_centers_mm": [
+        2.75,
+        3.25
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "depth_mm": 4.0,
+      "method": "linear interpolation",
+      "label": "Interpolated at 4 mm",
+      "source_indices": [
+        7,
+        8
+      ],
+      "source_centers_mm": [
+        3.75,
+        4.25
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "depth_mm": 5.0,
+      "method": "linear interpolation",
+      "label": "Interpolated at 5 mm",
+      "source_indices": [
+        9,
+        10
+      ],
+      "source_centers_mm": [
+        4.75,
+        5.25
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "depth_mm": 6.0,
+      "method": "linear interpolation",
+      "label": "Interpolated at 6 mm",
+      "source_indices": [
+        11,
+        12
+      ],
+      "source_centers_mm": [
+        5.75,
+        6.25
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "depth_mm": 7.0,
+      "method": "linear interpolation",
+      "label": "Interpolated at 7 mm",
+      "source_indices": [
+        13,
+        14
+      ],
+      "source_centers_mm": [
+        6.75,
+        7.25
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "depth_mm": 8.0,
+      "method": "linear interpolation",
+      "label": "Interpolated at 8 mm",
+      "source_indices": [
+        15,
+        16
+      ],
+      "source_centers_mm": [
+        7.75,
+        8.25
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "slice_index": null,
+  "profile_selection": "linear depth interpolation; exact centres use scored slices",
+  "peak_halfwidth_mm": 0.0,
+  "valley_halfwidth_mm": 0.2,
+  "x_roi_mm": [
+    -25.0,
+    25.0
+  ],
+  "y_roi_mm": [
+    -2.0,
+    2.0
+  ],
+  "depth_roi_mm": [
+    0.0,
+    100.0
+  ],
+  "axis_x_roi_mm": [
+    -0.5,
+    0.5
+  ],
+  "axis_y_roi_mm": [
+    -0.5,
+    0.5
+  ],
+  "coordinates": "x/y from box centre; depth from upstream water face; all mm",
+  "averaging": "physical x/y voxel overlap fractions; no extrapolation",
+  "depth_sampling": "linear interpolation of raw maps; exact slice centres preserved; no extrapolation",
+  "spacing_mm": [
+    0.1,
+    0.1,
+    0.5
+  ],
+  "dose_units": "Gy accumulated over replayed particle records",
+  "requested_depth_mm": 7.0,
+  "sampled_depth_mm": 7.0,
+  "depth_sample": {
+    "depth_mm": 7.0,
+    "method": "linear interpolation",
+    "label": "Interpolated at 7 mm",
+    "source_indices": [
+      13,
+      14
+    ],
+    "source_centers_mm": [
+      6.75,
+      7.25
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "path": "README.md",
+      "bytes": 927,
+      "sha256": "b8ff8c0b99942e856212cd799fee4912df46073fdf85d839eca990e028fb4480"
+    },
+    {
+      "path": "ct.nii.gz",
+      "bytes": 332256142,
+      "sha256": "e5faabf5f61c3c39443023aadc1551a5d3ab384da3b7badbae405959a8d4d3f1"
+    },
+    {
+      "path": "patient.json",
+      "bytes": 521,
+      "sha256": "e8f45f0b1807d6a2b9aeeda6d18f2b040569c5c99e72f71261f3696b5c9fb5f5"
+    },
+    {
+      "path": "structures/001_BODY.nii.gz",
+      "bytes": 716298,
+      "sha256": "d5a86b58f859c7f191e77acb7d832bcd68aa6d1d0cf6d0c0004f72777f968756"
+    },
+    {
+      "path": "structures/002_Aree_corticali.nii.gz",
+      "bytes": 269901,
+      "sha256": "21942ac03edb4384d373c79d972965c7ed4b4de4bf817b22cf1f9c41fb54d3ce"
+    },
+    {
+      "path": "structures/003_Tumore.nii.gz",
+      "bytes": 239952,
+      "sha256": "a674d4f7754fd9d921e7ea6a68a6848f0660d5fa583e7688856fd8c7c85d346f"
+    },
+    {
+      "path": "structures/004_Whole_brain.nii.gz",
+      "bytes": 315887,
+      "sha256": "5c6210ec6ce7b9953131a01bbf4dd01c1871c7c26b6bc2f4f939acafa4bf5b1a"
+    },
+    {
+      "path": "structures/source/003_Tumore_original.nii.gz",
+      "bytes": 239986,
+      "sha256": "b48de8b71a5c9219e2c8845f21656f3580df976b1c715dd8f69dae98e3a6f878"
+    },
+    {
+      "path": "structures/structures.json",
+      "bytes": 143902,
+      "sha256": "b312f9692730b4a9b973989ace09aa10e2007f91117a93101be3ed11dabb3d26"
+    }
+  ]
+}

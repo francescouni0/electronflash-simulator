@@ -1,0 +1,83 @@
+{
+  "mode": "experimental",
+  "reference_image": "PRIVATE_DATA_ROOT/ct.nii.gz",
+  "structures": {
+    "Body": "PRIVATE_DATA_ROOT/body.nii.gz",
+    "PTV": "PRIVATE_DATA_ROOT/ptv.nii.gz",
+    "optic_nerve": {
+      "path": "PRIVATE_DATA_ROOT/optic_nerve.nii.gz",
+      "organ_type": "optic_nerve"
+    }
+  },
+  "analysis_roi_mm": [
+    [
+      -100,
+      -100,
+      -100
+    ],
+    [
+      100,
+      100,
+      100
+    ]
+  ],
+  "prescription_Gy": 27,
+  "irradiation_duration_s": null,
+  "fields": [
+    {
+      "name": "field_a",
+      "dose": "PRIVATE_DATA_ROOT/field_a/ct_dose.mhd"
+    }
+  ],
+  "export_details": [
+    "field_a"
+  ],
+  "export_dose_maps": [
+    "field_a"
+  ],
+  "beam_samples": [],
+  "experimental": {
+    "water_reference": "../runs/article-smoke/water/phantom_dose.mhd",
+    "water_roi": {
+      "name": "axis",
+      "origin_mm": [
+        0,
+        0,
+        8.0195
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "u_direction": [
+        1,
+        0,
+        0
+      ],
+      "depth_range_mm": [
+        0.625,
+        39.375
+      ],
+      "depth_step_mm": 1.25,
+      "sampling_step_mm": 0.625,
+      "pdd_roi": {
+        "shape": "disk",
+        "radius_mm": 2
+      },
+      "profile_depths_mm": [
+        5,
+        15,
+        25,
+        35
+      ],
+      "profile_range_mm": [
+        -15,
+        15
+      ],
+      "profile_band_mm": 1.25
+    },
+    "measured_Gy_per_pulse": 1.01,
+    "pulses": 10
+  }
+}

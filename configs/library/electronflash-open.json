@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "name": "electronflash-open",
+  "description": "Open applicators at the measured energies (7 and 9 MeV), full beamline, in water. Each entry generates its beam (kept in the beam library) and replays it into a 200 x 200 x 160 mm water box scored on a 1 mm grid, like the measurement tank.",
+  "defaults": {
+    "target": "water",
+    "beam-input": "new-beam",
+    "beam-model": "full-machine",
+    "field-mode": "open",
+    "beam-events": "100000000",
+    "beam-jobs": "100",
+    "threads": "4",
+    "replay-jobs": "20",
+    "replay-threads": "4",
+    "dose-spacing-mm": "1 1 1",
+    "water-size-mm": "200 200 160",
+    "seed": "1"
+  },
+  "entries": [
+    {"name": "9mev-app70-open", "settings": {"energy-mev": "9", "applicator-mm": "70"}},
+    {"name": "9mev-app100-open", "settings": {"energy-mev": "9", "applicator-mm": "100"}},
+    {"name": "9mev-app40-open", "settings": {"energy-mev": "9", "applicator-mm": "40"}},
+    {"name": "9mev-app30-open", "settings": {"energy-mev": "9", "applicator-mm": "30"}},
+    {"name": "9mev-app10-open", "settings": {"energy-mev": "9", "applicator-mm": "10"}},
+    {"name": "7mev-app70-open", "settings": {"energy-mev": "7", "applicator-mm": "70"}},
+    {"name": "7mev-app100-open", "settings": {"energy-mev": "7", "applicator-mm": "100"}},
+    {"name": "7mev-app40-open", "settings": {"energy-mev": "7", "applicator-mm": "40"}},
+    {"name": "7mev-app30-open", "settings": {"energy-mev": "7", "applicator-mm": "30"}},
+    {"name": "7mev-app10-open", "settings": {"energy-mev": "7", "applicator-mm": "10"}}
+  ]
+}

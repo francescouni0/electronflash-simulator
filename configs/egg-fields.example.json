@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "task": "egg",
+  "settings": {
+    "target": "ct",
+    "ct": "data/phantoms/egg/ct.nii.gz",
+    "ct-series-id": "",
+    "structures": "data/phantoms/egg/structures/structures.json",
+    "body-mask": "data/phantoms/egg/structures/001_BODY.nii.gz",
+    "ct-positioning": "patient",
+    "target-mask": "data/phantoms/egg/structures/004_Embryo_EDD6.nii.gz",
+    "dose-spacing-mm": "1.25 1.25 1.25",
+    "ct-calibration": "egs-ge-provisional"
+  },
+  "normalization": "per-original-primary",
+  "fields": [
+    {
+      "name": "Egg field +y",
+      "weight": 0.5,
+      "settings": {
+        "beam-input": "phase-space",
+        "source-model": "phase-space",
+        "phase-space": "runs/beam-1/phase_space.root",
+        "events": "",
+        "replay-threads": "1",
+        "batch-size": "10000",
+        "beam-direction": "+y",
+        "beam-vector": "",
+        "gantry-angle-deg": "",
+        "couch-angle-deg": "0",
+        "beam-target-mm": "",
+        "clearance-mm": "1",
+        "seed": "20261105",
+        "physics": "",
+        "world-cut-mm": "",
+        "collimator-cut-mm": "",
+        "phantom-cut-mm": ""
+      }
+    },
+    {
+      "name": "Egg field -y",
+      "weight": 0.5,
+      "settings": {
+        "beam-input": "phase-space",
+        "source-model": "phase-space",
+        "phase-space": "runs/beam-2/phase_space.root",
+        "events": "",
+        "replay-threads": "1",
+        "batch-size": "10000",
+        "beam-direction": "-y",
+        "beam-vector": "",
+        "gantry-angle-deg": "",
+        "couch-angle-deg": "0",
+        "beam-target-mm": "",
+        "clearance-mm": "1",
+        "seed": "20261106",
+        "physics": "",
+        "world-cut-mm": "",
+        "collimator-cut-mm": "",
+        "phantom-cut-mm": ""
+      }
+    }
+  ],
+  "output": "runs/egg-two-fields",
+  "path_convention": "Relative inputs are relative to the repository. Replace each phase-space path before running."
+}

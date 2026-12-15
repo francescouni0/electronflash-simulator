@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "../dicom/structures.dcm",
+    "bytes": 273460,
+    "sha256": "fe09cf9d3db9ba26f27c36958a54dc0f553ffcaa92075d29bf4b12fddc38ac29"
+  },
+  "frame_check": "matched",
+  "conversion": "Physical LPS points to CT continuous indices; voxel-centre polygon fill; CLOSED_PLANAR union / CLOSEDPLANAR_XOR parity",
+  "ct_geometry": {
+    "size": [
+      512,
+      512,
+      129
+    ],
+    "spacing_mm": [
+      0.404297,
+      0.404297,
+      1.25
+    ],
+    "origin_mm": [
+      -103.5,
+      -103.5,
+      -83.0
+    ],
+    "direction": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "structures": [
+    {
+      "name": "BODY",
+      "number": 1,
+      "path": "001_BODY.nii.gz",
+      "color": "#00ff00",
+      "voxel_count": 288331,
+      "contours": 36,
+      "clipped_contours": 0
+    },
+    {
+      "name": "camera d'aria",
+      "number": 2,
+      "path": "002_camera_d_aria.nii.gz",
+      "color": "#ff00ff",
+      "voxel_count": 38369,
+      "contours": 27,
+      "clipped_contours": 0
+    },
+    {
+      "name": "membrana",
+      "number": 3,
+      "path": "003_membrana.nii.gz",
+      "color": "#ffff00",
+      "voxel_count": 5445,
+      "contours": 32,
+      "clipped_contours": 0
+    },
+    {
+      "name": "Embryo EDD6",
+      "number": 4,
+      "path": "004_Embryo_EDD6.nii.gz",
+      "color": "#0000ff",
+      "voxel_count": 68925,
+      "contours": 28,
+      "clipped_contours": 0
+    }
+  ]
+}

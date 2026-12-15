@@ -1,0 +1,59 @@
+1cm                                                                              #!GUI1.0
+AIR700ICRU
+0, 0, 0, 0, 0, 2, 0,  IWATCH ETC.
+10000000, 33, 97, 99, 0, 0, 0, 0,  NCASE ETC.
+9, 21, 1, 1, 1, 1, 0, 0, 0, 0,  IQIN, ISOURCE + OPTIONS
+$EGS_HOME/phaseSpace/APP30_9Mev.egsphsp1
+0, 0, 0.7, 0.01, 0, 0, ,  0 , ECUT,PCUT,IREJCT,ESAVE
+0, 0, 0, 0, 0,  PHOTON FORCING
+1, 2,  SCORING INPUT
+1, 1
+6, 
+0,  DOSE COMPONENTS
+0.0, Z TO FRONT FACE
+*********** start of CM JAWS with identifier jaws1  ***********
+4.1, RMAX
+jaw_ver
+1, # PAIRED BARS OR JAWS
+X
+0.001, 0.3, 0.6, 0.6, -0.6, -0.6, 
+0.7, 0.01, 0, 0, 
+0.7, 0.01, 0, 0, 
+W700ICRU
+*********** start of CM JAWS with identifier jaws2  ***********
+4.35, RMAX
+jaw_hor
+1, # PAIRED BARS OR JAWS
+Y
+0.4, 0.7, 0.85, 0.85, -0.85, -0.85, 
+0.7, 0.01, 1, 0, 
+0.7, 0.01, 1, 0, 
+W700ICRU
+*********************end of all CMs*****************************
+ #########################
+ :Start MC Transport Parameter:
+ 
+ Global ECUT= 0.7
+ Global PCUT= 0.01
+ Global SMAX= 5
+ ESTEPE= 0.25
+ XIMAX= 0.5
+ Boundary crossing algorithm= PRESTA-I
+ Skin depth for BCA= 0
+ Electron-step algorithm= PRESTA-II
+ Spin effects= On
+ Brems angular sampling= KM
+ Brems cross sections= BH
+ Bound Compton scattering= Norej
+ Compton cross sections= default
+ Pair angular sampling= Simple
+ Pair cross sections= BH
+ Photoelectron angular sampling= On
+ Rayleigh scattering= On
+ Atomic relaxations= EADL
+ Electron impact ionization= Off
+ Photon cross sections= xcom
+ Photon cross-sections output= Off
+ 
+ :Stop MC Transport Parameter:
+ #########################

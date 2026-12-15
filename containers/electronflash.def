@@ -1,0 +1,52 @@
+Bootstrap: docker
+From: ubuntu:24.04
+
+# electronFLASH for clusters whose Linux is older than glibc 2.34 (for example
+# RHEL/Rocky 8), or where installing into home is impractical. It runs prepared
+# runs with efsim-run, including runs that generate their beam. It holds the
+# small EGS reference inputs the beam and replay builders read (PEGS materials,
+# beamline, spectra and jaws), not the GUI, an EGS installation or patient data.
+#
+# Build (on a machine with Apptainer, from the repository root):
+#     apptainer build electronflash.sif containers/electronflash.def
+# Use on the cluster:
+#     efsim-run submit RUN --container electronflash.sif ...      (efsim-run from any install)
+#     apptainer run --bind RUN electronflash.sif submit RUN ...   (no install at all)
+
+%labels
+    org.opencontainers.image.title electronFLASH runner
+    org.opencontainers.image.description OpenGATE 10.1.2 and efsim-run with the pinned requirements/lock-py312.txt
+
+%files
+    pyproject.toml /opt/electronflash/pyproject.toml
+    requirements /opt/electronflash/requirements
+    src /opt/electronflash/src
+    simulations /opt/electronflash/simulations
+    scripts /opt/electronflash/scripts
+    EGS/521icru_Tecapeek_RW3.pegs4dat /opt/electronflash/EGS/521icru_Tecapeek_RW3.pegs4dat
+    EGS/ElectronFlash /opt/electronflash/EGS/ElectronFlash
+    EGS/SPETTRI /opt/electronflash/EGS/SPETTRI
+    EGS/jaws /opt/electronflash/EGS/jaws
+
+%post
+    set -eu
+    apt-get update
+    apt-get install -y --no-install-recommends ca-certificates curl
+    rm -rf /var/lib/apt/lists/*
+    # The same installer as on desktops and clusters, so the image cannot drift
+    # from the pinned versions. Python lives in /opt so every user can read it.
+    export HOME=/opt/electronflash/build-home UV_PYTHON_INSTALL_DIR=/opt/python UV_NO_CACHE=1
+    bash /opt/electronflash/scripts/install.sh --headless --no-smoke-test
+    rm -rf "$HOME"
+    chmod -R a+rX /opt
+
+%environment
+    export PATH=/opt/electronflash/.venv/efsim/bin:$PATH
+    export GLIBC_TUNABLES=glibc.rtld.optional_static_tls=2000000
+    export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+
+%runscript
+    exec python3 -m minibeam.cluster "$@"
+
+%test
+    python3 -c 'import opengate, opengate_core, minibeam.cluster; print("electronFLASH runner OK")'

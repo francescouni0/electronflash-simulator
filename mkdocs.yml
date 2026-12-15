@@ -1,0 +1,64 @@
+site_name: electronFLASH Simulator
+site_description: Research workflows, execution, analysis and validation
+repo_url: https://github.com/francescouni0/electronflash-simulator
+edit_uri: edit/main/docs/
+site_dir: build/manual
+use_directory_urls: false
+theme:
+  name: readthedocs
+  highlightjs: false
+  navigation_depth: 3
+  prev_next_buttons_location: bottom
+extra_css:
+  - assets/manual.css
+markdown_extensions:
+  - tables
+  - fenced_code
+  - toc:
+      permalink: true
+validation:
+  links:
+    anchors: warn
+    unrecognized_links: warn
+nav:
+  - Start here: index.md
+  - Run the simulator:
+      - Installation: installation.md
+      - Workstation setup: workstation.md
+      - Desktop guide: electronflash-guide.md
+      - Jobs and recovery: native-jobs.md
+      - Clusters and shared machines: cluster.md
+      - Fields and weights: multiple-fields.md
+      - Workflows and scripts: workflows.md
+  - Geometry and dose:
+      - Beamline: full-electronflash.md
+      - Energy and geometry: energy-geometry.md
+      - Water box: water-box.md
+      - Patient CT: patient-ct.md
+      - Mouse CT: mouse-ct.md
+      - Import mouse CT: mouse-ct-import.md
+      - CT exterior and caching: ct-exterior-air-cache.md
+      - Dose grids and native anatomy: coarse-dose-native-anatomy.md
+      - Analytical dose: analytical-dose.md
+      - Absolute dose and pulses: absolute-dose.md
+  - Analysis and validation:
+      - Stabilization checks: stabilization-validation.md
+      - Transport checks: transport-validation.md
+      - Mouse validation: mouse-validation.md
+      - Film preparation: film-preparation.md
+      - Article analysis: article-analysis.md
+      - Workstation measurements: workstation-tuning.md
+  - Reference studies:
+      - Reference archive: egs-article.md
+      - Beamline reconstruction: full-beamline-refactor.md
+      - November 2026 validation: validation-20261104.md
+      - Initial depth dose: pdd9-app100-initial.md
+      - Region of interest study: pdd9-app100-roi-study.md
+      - Corrected depth dose: pdd9-app100-depth-corrected.md
+      - Off-field dose: energy-offfield-app70.md
+      - Adjusted off-field dose: energy-offfield-app70-adjusted.md
+  - Development:
+      - Prototype applicators and inserts: geometry-prototypes.md
+      - Source workflow: source-workflow.md
+      - Extend the code: extending.md
+      - Build the manual: documentation.md

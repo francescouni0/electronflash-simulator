@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+runs/
+data/local/
+.DS_Store
+
+.ipynb_checkpoints/
+
+# EGS reference: patient records and generated artifacts stay local.
+/EGS/databasepz/
+# Original egg upload; the portable CT/RTSTRUCT bundle is under data/phantoms/egg/.
+/egg/
+# Original mouse upload; the prepared example is under data/phantoms/mouse/.
+/data/topo/
+/EGS/**/egsrun_*/
+/EGS/**/._*
+/EGS/**/*.o
+/EGS/**/*.F
+/EGS/**/*.mortlst
+/EGS/**/mortjob.mortran
+/EGS/**/*.ptracks
+/EGS/**/*.egsdat
+/EGS/**/*.mederr
+/EGS/**/beamdpguitemp.script
+/EGS/**/&1
+/EGS/**/*.egsphsp*
+/EGS/**/*.3ddose
+/EGS/**/*.log
+presentations/

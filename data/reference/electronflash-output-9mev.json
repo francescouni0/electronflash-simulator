@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "kind": "electronflash_output_measurement",
+  "machine": "ElectronFlash",
+  "energy_MeV": 9,
+  "applicator_mm": 70,
+  "field": "open",
+  "prf_hz": 100,
+  "reference_point": {
+    "depth_mm": 12.42,
+    "axis": "central axis",
+    "medium": "water",
+    "note": "9.1 mm build-up in tank coordinates + 1 mm water gap + 1.32 mm carbon window + 1 mm effective point of measurement; confirmed by the user on 2026-12-14"
+  },
+  "detector": {
+    "name": "diamond detector (fD)",
+    "calibration_gy_per_nC": 3.99,
+    "calibration_uncertainty": null,
+    "note": "Diamond calibration factor used in the workbook; its uncertainty is not recorded"
+  },
+  "measured": "2025-04-11",
+  "source": {
+    "workbook": "data/Campi_EF/Shaper_9MeV/Shaper+Template_110425.xlsx",
+    "sha256": "382010063c0078069961287ae9c318ad1989bc44bd832f2676aa9673ba14c9e6",
+    "sheet": "Appl 70",
+    "formula": "Gy per pulse = Ch_D (nC) x 3.99 Gy/nC / pulses",
+    "prf_note": "PRF 100 Hz is stated once for the whole table"
+  },
+  "points": [
+    {
+      "working_point": 0.2,
+      "pulses_per_reading": 15,
+      "diamond_nC": [
+        0.9445,
+        0.944,
+        0.944
+      ],
+      "markus_nC": [
+        0.1445,
+        0.1445,
+        0.1445
+      ],
+      "monitor_units": [
+        264.138,
+        256.728,
+        249.888
+      ],
+      "gy_per_pulse": [
+        0.251237,
+        0.251104,
+        0.251104
+      ],
+      "gy_per_pulse_mean": 0.2511483333333333,
+      "gy_per_pulse_sd": 7.67875858022169e-05
+    },
+    {
+      "working_point": 0.4,
+      "pulses_per_reading": 10,
+      "diamond_nC": [
+        1.284,
+        1.287,
+        1.289
+      ],
+      "markus_nC": [
+        0.1965,
+        0.197,
+        0.1975
+      ],
+      "monitor_units": [
+        339.36,
+        338.94,
+        350.7
+      ],
+      "gy_per_pulse": [
+        0.512316,
+        0.513513,
+        0.514311
+      ],
+      "gy_per_pulse_mean": 0.51338,
+      "gy_per_pulse_sd": 0.0010041279798909957
+    },
+    {
+      "working_point": 0.5,
+      "pulses_per_reading": 10,
+      "diamond_nC": [
+        1.759,
+        1.752,
+        1.752
+      ],
+      "markus_nC": [
+        0.269,
+        0.2685,
+        0.268
+      ],
+      "monitor_units": [
+        459.24,
+        461.376,
+        459.952
+      ],
+      "gy_per_pulse": [
+        0.701841,
+        0.6990480000000001,
+        0.6990480000000001
+      ],
+      "gy_per_pulse_mean": 0.6999790000000002,
+      "gy_per_pulse_sd": 0.0016125393018465869
+    },
+    {
+      "working_point": 0.6,
+      "pulses_per_reading": 10,
+      "diamond_nC": [
+        2.125,
+        2.122,
+        2.122
+      ],
+      "markus_nC": [
+        0.325,
+        0.325,
+        0.325
+      ],
+      "monitor_units": [
+        559.503,
+        558.009,
+        558.009
+      ],
+      "gy_per_pulse": [
+        0.8478749999999999,
+        0.846678,
+        0.846678
+      ],
+      "gy_per_pulse_mean": 0.847077,
+      "gy_per_pulse_sd": 0.0006910882722199201
+    },
+    {
+      "working_point": 0.8,
+      "pulses_per_reading": 10,
+      "diamond_nC": [
+        2.674,
+        2.667,
+        2.667
+      ],
+      "markus_nC": [
+        0.41,
+        0.409,
+        0.409
+      ],
+      "monitor_units": [
+        723.525,
+        715.632,
+        710.37
+      ],
+      "gy_per_pulse": [
+        1.066926,
+        1.064133,
+        1.064133
+      ],
+      "gy_per_pulse_mean": 1.065064,
+      "gy_per_pulse_sd": 0.0016125393018466513
+    },
+    {
+      "working_point": 1.0,
+      "pulses_per_reading": 10,
+      "diamond_nC": [
+        3.408,
+        3.405,
+        3.403
+      ],
+      "markus_nC": [
+        0.523,
+        0.523,
+        0.521
+      ],
+      "monitor_units": [
+        988.98,
+        962.48,
+        944.46
+      ],
+      "gy_per_pulse": [
+        1.3597920000000001,
+        1.358595,
+        1.3577970000000001
+      ],
+      "gy_per_pulse_mean": 1.358728,
+      "gy_per_pulse_sd": 0.001004127979891003
+    },
+    {
+      "working_point": 1.2,
+      "pulses_per_reading": 10,
+      "diamond_nC": [
+        4.085,
+        4.086,
+        4.111
+      ],
+      "markus_nC": [
+        0.627,
+        0.627,
+        0.63
+      ],
+      "monitor_units": [
+        1099.0,
+        1101.8,
+        1107.4
+      ],
+      "gy_per_pulse": [
+        1.629915,
+        1.6303140000000003,
+        1.6402889999999999
+      ],
+      "gy_per_pulse_mean": 1.633506,
+      "gy_per_pulse_sd": 0.0058776370251997
+    },
+    {
+      "working_point": 1.6,
+      "pulses_per_reading": 10,
+      "diamond_nC": [
+        5.493,
+        5.497,
+        5.477
+      ],
+      "markus_nC": [
+        0.846,
+        0.846,
+        0.842
+      ],
+      "monitor_units": [
+        1500.0,
+        1496.96,
+        1483.0
+      ],
+      "gy_per_pulse": [
+        2.191707,
+        2.1933030000000002,
+        2.1853230000000003
+      ],
+      "gy_per_pulse_mean": 2.1901110000000004,
+      "gy_per_pulse_sd": 0.004222619092458988
+    }
+  ],
+  "conventional": {
+    "working_point": "conv",
+    "pulses_per_reading": 25,
+    "diamond_nC": [
+      0.218,
+      0.219,
+      0.218
+    ],
+    "markus_nC": [
+      0.0335,
+      0.0335,
+      0.0335
+    ],
+    "monitor_units": [
+      52.56,
+      55.84,
+      58.16
+    ],
+    "gy_per_pulse": [
+      0.0347928,
+      0.0349524,
+      0.0347928
+    ],
+    "gy_per_pulse_mean": 0.034846,
+    "gy_per_pulse_sd": 9.214510296266589e-05
+  }
+}

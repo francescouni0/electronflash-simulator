@@ -1,0 +1,396 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "path": "raw/film/before/Gaf1_001.tif",
+      "original_path": "Simon_GAF/260526/Gaf1_001.tif",
+      "sha256": "4af231f6fc45bffeeac61c51806f5936673ed9c9fc1afdef76ab3bb53ffe5576",
+      "bytes": 2278974,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf1_002.tif",
+      "original_path": "Simon_GAF/260526/Gaf1_002.tif",
+      "sha256": "a94324aab18bb343448c9180f5745468634da7afb08eb93a17b8d4eb4b757790",
+      "bytes": 2278974,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf1_003.tif",
+      "original_path": "Simon_GAF/260526/Gaf1_003.tif",
+      "sha256": "e9033377fe49322ded98c157e5e73ad7f8876c1f978141c12c4ab535ee543882",
+      "bytes": 2278974,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf2_001.tif",
+      "original_path": "Simon_GAF/260526/Gaf2_001.tif",
+      "sha256": "336234a9161c4f41ab2b62a781f4f270cdec74187987617a1e8377a88846d40a",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf2_002.tif",
+      "original_path": "Simon_GAF/260526/Gaf2_002.tif",
+      "sha256": "167209f7d729c200346d6ae24a674fc8542fd2bd0e6347d8ad37b040de2756eb",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf2_003.tif",
+      "original_path": "Simon_GAF/260526/Gaf2_003.tif",
+      "sha256": "629c0b4fea006c8a38a44463760fda881d31ca5b37673d0e244ab3629df31714",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf3_001.tif",
+      "original_path": "Simon_GAF/260526/Gaf3_001.tif",
+      "sha256": "d7ec58650a595f6299cf7a93fc36f4f725a06f3973858ccf2cabbf6a8eaa6fe3",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf3_002.tif",
+      "original_path": "Simon_GAF/260526/Gaf3_002.tif",
+      "sha256": "c4587db4533fcc315f3d2ae4f3e67b7ee9f5c765fa64fc6ddb93ba7562a34549",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf3_003.tif",
+      "original_path": "Simon_GAF/260526/Gaf3_003.tif",
+      "sha256": "6daac12196e212158e654626afcebf2bcf9569f7e547f317142639b566a48f76",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf4_001.tif",
+      "original_path": "Simon_GAF/260526/Gaf4_001.tif",
+      "sha256": "86861cf5d20dd1571258b3d45bf369681165e26ceddd347980756137352757f2",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf4_002.tif",
+      "original_path": "Simon_GAF/260526/Gaf4_002.tif",
+      "sha256": "bd01cb1af472abdfac55d090aebd6210ea9cf7cd981848634bf95938466b4b73",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf4_003.tif",
+      "original_path": "Simon_GAF/260526/Gaf4_003.tif",
+      "sha256": "e2035cfa002e83b0d5c73b0aa7445539d58c198cb530cd32ab42b2015a7d824a",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf5_001.tif",
+      "original_path": "Simon_GAF/260526/Gaf5_001.tif",
+      "sha256": "d26a58fefe733ba44499a1f65ff1922d151a0cda890f9fe4682a4503d99b72d2",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf5_002.tif",
+      "original_path": "Simon_GAF/260526/Gaf5_002.tif",
+      "sha256": "8b19c52d864558a672544624f82e02fcbd0f1b1298eedd3677382ffa8ac65c47",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf5_003.tif",
+      "original_path": "Simon_GAF/260526/Gaf5_003.tif",
+      "sha256": "3d3fb6d996718461b70d430af8b4ce2979cbfc2a81302c989e15e1d017508616",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf6_001.tif",
+      "original_path": "Simon_GAF/260526/Gaf6_001.tif",
+      "sha256": "4354f05f76d2977ac91aa2e33b2e6cfe0de02f4d6f2a3094c3a61d3975053a82",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf6_002.tif",
+      "original_path": "Simon_GAF/260526/Gaf6_002.tif",
+      "sha256": "3715931faff60429b27650d9618747280f70b6ba731c8bba64be16fe17b4e30d",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf6_003.tif",
+      "original_path": "Simon_GAF/260526/Gaf6_003.tif",
+      "sha256": "e58fc85e198f5e12f5870e590dddce7d55d8ed6da15cb2a2debf4578a0192275",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf7_001.tif",
+      "original_path": "Simon_GAF/260526/Gaf7_001.tif",
+      "sha256": "3cec26250db6f3a6698b0b92f3dbd9451201ef40355327a696a358eae051d6bf",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf7_002.tif",
+      "original_path": "Simon_GAF/260526/Gaf7_002.tif",
+      "sha256": "2b8ae473122e9032e12c33e41eb0106eb6d4f601d4530432795345e91dfccf24",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf7_003.tif",
+      "original_path": "Simon_GAF/260526/Gaf7_003.tif",
+      "sha256": "73e6aeea81e5d369acf5fd3a95cdc3658e83bc91f585d1d5d236d335e09cfc22",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf8_001.tif",
+      "original_path": "Simon_GAF/260526/Gaf8_001.tif",
+      "sha256": "73d43f9d02a58e1d348e9070f694fc40b4e928120d8c3ac8d37726528cc14b20",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf8_002.tif",
+      "original_path": "Simon_GAF/260526/Gaf8_002.tif",
+      "sha256": "2090bf063c8f7128e7f94c50ec9fcfc83a9770231c7e4d8304cf2e4d22dacd26",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/before/Gaf8_003.tif",
+      "original_path": "Simon_GAF/260526/Gaf8_003.tif",
+      "sha256": "297d0d822f4228efebde593a2a8de3be0a053982e78250b5b8642e1ff4d0e943",
+      "bytes": 2127528,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf1_001.tif",
+      "original_path": "Simon_GAF/280526/Gaf1_001.tif",
+      "sha256": "a03f5b1cdc4ab4e86d137e9a4184fe6fd6a73933f195963573bbe07de49736a2",
+      "bytes": 2325558,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf1_002.tif",
+      "original_path": "Simon_GAF/280526/Gaf1_002.tif",
+      "sha256": "cfb680ca6d8d90a741b39557b558febc4e760195d8a3679dc11ab3a8a5b99018",
+      "bytes": 2325558,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf1_003.tif",
+      "original_path": "Simon_GAF/280526/Gaf1_003.tif",
+      "sha256": "ff2b25b4ee04447bfef0e505c1299b739623cb74391cfb84fa6ec36116862994",
+      "bytes": 2325558,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf2_001.tif",
+      "original_path": "Simon_GAF/280526/Gaf2_001.tif",
+      "sha256": "ddcdaff471fb3c55ace3a362da5d7d1b679ae5fa1e89588057fb4d5650bfe688",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf2_002.tif",
+      "original_path": "Simon_GAF/280526/Gaf2_002.tif",
+      "sha256": "237691bc976c9ed7f481569fda0bd96807cae5187c210fd0ce8afd13147b203f",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf2_003.tif",
+      "original_path": "Simon_GAF/280526/Gaf2_003.tif",
+      "sha256": "7ea28229f9d24ca69c00cea01a14f95f7e7f3c2802dd7a9309f5a8d3ccb0041c",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf3_001.tif",
+      "original_path": "Simon_GAF/280526/Gaf3_001.tif",
+      "sha256": "0b3b4bd162c95f2e1a38db1e614d90ebfab8ae98c1e6a1efe5a7844728270523",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf3_002.tif",
+      "original_path": "Simon_GAF/280526/Gaf3_002.tif",
+      "sha256": "380d465d2c5a622a5134e2459064a2fd1b2389e1e23ef9d9e53412c5fc2218c2",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf3_003.tif",
+      "original_path": "Simon_GAF/280526/Gaf3_003.tif",
+      "sha256": "f12e6ec06d14d525479d87fd32a10a426fe149e924b1e4bdeb2e724ef06efb97",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf4_001.tif",
+      "original_path": "Simon_GAF/280526/Gaf4_001.tif",
+      "sha256": "e7db78617c221a6b21566b699afb678f97c8cb97d27ccce22057a31630834e54",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf4_002.tif",
+      "original_path": "Simon_GAF/280526/Gaf4_002.tif",
+      "sha256": "9e61dc8ea3491eacafd103b6691c52df8833fe61dba06194abedcaa9d3da092d",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf4_003.tif",
+      "original_path": "Simon_GAF/280526/Gaf4_003.tif",
+      "sha256": "8e5d456b4a9a245ed6fc9d3372745b2131a1c180d8b7a86d9136a10d2251124b",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf5_001.tif",
+      "original_path": "Simon_GAF/280526/Gaf5_001.tif",
+      "sha256": "cfcb994a55c1a43f85c50b6b909a47e1bf73a2567312e2d8088c149eaffa2d0a",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf5_002.tif",
+      "original_path": "Simon_GAF/280526/Gaf5_002.tif",
+      "sha256": "bf5a2b57fc3a910f335bdf70a9b3e3fac555eb8850aeffdc87c5b1e2e553ab8d",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf5_003.tif",
+      "original_path": "Simon_GAF/280526/Gaf5_003.tif",
+      "sha256": "3e4ff5aed5d69c997ccfff8b09190f04bb0c74834b1cdffa394bdf95b801b8a8",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf6_001.tif",
+      "original_path": "Simon_GAF/280526/Gaf6_001.tif",
+      "sha256": "a340aab8caf41cda418245baf12b4447513640a0cbcd0a949324165ba2fd9bca",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf6_002.tif",
+      "original_path": "Simon_GAF/280526/Gaf6_002.tif",
+      "sha256": "8542f5df45a9b67bfa0d91d42bb28fc44e972863b7c0b436b2d37cc7c0c772a1",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf6_003.tif",
+      "original_path": "Simon_GAF/280526/Gaf6_003.tif",
+      "sha256": "7d692593595acc331097c7bff362ab8ed808af24b36573f6a5673340d2ee1f17",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf7_001.tif",
+      "original_path": "Simon_GAF/280526/Gaf7_001.tif",
+      "sha256": "f46932ba18fcafab6c01c6d4a516e4c4479bb29c7f683a6250ed70f7688f7401",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf7_002.tif",
+      "original_path": "Simon_GAF/280526/Gaf7_002.tif",
+      "sha256": "ef9e43cf75b1f1288de8a74583d908cc44a9ea63e0a3c7a01b94961fee27792b",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/film/after/Gaf7_003.tif",
+      "original_path": "Simon_GAF/280526/Gaf7_003.tif",
+      "sha256": "c64905ba7f67f2d664de4f60eefc417518d2f8132a8700cb753fd98a7d2b3034",
+      "bytes": 2149452,
+      "role": "unmodified scanner input"
+    },
+    {
+      "path": "raw/ct/mouse_head.mha",
+      "original_path": "outputct/mouse_head_CT.mhd + mouse_head_CT.raw",
+      "sha256": "1f317ded3c98fb5652dfa75bdd857f6857e2c9315a6bb4aa0b8710fbac5f521f",
+      "bytes": 32023567,
+      "role": "lossless compressed copy of previously cropped HU CT; geometry preserved"
+    },
+    {
+      "path": "../src/minibeam/resources/electron_9MeV.csv",
+      "original_path": "EFRoma9MeV_100.spectrum",
+      "bytes": 977,
+      "sha256": "d2fbe579b3b71bc4417de1eb717e671fa810243438ce9c3511f03443f5b675f6",
+      "role": "same numeric data in a single-header CSV"
+    },
+    {
+      "path": "phantoms/mouse/README.md",
+      "bytes": 927,
+      "sha256": "b8ff8c0b99942e856212cd799fee4912df46073fdf85d839eca990e028fb4480",
+      "role": "Mouse CT, supplied cortical/whole-brain ROIs, explicitly mirrored tumor and preserved original, automatic Body draft"
+    },
+    {
+      "path": "phantoms/mouse/ct.nii.gz",
+      "bytes": 332256142,
+      "sha256": "e5faabf5f61c3c39443023aadc1551a5d3ab384da3b7badbae405959a8d4d3f1",
+      "role": "Mouse CT, supplied cortical/whole-brain ROIs, explicitly mirrored tumor and preserved original, automatic Body draft"
+    },
+    {
+      "path": "phantoms/mouse/patient.json",
+      "bytes": 521,
+      "sha256": "e8f45f0b1807d6a2b9aeeda6d18f2b040569c5c99e72f71261f3696b5c9fb5f5",
+      "role": "Mouse CT, supplied cortical/whole-brain ROIs, explicitly mirrored tumor and preserved original, automatic Body draft"
+    },
+    {
+      "path": "phantoms/mouse/structures/001_BODY.nii.gz",
+      "bytes": 716298,
+      "sha256": "d5a86b58f859c7f191e77acb7d832bcd68aa6d1d0cf6d0c0004f72777f968756",
+      "role": "Mouse CT, supplied cortical/whole-brain ROIs, explicitly mirrored tumor and preserved original, automatic Body draft"
+    },
+    {
+      "path": "phantoms/mouse/structures/002_Aree_corticali.nii.gz",
+      "bytes": 269901,
+      "sha256": "21942ac03edb4384d373c79d972965c7ed4b4de4bf817b22cf1f9c41fb54d3ce",
+      "role": "Mouse CT, supplied cortical/whole-brain ROIs, explicitly mirrored tumor and preserved original, automatic Body draft"
+    },
+    {
+      "path": "phantoms/mouse/structures/003_Tumore.nii.gz",
+      "bytes": 239952,
+      "sha256": "a674d4f7754fd9d921e7ea6a68a6848f0660d5fa583e7688856fd8c7c85d346f",
+      "role": "Mouse CT, supplied cortical/whole-brain ROIs, explicitly mirrored tumor and preserved original, automatic Body draft"
+    },
+    {
+      "path": "phantoms/mouse/structures/004_Whole_brain.nii.gz",
+      "bytes": 315887,
+      "sha256": "5c6210ec6ce7b9953131a01bbf4dd01c1871c7c26b6bc2f4f939acafa4bf5b1a",
+      "role": "Mouse CT, supplied cortical/whole-brain ROIs, explicitly mirrored tumor and preserved original, automatic Body draft"
+    },
+    {
+      "path": "phantoms/mouse/structures/source/003_Tumore_original.nii.gz",
+      "bytes": 239986,
+      "sha256": "b48de8b71a5c9219e2c8845f21656f3580df976b1c715dd8f69dae98e3a6f878",
+      "role": "Mouse CT, supplied cortical/whole-brain ROIs, explicitly mirrored tumor and preserved original, automatic Body draft"
+    },
+    {
+      "path": "phantoms/mouse/structures/structures.json",
+      "bytes": 143902,
+      "sha256": "b312f9692730b4a9b973989ace09aa10e2007f91117a93101be3ed11dabb3d26",
+      "role": "Mouse CT, supplied cortical/whole-brain ROIs, explicitly mirrored tumor and preserved original, automatic Body draft"
+    },
+    {
+      "path": "reference/flashdiamond-profile9-app100.csv",
+      "original_path": "EGS/SPETTRI/CPFR ELECTRONFLASH 2024 FINALE.xlsx#Profilo APP100 9MeV",
+      "bytes": 1206,
+      "sha256": "b36fff00c9a36be33575495570ed8c6017d6a33368941069087df2d280f8b4ba",
+      "role": "FlashDiamond transverse profile at R100, workbook columns A and B"
+    }
+  ],
+  "notes": "Before scans include GAF1 through GAF8; after scans include GAF1 through GAF7. GAF8 has no post-irradiation counterpart. Film registration and calibration applicability remain unverified."
+}

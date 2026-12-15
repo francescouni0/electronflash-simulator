@@ -1,0 +1,11 @@
+flowchart TD
+    A[Choose model, geometry and total histories] --> B[Check inputs and available resources]
+    B --> C{Job count}
+    C -->|One| D[Run single transport]
+    C -->|Multiple| E[Run native jobs]
+    E --> F{All jobs complete?}
+    F -->|Interrupted| G[Resume unfinished jobs]
+    G --> E
+    F -->|Yes| H[Validate counts and merge]
+    H --> I[Inspect the run folder]
+    D --> I

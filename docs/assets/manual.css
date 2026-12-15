@@ -1,0 +1,15 @@
+.wy-side-nav-search, .wy-nav-top { background: #193448; }
+.wy-nav-side { background: #213f52; }
+.wy-menu-vertical header, .wy-menu-vertical p.caption { color: #8ce2da; }
+.wy-nav-content { max-width: 1060px; }
+.rst-content h1, .rst-content h2, .rst-content h3 { color: #193448; }
+.rst-content a { color: #006c70; }
+.rst-content code { overflow-wrap: anywhere; }
+.rst-content pre { overflow-x: auto; }
+.rst-content .wy-table-responsive table td { white-space: normal; }
+.rst-content img { max-width: 100%; height: auto; }
+@media print {
+  .wy-nav-side, .wy-nav-top, .rst-footer-buttons, .headerlink { display: none; }
+  .wy-nav-content-wrap { margin-left: 0; }
+  .rst-content pre code { white-space: pre-wrap; }
+}

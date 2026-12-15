@@ -1,0 +1,4282 @@
+{
+  "schema_version": 1,
+  "structures": [
+    {
+      "name": "BODY",
+      "number": 1,
+      "path": "001_BODY.nii.gz",
+      "color": "#22c55e",
+      "centroid_mm": [
+        -0.4096913891522256,
+        -13.034168171387508,
+        27.560418352085044
+      ],
+      "bounding_box_xyz": [
+        167,
+        32,
+        0,
+        438,
+        306,
+        543
+      ]
+    },
+    {
+      "name": "Aree corticali",
+      "number": 2,
+      "path": "002_Aree_corticali.nii.gz",
+      "color": "#e879f9",
+      "centroid_mm": [
+        0.4169400221273527,
+        -18.793070737852577,
+        32.93166502194913
+      ],
+      "bounding_box_xyz": [
+        226,
+        43,
+        213,
+        266,
+        89,
+        139
+      ]
+    },
+    {
+      "name": "Tumore",
+      "number": 3,
+      "path": "003_Tumore.nii.gz",
+      "color": "#f97316",
+      "source": {
+        "path": "data/topo/IM-0001-1262_Tumore_roi.nii",
+        "bytes": 245520576,
+        "sha256": "551204d67d9a1643a5e45216a593a9df8a82268bdaf962378c7c9060c26290d0"
+      },
+      "alignment": {
+        "original_roi_origin_mm": [
+          -23.083999633789062,
+          -12.984749794006348,
+          -19.679109573364258
+        ],
+        "ct_origin_mm": [
+          -23.083999633789062,
+          -23.083999633789062,
+          16.73590087890625
+        ],
+        "translation_mm": [
+          0.0,
+          -10.099249839782715,
+          36.41501045227051
+        ]
+      },
+      "voxel_count": 8537,
+      "volume_mm3": 1.6408107412962738,
+      "voxels_outside_body": 0,
+      "centroid_mm": [
+        1.5236333347206816,
+        -19.955207773159522,
+        32.67065449427568
+      ],
+      "bounding_box_xyz": [
+        393,
+        44,
+        258,
+        63,
+        28,
+        37
+      ],
+      "transform": {
+        "operation": "left-right reflection of tumor only",
+        "physical_axis": "LPS X",
+        "plane_x_mm": -0.02885488048195839,
+        "interpolation": "none; exact voxel-index reversal",
+        "original_mask": {
+          "path": "source/003_Tumore_original.nii.gz",
+          "bytes": 239986,
+          "sha256": "b48de8b71a5c9219e2c8845f21656f3580df976b1c715dd8f69dae98e3a6f878"
+        },
+        "original_centroid_mm": [
+          -1.5813430956845984,
+          -19.955207773159522,
+          32.67065449427568
+        ],
+        "confirmed_intended_side": "mouse left"
+      },
+      "voxels_outside_brain": 1184
+    },
+    {
+      "name": "Whole brain",
+      "number": 4,
+      "path": "004_Whole_brain.nii.gz",
+      "color": "#38bdf8",
+      "source": {
+        "path": "data/topo/IM-0001-1262_totalBrain_roi.nii",
+        "bytes": 245520576,
+        "sha256": "867d5416cb1afdb64cf76695eb2a6192a2256a2e512f4adaa25965fee088c266"
+      },
+      "alignment": {
+        "original_roi_origin_mm": [
+          -23.083999633789062,
+          -12.984749794006348,
+          -19.679109573364258
+        ],
+        "ct_origin_mm": [
+          -23.083999633789062,
+          -23.083999633789062,
+          16.73590087890625
+        ],
+        "translation_mm": [
+          0.0,
+          -10.099249839782715,
+          36.41501045227051
+        ]
+      },
+      "voxel_count": 2048873,
+      "volume_mm3": 393.7932325116458,
+      "voxels_outside_body": 0,
+      "tumor_voxels_outside_brain": 1184,
+      "centroid_mm": [
+        0.2546063929306044,
+        -17.326133350793885,
+        31.5835075376123
+      ],
+      "bounding_box_xyz": [
+        316,
+        40,
+        155,
+        180,
+        136,
+        233
+      ]
+    }
+  ],
+  "body_segmentation": {
+    "status": "automatic draft; inspect Body overlay before transport",
+    "method": "HU threshold; distance erosion; largest connected core; distance recovery; axial hole filling; nearest-neighbour return to native CT",
+    "threshold_hu": -350.0,
+    "recovery_threshold_hu": -600,
+    "opening_mm": 1.0,
+    "segmentation_spacing_mm": [
+      0.2296915422885572,
+      0.22981858407079647,
+      0.22882686046511624
+    ]
+  },
+  "roi_source": {
+    "path": "data/topo/IM-0001-1262_roi2_CT_aree_corticali.nii.gz",
+    "bytes": 245520576,
+    "sha256": "2317c527d42946ca54d69ad5b7df61eaa4a6e61a969734570a10db35a78f70c1"
+  },
+  "roi_alignment": {
+    "method": "Explicit user-confirmed CT instance interval; same indices, spacing and direction; recentered origin replaced",
+    "first_instance": 1262,
+    "last_instance": 1943,
+    "original_roi_origin_mm": [
+      -23.083999633789062,
+      -12.984749794006348,
+      -19.679109573364258
+    ],
+    "ct_origin_mm": [
+      -23.084,
+      -23.084,
+      16.7359
+    ],
+    "translation_mm": [
+      -3.662109371305178e-07,
+      -10.099250205993652,
+      36.41500957336426
+    ],
+    "roi_voxels_outside_body": 1
+  },
+  "source_slices": [
+    {
+      "instance": 1262,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1262.dcm",
+      "bytes": 721516,
+      "sha256": "f696c601262fdad404ca58b42fb01d212fdd85ba530b4d9c34df56c45d5adc74"
+    },
+    {
+      "instance": 1263,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1263.dcm",
+      "bytes": 721516,
+      "sha256": "c9857593cb7f7ac0dc7d36e686b3eaecdf902dbdef70434a04336b5321bfa2bd"
+    },
+    {
+      "instance": 1264,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1264.dcm",
+      "bytes": 721516,
+      "sha256": "3d2939b17216d0a2473f4a8dbbfd6c73d98cad884dd983c04aa4759f14a63cce"
+    },
+    {
+      "instance": 1265,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1265.dcm",
+      "bytes": 721516,
+      "sha256": "e154073ae3f48bbee65fc3139233c8b64ae94921da9417a53c8fd8fe2a96c824"
+    },
+    {
+      "instance": 1266,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1266.dcm",
+      "bytes": 721516,
+      "sha256": "b31d850b9bcd5c70be6196f7637c906179f885a9eb8ec8a27455c0524f4cbd23"
+    },
+    {
+      "instance": 1267,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1267.dcm",
+      "bytes": 721516,
+      "sha256": "fde1569f96fe0118e334df42e6a2dd3355a39a53d3b54e30bb352840e565c918"
+    },
+    {
+      "instance": 1268,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1268.dcm",
+      "bytes": 721516,
+      "sha256": "55f43c9d4b98cfe56e0100fcdfb5207e84d8703eaad50a4d6c8239d97a30913c"
+    },
+    {
+      "instance": 1269,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1269.dcm",
+      "bytes": 721516,
+      "sha256": "02c31fa642aa4caae9ec24ecc3f588cc826324c966c487eb9599f05367a5f974"
+    },
+    {
+      "instance": 1270,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1270.dcm",
+      "bytes": 721516,
+      "sha256": "9fdfe816c3c3431a2f2dd14a6c624eaa5e531e77f47c0d3272b19f38c998f262"
+    },
+    {
+      "instance": 1271,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1271.dcm",
+      "bytes": 721516,
+      "sha256": "9835d696eb0d4bfeafd5a2e798381d5bc07964e0397fff773e6ca8a78e742a6e"
+    },
+    {
+      "instance": 1272,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1272.dcm",
+      "bytes": 721512,
+      "sha256": "d1c74819f237cfcc46854fa877c78a263477ba85ecf3c83e03d0baab4006a437"
+    },
+    {
+      "instance": 1273,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1273.dcm",
+      "bytes": 721516,
+      "sha256": "42930365ac088440e12fcf8da2d01a702feba059ca51ebd997a34e2f7044966a"
+    },
+    {
+      "instance": 1274,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1274.dcm",
+      "bytes": 721516,
+      "sha256": "93723d9243c0f4eeb842539d7cb4b0551bbd57a88fea120f80c794a1bbafbab9"
+    },
+    {
+      "instance": 1275,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1275.dcm",
+      "bytes": 721516,
+      "sha256": "ffb609e31365a99ce87e4bb4bdf9c7ea37b336b77b8098a8596e6a181e7908a3"
+    },
+    {
+      "instance": 1276,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1276.dcm",
+      "bytes": 721516,
+      "sha256": "175c38e5afd42be533389c846ea11ff50b37542ee57d0451ca1e75a4aa620df7"
+    },
+    {
+      "instance": 1277,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1277.dcm",
+      "bytes": 721516,
+      "sha256": "75de2aa6deaa8d454087950f69ba3e64a9298572144d665c793b27c0f2bcd15c"
+    },
+    {
+      "instance": 1278,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1278.dcm",
+      "bytes": 721516,
+      "sha256": "3c6b0d2ca16bf7fdf5cab70491efa2f49172d5babf47925c16ba7a197c1603cd"
+    },
+    {
+      "instance": 1279,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1279.dcm",
+      "bytes": 721516,
+      "sha256": "34320d088389c4a916cfffd90ade0ef2c3aca0a3d84a0a8dd22a745b4f3d2e63"
+    },
+    {
+      "instance": 1280,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1280.dcm",
+      "bytes": 721516,
+      "sha256": "c330ae7e818cb49f04a2762911b8b3af9a1b8c9ed978fd845facd1f366ce2ef7"
+    },
+    {
+      "instance": 1281,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1281.dcm",
+      "bytes": 721516,
+      "sha256": "0096a8a8b6e3da8e13f2b8b8057db801697e74a7ae1ebc29c19db706803f8956"
+    },
+    {
+      "instance": 1282,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1282.dcm",
+      "bytes": 721516,
+      "sha256": "2fe00f70052be5302181122754ddaba4f459f5e478f51dbba44f00f867b055b6"
+    },
+    {
+      "instance": 1283,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1283.dcm",
+      "bytes": 721516,
+      "sha256": "f6db37cd7d74e78f6b813224234a0fcefc2776aa93e81b5ceac4a59790cda811"
+    },
+    {
+      "instance": 1284,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1284.dcm",
+      "bytes": 721516,
+      "sha256": "4fed59ae272c9248cd48f17043e153eacc8d1c27e68a30893ad1412cc850eaab"
+    },
+    {
+      "instance": 1285,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1285.dcm",
+      "bytes": 721516,
+      "sha256": "e1e1806349a6b07e4c7bbcea5f07e286676daeacf5319b058d683cec2229de19"
+    },
+    {
+      "instance": 1286,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1286.dcm",
+      "bytes": 721516,
+      "sha256": "a3109c1d979dbc2e7a04117e7bb1a6abe493c8136968554ca2ea47d28aa07ecc"
+    },
+    {
+      "instance": 1287,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1287.dcm",
+      "bytes": 721516,
+      "sha256": "32c8a6f4eecba83e1de24933bd10f091305d6109609e8a54e909ad22c2032234"
+    },
+    {
+      "instance": 1288,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1288.dcm",
+      "bytes": 721516,
+      "sha256": "304b7747be8f8f0308531dc2280046ffd16ab3f3a2a6c1a4412123c28347f245"
+    },
+    {
+      "instance": 1289,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1289.dcm",
+      "bytes": 721516,
+      "sha256": "3d1f2ef6205bfb6e767644e54c6617e43b88036ff272095b5cf2aee2baf1f6eb"
+    },
+    {
+      "instance": 1290,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1290.dcm",
+      "bytes": 721516,
+      "sha256": "27daa76e8b2a55c88ed0bb68b0e9c810777d5428042f00de33da40a7f96714ae"
+    },
+    {
+      "instance": 1291,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1291.dcm",
+      "bytes": 721516,
+      "sha256": "d4fb770494cabe763f676b78da3c2c6f5f8f05123d6dddbd124709e5627b33e2"
+    },
+    {
+      "instance": 1292,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1292.dcm",
+      "bytes": 721516,
+      "sha256": "fa21526ee1f522b95a9bd5128e77e779fd7286ead37686fdb5e9a64cfa1c52d8"
+    },
+    {
+      "instance": 1293,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1293.dcm",
+      "bytes": 721516,
+      "sha256": "35cd6c6c076b41d3cad35084a6db3c5dec6a311b30e9ff9414972556c099a018"
+    },
+    {
+      "instance": 1294,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1294.dcm",
+      "bytes": 721516,
+      "sha256": "13537ffd8cbc805960b4dcd72c437752905198cfc387b8e3daf6f921b70e793f"
+    },
+    {
+      "instance": 1295,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1295.dcm",
+      "bytes": 721516,
+      "sha256": "d62d2214925e7e26a7cbe91256d234c918db0a24d95834b0f839f69ded1ea450"
+    },
+    {
+      "instance": 1296,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1296.dcm",
+      "bytes": 721516,
+      "sha256": "28bebeef389b818507f415d1f70b9b2bea2bd343033ceaaf55051aa682e7da16"
+    },
+    {
+      "instance": 1297,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1297.dcm",
+      "bytes": 721516,
+      "sha256": "0881693e8fdd2ad7d8cf466b722e028d73bf23151b5d54952281554ea816b5b4"
+    },
+    {
+      "instance": 1298,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1298.dcm",
+      "bytes": 721516,
+      "sha256": "bd57d927e1f1b3347a8a0da8ad5ef03fef7bf012aa6d406838da5189e8a24e65"
+    },
+    {
+      "instance": 1299,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1299.dcm",
+      "bytes": 721516,
+      "sha256": "74d576182b6a052979390d83646dbb92392399e918185890c4a2fbb04ffdfee1"
+    },
+    {
+      "instance": 1300,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1300.dcm",
+      "bytes": 721516,
+      "sha256": "8e5d408512c415c25daee6c256cbe616086d3650df9f34495f972f89d3e55c36"
+    },
+    {
+      "instance": 1301,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1301.dcm",
+      "bytes": 721516,
+      "sha256": "540ef2bed525a29e7cce2a2a0240e0ec72933a79753c4efc18be283124dd34c0"
+    },
+    {
+      "instance": 1302,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1302.dcm",
+      "bytes": 721516,
+      "sha256": "c88d65d5f615d1ecb1ad1055d2ec905f276c7aedc9b17634028dd8fde2a7ae5b"
+    },
+    {
+      "instance": 1303,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1303.dcm",
+      "bytes": 721516,
+      "sha256": "107ca6dc614d93a145969a512ee1cc90f33b7df8a7d81eced10465c6fed79cd0"
+    },
+    {
+      "instance": 1304,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1304.dcm",
+      "bytes": 721516,
+      "sha256": "d9ea9418bd55a3ab0b316487c5e8b398228b675bd6c8a2ca5c8f45834ec8262f"
+    },
+    {
+      "instance": 1305,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1305.dcm",
+      "bytes": 721516,
+      "sha256": "f61976d7753e95fe42037c335c3e0ccf2d1687dd364e9e407b65df84f7542b73"
+    },
+    {
+      "instance": 1306,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1306.dcm",
+      "bytes": 721516,
+      "sha256": "e34efad6c3015b378e9f81740329f2800d598dc2cf80978b688c625a80d3295b"
+    },
+    {
+      "instance": 1307,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1307.dcm",
+      "bytes": 721516,
+      "sha256": "8b1ba8f087d006bf7e36cdbf8659584ad041465472e949dbe5ad613077ef5678"
+    },
+    {
+      "instance": 1308,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1308.dcm",
+      "bytes": 721516,
+      "sha256": "ad6f97ed8d602033bcfd52eb39d8349366e8066d73a385a8441fd85cca6300da"
+    },
+    {
+      "instance": 1309,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1309.dcm",
+      "bytes": 721516,
+      "sha256": "2b157f755d3448fe572b245160e50111cf412c42b31301be15b373c814d36d9f"
+    },
+    {
+      "instance": 1310,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1310.dcm",
+      "bytes": 721516,
+      "sha256": "f05a230fd69488b76d956c28a8990176441c9be95bf547eadc3eeb8de7b817dd"
+    },
+    {
+      "instance": 1311,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1311.dcm",
+      "bytes": 721516,
+      "sha256": "0869c5a443f92c6beca9b7126d6642fa42bb68b75a1f4438a71f280ca758f6a8"
+    },
+    {
+      "instance": 1312,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1312.dcm",
+      "bytes": 721516,
+      "sha256": "2f8928ce13175e2ac6a2f778ec83c9aa50459c999fe5aa7c85af83ef1deb97a0"
+    },
+    {
+      "instance": 1313,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1313.dcm",
+      "bytes": 721516,
+      "sha256": "9aa754af53b1d0d46038c80099c12e6a356284caecaef2200c45d8eeb048f6a2"
+    },
+    {
+      "instance": 1314,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1314.dcm",
+      "bytes": 721516,
+      "sha256": "7e38025fdfb4e2cbdbaaa026580a371c7944e8351f504f19a4e4601691d78875"
+    },
+    {
+      "instance": 1315,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1315.dcm",
+      "bytes": 721516,
+      "sha256": "f5c9756c7c93203ab46b5928fc5c6fc9dd387c19b72f693a06047f54cfa2666f"
+    },
+    {
+      "instance": 1316,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1316.dcm",
+      "bytes": 721516,
+      "sha256": "a98a5c4ed395323b2099804442a6f3198d18e69d98d9a2e4bf5a7e3afbfef3b3"
+    },
+    {
+      "instance": 1317,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1317.dcm",
+      "bytes": 721516,
+      "sha256": "4a6a807ab35ebacefc87c791291c4c406befbae18476a878d42def102ccc1987"
+    },
+    {
+      "instance": 1318,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1318.dcm",
+      "bytes": 721516,
+      "sha256": "b51451a8ff4252e4a0bc3a5a54b90869e0c498740ca81211fa3b493114e6d471"
+    },
+    {
+      "instance": 1319,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1319.dcm",
+      "bytes": 721516,
+      "sha256": "f4cdc994d8dd0c3d03b501447c4efec8e702a55178751ae2fca07063b031915c"
+    },
+    {
+      "instance": 1320,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1320.dcm",
+      "bytes": 721516,
+      "sha256": "c7c033c99a599e15b29062219e55475e61b00511d1fac276248eba617d5856fd"
+    },
+    {
+      "instance": 1321,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1321.dcm",
+      "bytes": 721516,
+      "sha256": "d1212241762b255f2fa6a6978ffef5aae2f7248efa0d58caac90bd46f4a8f5e0"
+    },
+    {
+      "instance": 1322,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1322.dcm",
+      "bytes": 721516,
+      "sha256": "e63a3ebd5f6db1f82e971d7be339069a82791f7cb03a4949a504d4a8f0aee15b"
+    },
+    {
+      "instance": 1323,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1323.dcm",
+      "bytes": 721516,
+      "sha256": "3e6115461b51c298a4efcfd0022d4bdb57b5c1ae364474d85e818fd2b12a2873"
+    },
+    {
+      "instance": 1324,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1324.dcm",
+      "bytes": 721516,
+      "sha256": "5fa76fcc06eba71b6dacaeb4f0a63d7d308d3f54005691724682430a6d1f86f8"
+    },
+    {
+      "instance": 1325,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1325.dcm",
+      "bytes": 721516,
+      "sha256": "08e41c4640cf403f92e1ba3b4a2b7ca74ab942a74d9f73c8989b948ece4b8bea"
+    },
+    {
+      "instance": 1326,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1326.dcm",
+      "bytes": 721516,
+      "sha256": "9c4f74fef0bbe6e9bd8c678b327bc7979a894fab9cf6e7677649ad5238d1748a"
+    },
+    {
+      "instance": 1327,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1327.dcm",
+      "bytes": 721516,
+      "sha256": "6c40f3a2bb05160f35c5666096169682b728ad417897415cf566b9b986cd0542"
+    },
+    {
+      "instance": 1328,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1328.dcm",
+      "bytes": 721516,
+      "sha256": "6a79b9ab292e5f5bae41f470270a9c1fb08f4db2ca65a1094176ca0d6a4e15e7"
+    },
+    {
+      "instance": 1329,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1329.dcm",
+      "bytes": 721516,
+      "sha256": "1253fe9ca06e457bea6ae9c5c6efb244d12c5056f50f3d8a8d5231899c33917a"
+    },
+    {
+      "instance": 1330,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1330.dcm",
+      "bytes": 721516,
+      "sha256": "099a21cf2bf3f08b643cedd60e2309bb57878d7afa33312b19462208f893459e"
+    },
+    {
+      "instance": 1331,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1331.dcm",
+      "bytes": 721516,
+      "sha256": "6f0708e7515d6e07eb66a59086cdd75b07165efdb6b047577ea431b2da4fa8a2"
+    },
+    {
+      "instance": 1332,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1332.dcm",
+      "bytes": 721516,
+      "sha256": "9c9cc125f4efe43ac0032a5bcc5e04874fda89f765095614bcdbfc18b7494705"
+    },
+    {
+      "instance": 1333,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1333.dcm",
+      "bytes": 721516,
+      "sha256": "ebfae2d1c2a01bb55f673391502304b1efb30fc9d54665202b6e889e11c493c7"
+    },
+    {
+      "instance": 1334,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1334.dcm",
+      "bytes": 721516,
+      "sha256": "f506b6355ad5bbb33069b04413350823a806f3b8a0e3ae813aeb3785714b29b0"
+    },
+    {
+      "instance": 1335,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1335.dcm",
+      "bytes": 721516,
+      "sha256": "6c6339c504f7e18a3f3da0e4995b0032b2664638620249e3900a2aa76396ae4e"
+    },
+    {
+      "instance": 1336,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1336.dcm",
+      "bytes": 721516,
+      "sha256": "5c49929364dd99bed53d3146e9cfc6a590623d3c8ed25d02150751bc5b357815"
+    },
+    {
+      "instance": 1337,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1337.dcm",
+      "bytes": 721516,
+      "sha256": "cbf2f40d9d7cd5fe62cb69be0d689c5f7edeb5ef97db3a493bf1e21dcaf77dc1"
+    },
+    {
+      "instance": 1338,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1338.dcm",
+      "bytes": 721516,
+      "sha256": "1d95ad7b7614d6301aec97fe3aa45fdcc259f3a9f251d481c4624717ee2c1e9d"
+    },
+    {
+      "instance": 1339,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1339.dcm",
+      "bytes": 721516,
+      "sha256": "9bf525964a72736fd315e0689d41b98e64c7c899e39c1eee5be6ae6284e65932"
+    },
+    {
+      "instance": 1340,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1340.dcm",
+      "bytes": 721516,
+      "sha256": "cdf091e21120989d5afcafc4ac89d86dc30334c6bc7f7c32450e373caf0fce4a"
+    },
+    {
+      "instance": 1341,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1341.dcm",
+      "bytes": 721516,
+      "sha256": "34fda2311976b222d54892cf25126c69970bc05785e44c806f1010cb1e3965d3"
+    },
+    {
+      "instance": 1342,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1342.dcm",
+      "bytes": 721516,
+      "sha256": "05b87b48c92cc07b568f244e8d76e83f6becbf527205e189b2baf6829bdd0e5a"
+    },
+    {
+      "instance": 1343,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1343.dcm",
+      "bytes": 721516,
+      "sha256": "75a043bb28bbbeeca6c44859b4aa04f758f5e9a535048bf61668d6b0be391ec0"
+    },
+    {
+      "instance": 1344,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1344.dcm",
+      "bytes": 721516,
+      "sha256": "01c6a52147f5b956560ecd534252e86dcc5500bdb30bf2ff93406f6bbed0889a"
+    },
+    {
+      "instance": 1345,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1345.dcm",
+      "bytes": 721516,
+      "sha256": "7aaaf8e9891d0ac82b816dfad2af49f8077a3b3f57f73d1ae72848ab5ce808ae"
+    },
+    {
+      "instance": 1346,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1346.dcm",
+      "bytes": 721516,
+      "sha256": "bf73f9644deb330c02728662a912e0cddb4438f99ff8caae90fe54caf0466ac8"
+    },
+    {
+      "instance": 1347,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1347.dcm",
+      "bytes": 721516,
+      "sha256": "37c8caa2b022b27dae3ba14f001882e289540940414cc406f1915bbc42207875"
+    },
+    {
+      "instance": 1348,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1348.dcm",
+      "bytes": 721516,
+      "sha256": "1fe3b03a244d919bf641bf0f981fcb08b4c3cf45b0a26e0ac5a69128b6abc0a7"
+    },
+    {
+      "instance": 1349,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1349.dcm",
+      "bytes": 721516,
+      "sha256": "5451affe12c1053a764e027f1a5b690c7be5635fabe7367e92b551b0380b83da"
+    },
+    {
+      "instance": 1350,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1350.dcm",
+      "bytes": 721516,
+      "sha256": "032cd0d23d092125e36495d17708772ebc425c9ce912df38ad6637bc7b511076"
+    },
+    {
+      "instance": 1351,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1351.dcm",
+      "bytes": 721516,
+      "sha256": "2b9b5914b2d1f9ae3949055d5a16d118bdcd79315d23e3dcc95e47ff55194c1f"
+    },
+    {
+      "instance": 1352,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1352.dcm",
+      "bytes": 721516,
+      "sha256": "a74454b96533b688296377daba020f9589eb55474239131a46177df136d3a438"
+    },
+    {
+      "instance": 1353,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1353.dcm",
+      "bytes": 721516,
+      "sha256": "a9ce47a19bb119f6fbcc4dcda5ac370a026cb02c20437cc985488baf659fd574"
+    },
+    {
+      "instance": 1354,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1354.dcm",
+      "bytes": 721516,
+      "sha256": "f4688fbfd4cc1cc454083e1b04543ecf5f1d912c8bf192440e54d422f14d68b5"
+    },
+    {
+      "instance": 1355,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1355.dcm",
+      "bytes": 721516,
+      "sha256": "f9ba606ae55ae39104f57abaf697c7644ff06d0aecb75087fb6f0e3b51f5c47b"
+    },
+    {
+      "instance": 1356,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1356.dcm",
+      "bytes": 721516,
+      "sha256": "74bb5cecdb57db3bed58c067fb04b2f609753248e73bb597e2da37ffc5177d08"
+    },
+    {
+      "instance": 1357,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1357.dcm",
+      "bytes": 721516,
+      "sha256": "abc7475c3a425f3f939c9f192918066dddba4e456f62cd001c9e266bfecb1c04"
+    },
+    {
+      "instance": 1358,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1358.dcm",
+      "bytes": 721516,
+      "sha256": "5f0444afb2f71e83ffeb5fc61379ae8a9a7bbb4bd611970f2cd747d912a1dc12"
+    },
+    {
+      "instance": 1359,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1359.dcm",
+      "bytes": 721516,
+      "sha256": "c24e789f97f9edec01f924e4466b8f3a2ee989ed5615d93334a563a9f3dec33d"
+    },
+    {
+      "instance": 1360,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1360.dcm",
+      "bytes": 721516,
+      "sha256": "569e697a02aeb01b79f4864182d20a5dff5afe3e9fa0719336998ab9b56ab99c"
+    },
+    {
+      "instance": 1361,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1361.dcm",
+      "bytes": 721516,
+      "sha256": "c14846d9b51a61ded537ed2d5089f3e76e111eb3524385cb8198518bda6ce356"
+    },
+    {
+      "instance": 1362,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1362.dcm",
+      "bytes": 721516,
+      "sha256": "412c029ec2838dbc0fe085006388e6f9a3456661e95cc620b818c73eaebcdc97"
+    },
+    {
+      "instance": 1363,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1363.dcm",
+      "bytes": 721516,
+      "sha256": "ddece2817cb68ce2274f428b5b97da91ab2778b4c68c83d7e88f6039d3a21b56"
+    },
+    {
+      "instance": 1364,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1364.dcm",
+      "bytes": 721516,
+      "sha256": "e17df907a1d2ebab873192e298915942e377c2ef028005d03591d50480808bd8"
+    },
+    {
+      "instance": 1365,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1365.dcm",
+      "bytes": 721516,
+      "sha256": "477516d0c5d5563f556a78d5bd18d682cae33c9a59a7a9cff64c99d82277dfd3"
+    },
+    {
+      "instance": 1366,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1366.dcm",
+      "bytes": 721516,
+      "sha256": "b14562ccfb919bba20b71163d35e0c83819bb4b80d51b3941be3998ad51c0d71"
+    },
+    {
+      "instance": 1367,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1367.dcm",
+      "bytes": 721516,
+      "sha256": "78fe91480aa126d6c933df7b7097b4e0efb1f18f1edeb1c3d79a0fe40629adbb"
+    },
+    {
+      "instance": 1368,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1368.dcm",
+      "bytes": 721516,
+      "sha256": "ba4ffeb42caeb50183b283b362272bf87e64e32df7fc89c03acc1901f37b6887"
+    },
+    {
+      "instance": 1369,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1369.dcm",
+      "bytes": 721516,
+      "sha256": "e9c826193e1d4cdb93b60f2e9793cad1a08230576cb74a7ab269f56c1f928cb5"
+    },
+    {
+      "instance": 1370,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1370.dcm",
+      "bytes": 721516,
+      "sha256": "0a4e7a8fa4ba7bf392fbcaf2994bebc6c810d9678e45a4ee98feeea993792194"
+    },
+    {
+      "instance": 1371,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1371.dcm",
+      "bytes": 721516,
+      "sha256": "53266c095a237b88a137455ce401afad6346aefdac68584ff8d0490e59947032"
+    },
+    {
+      "instance": 1372,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1372.dcm",
+      "bytes": 721512,
+      "sha256": "9c28f30541e4331d4219093e8c8d66e19ce59b807502dd607f34f1ffeafd5c62"
+    },
+    {
+      "instance": 1373,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1373.dcm",
+      "bytes": 721516,
+      "sha256": "c7a7d68fac823f670f30140cf2c3878dcfbe9aa60fbf42c923e48742a29d59a8"
+    },
+    {
+      "instance": 1374,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1374.dcm",
+      "bytes": 721516,
+      "sha256": "b235b2702df20bfe9c222de351700cf010a3fa7bfe744780883ee49b02470dfc"
+    },
+    {
+      "instance": 1375,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1375.dcm",
+      "bytes": 721516,
+      "sha256": "ea96d02dbf8ef4445fe420339fa4070c55bc9affa9c3b317fae605b0a4f97a0f"
+    },
+    {
+      "instance": 1376,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1376.dcm",
+      "bytes": 721516,
+      "sha256": "6862986d0c8f5d6f16a0719c8d827a9231032049881123364c226e02bb2e7ec8"
+    },
+    {
+      "instance": 1377,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1377.dcm",
+      "bytes": 721516,
+      "sha256": "c86fd625a6041946393db222a599a761869abfa86ef20af414dc82e6c15caef5"
+    },
+    {
+      "instance": 1378,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1378.dcm",
+      "bytes": 721516,
+      "sha256": "9b2b3233866a2e69c3cdec6ad5be1a162562ef8414ad78532ddfcb038236d1d7"
+    },
+    {
+      "instance": 1379,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1379.dcm",
+      "bytes": 721516,
+      "sha256": "7439c1a23055b5cbbd5524fa6ff877046218856385961b5740c84d1d8d2102b0"
+    },
+    {
+      "instance": 1380,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1380.dcm",
+      "bytes": 721516,
+      "sha256": "19bef99fdb5957ad785f55de2133c04147a6aaf36a8c71bf841d4e4bca77bd37"
+    },
+    {
+      "instance": 1381,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1381.dcm",
+      "bytes": 721516,
+      "sha256": "a6bac78d78cb165d6736a484c7054c147130f452f0b2e2ffedcc1a7e45a65e95"
+    },
+    {
+      "instance": 1382,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1382.dcm",
+      "bytes": 721516,
+      "sha256": "e25b3483e64ab763a1a68e41584ae0fa83beb519f685043fd23dd0891b927344"
+    },
+    {
+      "instance": 1383,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1383.dcm",
+      "bytes": 721516,
+      "sha256": "ce252bad8e24e3a2890309041b4138e7f22c49b54ac8612acba061936585e775"
+    },
+    {
+      "instance": 1384,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1384.dcm",
+      "bytes": 721516,
+      "sha256": "470b22aeb73fa7e2db67ccfa4d6e373de07ddce381679aaa8b7f950e7bba2954"
+    },
+    {
+      "instance": 1385,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1385.dcm",
+      "bytes": 721516,
+      "sha256": "917995750dbcbf898bbcf8c25b99f112e498b2464140c769cc991c792cefc139"
+    },
+    {
+      "instance": 1386,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1386.dcm",
+      "bytes": 721516,
+      "sha256": "6608963dba70019b3578e7174f94b9dd7627be72bdbdf68124ba4e846827b6bb"
+    },
+    {
+      "instance": 1387,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1387.dcm",
+      "bytes": 721516,
+      "sha256": "4b1274f8c5abd5f187768a8d2e4adad84a05934910434f7728a5928e8051c64a"
+    },
+    {
+      "instance": 1388,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1388.dcm",
+      "bytes": 721516,
+      "sha256": "c0ed66505240d259997b35842e7e6b40e3f9658d809dcdbf320474d9081a5a0c"
+    },
+    {
+      "instance": 1389,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1389.dcm",
+      "bytes": 721516,
+      "sha256": "df9ca833d7c846efaf2288ae091bcec2a7fd3e3cd7f761d7abb0bec7909dbdee"
+    },
+    {
+      "instance": 1390,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1390.dcm",
+      "bytes": 721516,
+      "sha256": "33eaaa7710be431e82960932a7c360f9678a4d1a8c9a9dceae59e645856a9da0"
+    },
+    {
+      "instance": 1391,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1391.dcm",
+      "bytes": 721516,
+      "sha256": "e026ee7c1b14901b17bd43149bb5943a4016cec775fc4f1b94d2bdb609c0ca72"
+    },
+    {
+      "instance": 1392,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1392.dcm",
+      "bytes": 721516,
+      "sha256": "7af020c03aa31bc06439ce519fb9d9a401fca85274817997dffa706525d6745e"
+    },
+    {
+      "instance": 1393,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1393.dcm",
+      "bytes": 721516,
+      "sha256": "6a2efb3559cc65377804690f5ebbe4ed6c812b7d70945c1b5eff8c6beae77265"
+    },
+    {
+      "instance": 1394,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1394.dcm",
+      "bytes": 721516,
+      "sha256": "657f58ad4a584582cedb49053a7de04ac68f3fd14f1ca827e8814423bfed8b3e"
+    },
+    {
+      "instance": 1395,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1395.dcm",
+      "bytes": 721516,
+      "sha256": "8bfaf20bc5506c213fcece92721014f437b07857f1b48e84a8880addb682ff73"
+    },
+    {
+      "instance": 1396,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1396.dcm",
+      "bytes": 721516,
+      "sha256": "569162bae8a9790e6e2c4c76d43f8fdd3aaef7628519b0bbe71bdb0c13746e2c"
+    },
+    {
+      "instance": 1397,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1397.dcm",
+      "bytes": 721516,
+      "sha256": "16adfdddb378137af905bfb989cc690a5809adf172d300d226c891b9ab431365"
+    },
+    {
+      "instance": 1398,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1398.dcm",
+      "bytes": 721516,
+      "sha256": "5e4ca3a40ef1af7bc42edf51599b12b01d7f646595157c5ba08eeb915a16f7ec"
+    },
+    {
+      "instance": 1399,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1399.dcm",
+      "bytes": 721516,
+      "sha256": "94d1ba33b40443a404af36840ebfe777764102f92d364e4b87063a03ea12f7e9"
+    },
+    {
+      "instance": 1400,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1400.dcm",
+      "bytes": 721516,
+      "sha256": "c503813ce15c0633dbd6f1769d43cb4de771735d50883e26a5b2370b1966353e"
+    },
+    {
+      "instance": 1401,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1401.dcm",
+      "bytes": 721516,
+      "sha256": "b4ef67d96eb626232d7a632948e5a9bff3c05b3a2b809aed1bcc8d3a1ccdda69"
+    },
+    {
+      "instance": 1402,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1402.dcm",
+      "bytes": 721516,
+      "sha256": "e877399138b90f2edca2d8e98533c6bfb769ec75b8735eaa3599a82a23c207cf"
+    },
+    {
+      "instance": 1403,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1403.dcm",
+      "bytes": 721516,
+      "sha256": "ce0ddd1dbd4b8560cfc7842d70f91e778902395c7eda1aad245b84767349a5c7"
+    },
+    {
+      "instance": 1404,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1404.dcm",
+      "bytes": 721516,
+      "sha256": "901fbfaf0be66c861b127a8136c8ed00878276e0bf002147443d68047abf1d6f"
+    },
+    {
+      "instance": 1405,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1405.dcm",
+      "bytes": 721516,
+      "sha256": "0af8687ef2a0087c7a1600ca08ff6ace133f0116605187c3326a552f54429c74"
+    },
+    {
+      "instance": 1406,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1406.dcm",
+      "bytes": 721516,
+      "sha256": "d2dda75e41177b063e4c36d11fb1f4ecd8e3165de11ed11bc80c51b2a9cbba87"
+    },
+    {
+      "instance": 1407,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1407.dcm",
+      "bytes": 721516,
+      "sha256": "d8e3437cd3ea8258554047e00c13024a6bfdfbdcacd8ff34ce3c61f61365b569"
+    },
+    {
+      "instance": 1408,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1408.dcm",
+      "bytes": 721516,
+      "sha256": "90c4855ddcb47afa5f38b59e9119eff23bdb0e6689e363c0599a6604c9cd28cb"
+    },
+    {
+      "instance": 1409,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1409.dcm",
+      "bytes": 721516,
+      "sha256": "2eb0ad6b25215c0c1e7de9b40b002f9d09ca3b9d688df487c495e9ab0cb35457"
+    },
+    {
+      "instance": 1410,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1410.dcm",
+      "bytes": 721516,
+      "sha256": "1d305dadf0562e3d26126e247beeaf53f474d32307f4b56be891b8e45344639c"
+    },
+    {
+      "instance": 1411,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1411.dcm",
+      "bytes": 721516,
+      "sha256": "04fdfea5670394a62bd88fba35b887e946978fb13f454b9526ffb80f2975ccc7"
+    },
+    {
+      "instance": 1412,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1412.dcm",
+      "bytes": 721516,
+      "sha256": "e8c0a01f9cfe8b9d670e50b74516754947745860e45b4b3de1004684a3251dee"
+    },
+    {
+      "instance": 1413,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1413.dcm",
+      "bytes": 721516,
+      "sha256": "fb0eadb4eec251d9dc571ccc4a78eea43554c801681e68a6faecf792ea99f3d0"
+    },
+    {
+      "instance": 1414,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1414.dcm",
+      "bytes": 721516,
+      "sha256": "14b0059ccb05c11c32cd37072a079a143ee07b46b664d0ee1e8650ef243d9b8c"
+    },
+    {
+      "instance": 1415,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1415.dcm",
+      "bytes": 721516,
+      "sha256": "007a96f0690665fa883ebffb99bedab5e993953875afaf6cd791a6374ffaa0b8"
+    },
+    {
+      "instance": 1416,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1416.dcm",
+      "bytes": 721516,
+      "sha256": "4d2fe26b7c2ba5b78547344d67ba658c2b7a04b5061131be25e75d7184f7427c"
+    },
+    {
+      "instance": 1417,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1417.dcm",
+      "bytes": 721516,
+      "sha256": "89fc9011094e43623fde0b848db70e00965a98c8c8bf24f0b49ec93457ffdc8a"
+    },
+    {
+      "instance": 1418,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1418.dcm",
+      "bytes": 721516,
+      "sha256": "d67e0144678e2117de10c194a11d65779b304ca85b5ae19ea3f4f06180d3ef3d"
+    },
+    {
+      "instance": 1419,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1419.dcm",
+      "bytes": 721516,
+      "sha256": "9817b702a106f93fa0e068be6d3d3e142ac81a2b7f82b9d5ac3d2b5d8fbd1ab2"
+    },
+    {
+      "instance": 1420,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1420.dcm",
+      "bytes": 721516,
+      "sha256": "e54cc0f7409d4b9c02b74d38ea96ede84e1b23772d304f1a5162191bfe9e9fe7"
+    },
+    {
+      "instance": 1421,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1421.dcm",
+      "bytes": 721512,
+      "sha256": "eaa4d2ca74afb967d6ee378a3058776c07b8adb78eabe5e0cd105ebc41426b24"
+    },
+    {
+      "instance": 1422,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1422.dcm",
+      "bytes": 721516,
+      "sha256": "f6d74a8e0115e6f096ba0cef0fd4cacae0980a65b86b81a4ef05d4f391251b58"
+    },
+    {
+      "instance": 1423,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1423.dcm",
+      "bytes": 721516,
+      "sha256": "3cca16dad347fcbd0fd0db65770e3b9a03d1bab4457f671a2acda3ed9ea4371d"
+    },
+    {
+      "instance": 1424,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1424.dcm",
+      "bytes": 721516,
+      "sha256": "4177280ec7130ad59144229cab771c3888dab0c8266e9781cd2b68d6a0382336"
+    },
+    {
+      "instance": 1425,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1425.dcm",
+      "bytes": 721516,
+      "sha256": "ab266d86526fd5246c9c49eb90ade4c1e8c391583becb51152a9ba72dd131dfb"
+    },
+    {
+      "instance": 1426,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1426.dcm",
+      "bytes": 721516,
+      "sha256": "61896885a0bebba626f5085ad9ac93e12e2bed99924d1a2d80eb298c6db36a87"
+    },
+    {
+      "instance": 1427,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1427.dcm",
+      "bytes": 721516,
+      "sha256": "883833aaa6f24fd03c50b9c3e8805278b8cd8749e398ec5e8f640e39ea4307c8"
+    },
+    {
+      "instance": 1428,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1428.dcm",
+      "bytes": 721516,
+      "sha256": "23ad7e3502d783a82ef6c7adc9fedb468512adfa4cd05c275ded7be9fae187b9"
+    },
+    {
+      "instance": 1429,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1429.dcm",
+      "bytes": 721516,
+      "sha256": "e11dd853d9bf008d864282e9d11ed9c22c562bc20216c4b3d2171debe8063100"
+    },
+    {
+      "instance": 1430,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1430.dcm",
+      "bytes": 721516,
+      "sha256": "00dd01d8c59439825e3e237606b3efdcc7ace67afa01627c420a2cb15b1875f4"
+    },
+    {
+      "instance": 1431,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1431.dcm",
+      "bytes": 721516,
+      "sha256": "088719389f2ee49625e4ccdae4cd92071f7082381f6a8876484ac525c6ae7f0b"
+    },
+    {
+      "instance": 1432,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1432.dcm",
+      "bytes": 721516,
+      "sha256": "ca23e51830d60d01346f6fe576db4e441efb5b64ce7e7cd12179c75e8a1c1bc2"
+    },
+    {
+      "instance": 1433,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1433.dcm",
+      "bytes": 721516,
+      "sha256": "b2cefd2b9779d00ed468572574fe83b05ae271cb478f0467d4705ee007357347"
+    },
+    {
+      "instance": 1434,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1434.dcm",
+      "bytes": 721516,
+      "sha256": "c8e8e7f9486c4586ec4c49d9386c5e7413e69ea952730a4ca8a4e6bdfb65e477"
+    },
+    {
+      "instance": 1435,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1435.dcm",
+      "bytes": 721516,
+      "sha256": "f094aab2549e9913b30ba8b5a68c0271822d18c7d7055b95a576035ff966dcd4"
+    },
+    {
+      "instance": 1436,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1436.dcm",
+      "bytes": 721516,
+      "sha256": "2356f971640d64463715ea5e6398ebfda19d96af6f0787dafe2564a8f81f73e5"
+    },
+    {
+      "instance": 1437,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1437.dcm",
+      "bytes": 721516,
+      "sha256": "f00c119cac0513146d369d7d1825bbd23137954bb8e405010631f1ba56eac041"
+    },
+    {
+      "instance": 1438,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1438.dcm",
+      "bytes": 721516,
+      "sha256": "3d7c26492d68a4ed674ff66a477a01d89f4dfe3158bc4096dad05b665a1e232a"
+    },
+    {
+      "instance": 1439,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1439.dcm",
+      "bytes": 721516,
+      "sha256": "3c4f2feb0e24d560d638e301a74d528ea1334d4ae00cb65020ab2224d41a4d2a"
+    },
+    {
+      "instance": 1440,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1440.dcm",
+      "bytes": 721516,
+      "sha256": "71bb379679451ab04a8ee504b4a1b22a0167cdf09d6066ff1dbc892841690de7"
+    },
+    {
+      "instance": 1441,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1441.dcm",
+      "bytes": 721516,
+      "sha256": "3356bc44d925a1023032a8209086fd9dc0ef10f4cec53cadde11dd2f1942d588"
+    },
+    {
+      "instance": 1442,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1442.dcm",
+      "bytes": 721516,
+      "sha256": "0f140021b60380030b8bf426fa66cf0d3e05b90a0b3bca042ee21e4f62575fbc"
+    },
+    {
+      "instance": 1443,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1443.dcm",
+      "bytes": 721516,
+      "sha256": "e33eb2cf425e377bf647763a90d0af2d519df4509445c3a32fb5be410fc84625"
+    },
+    {
+      "instance": 1444,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1444.dcm",
+      "bytes": 721516,
+      "sha256": "93965ef422aab8926f146cdf3455c1701cc1c07cf5446c56d5a832fa394f1a09"
+    },
+    {
+      "instance": 1445,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1445.dcm",
+      "bytes": 721516,
+      "sha256": "fb838316ebd57a6dd95327824fc0079502b7bcf1e2e72b8f9f18722163505a14"
+    },
+    {
+      "instance": 1446,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1446.dcm",
+      "bytes": 721516,
+      "sha256": "a191fc7dcb2357023e1fa3b63102bca8697561eb3278034abe371568ee8e1fae"
+    },
+    {
+      "instance": 1447,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1447.dcm",
+      "bytes": 721516,
+      "sha256": "9d0fe77a92825604695d00ef5653c55ce844705658bc38d7d264fb6467cf1935"
+    },
+    {
+      "instance": 1448,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1448.dcm",
+      "bytes": 721516,
+      "sha256": "48097313d7aacc4beb5c88f425994d19f47880dd70b50d4856842624a6022e74"
+    },
+    {
+      "instance": 1449,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1449.dcm",
+      "bytes": 721516,
+      "sha256": "a4e475df8ead1efc9a88a250436b796cdbb54ec929de777c0dc1b2f4018cc4a5"
+    },
+    {
+      "instance": 1450,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1450.dcm",
+      "bytes": 721516,
+      "sha256": "dab5b729766e13096acff3708ab98fb059d7d6783b1e314853b79f77f44ee450"
+    },
+    {
+      "instance": 1451,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1451.dcm",
+      "bytes": 721516,
+      "sha256": "6d3fa41064ad21f1ce424f5110cc93a66f3f89b2829cc21592e84662f6b94dca"
+    },
+    {
+      "instance": 1452,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1452.dcm",
+      "bytes": 721516,
+      "sha256": "f2d697ffdc41381491719b232d57aa5bcb38b20be70c9133b0eadd26dec36600"
+    },
+    {
+      "instance": 1453,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1453.dcm",
+      "bytes": 721516,
+      "sha256": "3f8307e6c15b79550c87448ed95275b7ef9d80f648710a22da2d504f6ef7dd4f"
+    },
+    {
+      "instance": 1454,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1454.dcm",
+      "bytes": 721516,
+      "sha256": "e2ac033c73741f1b5e2c8575a5063b7181eb65c16c0e16c1c9b582d3208ea2cb"
+    },
+    {
+      "instance": 1455,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1455.dcm",
+      "bytes": 721516,
+      "sha256": "42f8c4972e149d3cb24e35c5731fa191cefd75a9357284c2bf3c86f9593a229b"
+    },
+    {
+      "instance": 1456,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1456.dcm",
+      "bytes": 721516,
+      "sha256": "e51be943518c5c51c0751408d5544e47e2f4aec6b0f19c80d7a1f9d1726dba0d"
+    },
+    {
+      "instance": 1457,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1457.dcm",
+      "bytes": 721516,
+      "sha256": "a3fd229f086345dd7239a14a6ddc5384cb4ca75b57b8ee8681d140f7d378e828"
+    },
+    {
+      "instance": 1458,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1458.dcm",
+      "bytes": 721516,
+      "sha256": "74662a230206980cef40ed1b43f1bb045911a89d1e85ceab72017263f1e7b5d5"
+    },
+    {
+      "instance": 1459,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1459.dcm",
+      "bytes": 721516,
+      "sha256": "097d3a136542828b4b18c75ecbc2ff2a84b67c18a138a32e815b9c1bffeeb3f5"
+    },
+    {
+      "instance": 1460,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1460.dcm",
+      "bytes": 721516,
+      "sha256": "a5a1d65048858deb9e6c0d2ea42a9b1f1d375e00459953fbfdc571e402c616dd"
+    },
+    {
+      "instance": 1461,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1461.dcm",
+      "bytes": 721516,
+      "sha256": "faf51e639002adc75b3742a6b008e1df63dd5110f26ef9cf91e36829f679a6ae"
+    },
+    {
+      "instance": 1462,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1462.dcm",
+      "bytes": 721516,
+      "sha256": "b8ff9b0e31d42c981cdb77962b0b09b697e6cf03806709595a0db8598ae9390b"
+    },
+    {
+      "instance": 1463,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1463.dcm",
+      "bytes": 721516,
+      "sha256": "c4ff1febe93c8e437284ecc9beba19734f6eb242c7ded5cecd7112884b8838e4"
+    },
+    {
+      "instance": 1464,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1464.dcm",
+      "bytes": 721516,
+      "sha256": "9346e51c2753efd1bfcba3d0d727d7b66933046955efb69b2a4f55526335da1f"
+    },
+    {
+      "instance": 1465,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1465.dcm",
+      "bytes": 721516,
+      "sha256": "f064091136a52093e368cc2c770c7d7d0c20ad2937a5466657fe6e24b937ee5c"
+    },
+    {
+      "instance": 1466,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1466.dcm",
+      "bytes": 721516,
+      "sha256": "1fbd874e45849b15a49732938fbb498cf03f28c251129eb0e5f36b7f581e187d"
+    },
+    {
+      "instance": 1467,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1467.dcm",
+      "bytes": 721516,
+      "sha256": "fe71c2a93585948b1e11a7d83befc5d02bb98fa56c13c9c5446e101c00ff7cf3"
+    },
+    {
+      "instance": 1468,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1468.dcm",
+      "bytes": 721516,
+      "sha256": "4ae9517ec183be62f137cac31ed179948d08f51f168989e2d54c3ca0af9ec7ed"
+    },
+    {
+      "instance": 1469,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1469.dcm",
+      "bytes": 721516,
+      "sha256": "e790fe0268b66ac387742fb506f35c6d6681a62a16b8be914c4d0edca4781d24"
+    },
+    {
+      "instance": 1470,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1470.dcm",
+      "bytes": 721516,
+      "sha256": "33122d80c3915dbc27125d2cd92a8b17b5cbb5d701933b39d368e8ac9aa2931b"
+    },
+    {
+      "instance": 1471,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1471.dcm",
+      "bytes": 721516,
+      "sha256": "c7f6f443bd0f28d8448fa1d5da3169a6f4521bf1ef3b8e0013d4dd61d1a9feca"
+    },
+    {
+      "instance": 1472,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1472.dcm",
+      "bytes": 721512,
+      "sha256": "326a87d41cf77855f9d7cd7458674eafe010539c238f9f80a5ea69b742de60db"
+    },
+    {
+      "instance": 1473,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1473.dcm",
+      "bytes": 721516,
+      "sha256": "25c7a75dcc49973ffce3a026babfee2e7e12f9005572c3d78622080c7e361ef3"
+    },
+    {
+      "instance": 1474,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1474.dcm",
+      "bytes": 721516,
+      "sha256": "e44f51904c639b6b5b642d65a811ab5e72f053a58b6ca1b1c062a563cb6a2719"
+    },
+    {
+      "instance": 1475,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1475.dcm",
+      "bytes": 721516,
+      "sha256": "94ae29eb132156cbaf846e07cbec52fd3ae0f0bf11e8ea53b6acc883008c482f"
+    },
+    {
+      "instance": 1476,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1476.dcm",
+      "bytes": 721516,
+      "sha256": "4b2acc446d9927260d36ecfa5dc175ebe24c57c868fca2478b185825b6f84645"
+    },
+    {
+      "instance": 1477,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1477.dcm",
+      "bytes": 721516,
+      "sha256": "633111f711b62ac7499945c268ae93867d399caf0e1b26ad83c65b5189174280"
+    },
+    {
+      "instance": 1478,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1478.dcm",
+      "bytes": 721516,
+      "sha256": "a367de3187d421ef984172a89f4a187490591f7d9d2e24a780aac892d42e9bbf"
+    },
+    {
+      "instance": 1479,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1479.dcm",
+      "bytes": 721516,
+      "sha256": "aa545ed764626de8b51f7b74ab5f574c81e1b420660baba45227f9cae7aae77c"
+    },
+    {
+      "instance": 1480,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1480.dcm",
+      "bytes": 721516,
+      "sha256": "abcdcb7f239dad09dd1585e5e3f192a2a3c030d72353d2dbefb2a74206b67cfa"
+    },
+    {
+      "instance": 1481,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1481.dcm",
+      "bytes": 721516,
+      "sha256": "c9cab33eb0838e3ccdc58073b1ea6fb738099c49e99a2d133ef4e46fce948dd0"
+    },
+    {
+      "instance": 1482,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1482.dcm",
+      "bytes": 721516,
+      "sha256": "49b80a0e98eaae0dba4ef18c2f6fea871fb2726d1b8ec6fca31c91795c344150"
+    },
+    {
+      "instance": 1483,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1483.dcm",
+      "bytes": 721516,
+      "sha256": "246fc9de0edf6a378f24fba90bf9db347fff7635e5bdb78c1e3531f228587b7f"
+    },
+    {
+      "instance": 1484,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1484.dcm",
+      "bytes": 721516,
+      "sha256": "daa1a606f9d00994528cac47a37247c082b284fa321d7c1c004c3f74070186be"
+    },
+    {
+      "instance": 1485,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1485.dcm",
+      "bytes": 721516,
+      "sha256": "d586905058449275ede5f0e6af091cc9d03be572ca322857e771bfad23f25ce0"
+    },
+    {
+      "instance": 1486,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1486.dcm",
+      "bytes": 721516,
+      "sha256": "0c70f3623a0338e4de65f8dcfca5b0127adf86bbec56b6d1b73a0f63b80d3cbf"
+    },
+    {
+      "instance": 1487,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1487.dcm",
+      "bytes": 721516,
+      "sha256": "79181776a132a0e7f1ed9a8636c297c4cf8fbe12c0d0eca665a9b610c7f80e5a"
+    },
+    {
+      "instance": 1488,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1488.dcm",
+      "bytes": 721516,
+      "sha256": "e9496bb81c51dacc14cb9ed1e1e4df68cfa9a2b44f3c40685130192d741deadf"
+    },
+    {
+      "instance": 1489,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1489.dcm",
+      "bytes": 721516,
+      "sha256": "a18407a4604b5034ef23d05de9f78650c4bae61d65abced44256e5c7a250be43"
+    },
+    {
+      "instance": 1490,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1490.dcm",
+      "bytes": 721516,
+      "sha256": "2f99203b2296ee33334fe1375834aeed9eb68ba04135faf6b4ceb82afc3dbf69"
+    },
+    {
+      "instance": 1491,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1491.dcm",
+      "bytes": 721516,
+      "sha256": "f00b75472a273b54e4f349c3ba7fc5bd1cfec4e507e104a7543a2aba08cda7fc"
+    },
+    {
+      "instance": 1492,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1492.dcm",
+      "bytes": 721516,
+      "sha256": "fde59e2dcc8437832062935ad55714261ac5654d1df88b2191fa46fc8a2c9093"
+    },
+    {
+      "instance": 1493,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1493.dcm",
+      "bytes": 721516,
+      "sha256": "25d7dad6c7faf5b65d8eb7be7b8a313562eccaf9fa167f39d6b0a68bbeaf77f0"
+    },
+    {
+      "instance": 1494,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1494.dcm",
+      "bytes": 721516,
+      "sha256": "9d90f419541f2a52d3b1fff163bbd6a570f3703b67568e31015235710a95b0df"
+    },
+    {
+      "instance": 1495,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1495.dcm",
+      "bytes": 721516,
+      "sha256": "a7d9a986889c5c6be3e799bed1d83bf5425e26686a9a1062549270b2df63fee9"
+    },
+    {
+      "instance": 1496,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1496.dcm",
+      "bytes": 721516,
+      "sha256": "d816a3f02282a276a51eb1de1e2ed39969e6409e7208fe8d287c1c807254540f"
+    },
+    {
+      "instance": 1497,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1497.dcm",
+      "bytes": 721516,
+      "sha256": "9133b3189f42b6ee6f899cdf5381b99106ad6c6ba4aba0aa7cc00ab848171bd6"
+    },
+    {
+      "instance": 1498,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1498.dcm",
+      "bytes": 721516,
+      "sha256": "918aa55be2952b18148a16df54f3bc6dc1f4384a74435ad585eb7e7030367481"
+    },
+    {
+      "instance": 1499,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1499.dcm",
+      "bytes": 721516,
+      "sha256": "d452b1c83079adfd8a2fbe45f11548fc57223ec5107857401234dd7f68f77828"
+    },
+    {
+      "instance": 1500,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1500.dcm",
+      "bytes": 721516,
+      "sha256": "ee136f785b6e295d0e2ab34a209481870b16a60bbc9992201bf9fee385236248"
+    },
+    {
+      "instance": 1501,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1501.dcm",
+      "bytes": 721516,
+      "sha256": "a567577cd3c75fecef18b98ce8354d968fc1545ee41295f597b2f02c2b9d4c3c"
+    },
+    {
+      "instance": 1502,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1502.dcm",
+      "bytes": 721516,
+      "sha256": "a598215e4a31d94b9f4597b9e83da35acbe775924296d3886d1026ee5a4b7452"
+    },
+    {
+      "instance": 1503,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1503.dcm",
+      "bytes": 721516,
+      "sha256": "5e27bd62f6b3c1aa858b2e13aeb1480d3f7178f07959babb7808a57ffd86dcf1"
+    },
+    {
+      "instance": 1504,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1504.dcm",
+      "bytes": 721516,
+      "sha256": "440ca81c182505dcb3a2ffc3071fe0606264204c2f34b6b9863115ad33483a5a"
+    },
+    {
+      "instance": 1505,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1505.dcm",
+      "bytes": 721516,
+      "sha256": "bba9e27a6641c37b6e1712173fcf3f56895fa30d5331c3b82f0f2903ef06f17e"
+    },
+    {
+      "instance": 1506,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1506.dcm",
+      "bytes": 721516,
+      "sha256": "3efe91db6fac26507bd40271eb67328c629ba90918ca70022cb94ea32860ba6e"
+    },
+    {
+      "instance": 1507,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1507.dcm",
+      "bytes": 721516,
+      "sha256": "7c2c9a360dc2c5844c1c9e01f39953dba550abd16ee8196eeb6ca3e6597711db"
+    },
+    {
+      "instance": 1508,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1508.dcm",
+      "bytes": 721516,
+      "sha256": "7ad5a6c3312bea0b018c3cdb8d97457ba5740ed198ab6a9011dfff37cd97caa4"
+    },
+    {
+      "instance": 1509,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1509.dcm",
+      "bytes": 721516,
+      "sha256": "71d67cc20694425df69a7f8da072ae20837cd849763a566e188b98dbaa2607dd"
+    },
+    {
+      "instance": 1510,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1510.dcm",
+      "bytes": 721516,
+      "sha256": "5de5256527f0dd609d4317fa4275abcc5d3d5fa2c0759c8c14d678fa7ee45489"
+    },
+    {
+      "instance": 1511,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1511.dcm",
+      "bytes": 721516,
+      "sha256": "3cb878c06f5a22a6021fde2928b977452c3c0c678b06d3a76344acce9c5bcc6e"
+    },
+    {
+      "instance": 1512,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1512.dcm",
+      "bytes": 721516,
+      "sha256": "fb0d37ab2a21e2e8a5cd95ca12dcd9665b60baef395e23caf8ce362faea35f9d"
+    },
+    {
+      "instance": 1513,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1513.dcm",
+      "bytes": 721516,
+      "sha256": "ef949eea6c941c6da98c65aede616ec267acfc97201514d4d057dc2c91a7924c"
+    },
+    {
+      "instance": 1514,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1514.dcm",
+      "bytes": 721516,
+      "sha256": "c7bd6ad68133446557ce62d8d5c8d16c3ccdb596c4faff4d6571e55e0febb8f4"
+    },
+    {
+      "instance": 1515,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1515.dcm",
+      "bytes": 721516,
+      "sha256": "a3a9d116874ee3b47422043efd2e7f3e0bdac9bfc98e20d856423b2419e126eb"
+    },
+    {
+      "instance": 1516,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1516.dcm",
+      "bytes": 721516,
+      "sha256": "88c5aafedee7705659a7f8b46e080f74a082451e0ea4df36d431e26e6a29cb80"
+    },
+    {
+      "instance": 1517,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1517.dcm",
+      "bytes": 721516,
+      "sha256": "75c428854f43da3751c496652dbe9f5b6a1cbb5c85106747e3bf3629fa5c372c"
+    },
+    {
+      "instance": 1518,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1518.dcm",
+      "bytes": 721516,
+      "sha256": "8e34cd2ad2921c0d18719544887207083cd654142f8f765444d34981f981888c"
+    },
+    {
+      "instance": 1519,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1519.dcm",
+      "bytes": 721516,
+      "sha256": "935416f1dae719d8715b2b831618be72a7c638f1daa4db3bc922717140e1295c"
+    },
+    {
+      "instance": 1520,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1520.dcm",
+      "bytes": 721516,
+      "sha256": "7b9cbcabd5247fde889848c58c185e3fd0c00a20cc51c4feea700ea4c5bb4a54"
+    },
+    {
+      "instance": 1521,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1521.dcm",
+      "bytes": 721516,
+      "sha256": "77a98e0f795681a9395a9705483d6be309edfae9438bdf5e2ad63ab543a95024"
+    },
+    {
+      "instance": 1522,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1522.dcm",
+      "bytes": 721516,
+      "sha256": "c3533040c91261b62809a56043843555e334fc52982c920905bb603b2e98ccf2"
+    },
+    {
+      "instance": 1523,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1523.dcm",
+      "bytes": 721516,
+      "sha256": "c3891dc8841c3b71962697c290e67b57c7131430106b5d4df2da6ce7415e4468"
+    },
+    {
+      "instance": 1524,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1524.dcm",
+      "bytes": 721516,
+      "sha256": "da9232b026226a69d3f27018b3e439f079c24d17f9ed49a565fe03a9443b1611"
+    },
+    {
+      "instance": 1525,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1525.dcm",
+      "bytes": 721516,
+      "sha256": "95c1f2a085e3c5133fb061e04a22ac5e34db0ed3cc491b9d94543f5ff9505aa5"
+    },
+    {
+      "instance": 1526,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1526.dcm",
+      "bytes": 721516,
+      "sha256": "d3f8eba1f0acc229d6085bcdffa9da7ea46a08e5d2e46dd4a132db1133bfbd80"
+    },
+    {
+      "instance": 1527,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1527.dcm",
+      "bytes": 721516,
+      "sha256": "d4ee603d27d1dccee49032e7ebfc49a3735cadb43b36815c5958192371f4c067"
+    },
+    {
+      "instance": 1528,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1528.dcm",
+      "bytes": 721516,
+      "sha256": "af1aa5e7568ef249d53ea1f9d29c5bc45c591126c0dc5eb3d02a4b61aa6efb1c"
+    },
+    {
+      "instance": 1529,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1529.dcm",
+      "bytes": 721516,
+      "sha256": "7e2dfae294fa7bc8e4be445d04a1be3e5b8cbab3edac401db1e42d246c677f74"
+    },
+    {
+      "instance": 1530,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1530.dcm",
+      "bytes": 721516,
+      "sha256": "71bf938cd0580cfc149173fc620926b4b261f507e268a63086797ba350ca7d3c"
+    },
+    {
+      "instance": 1531,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1531.dcm",
+      "bytes": 721516,
+      "sha256": "bcfda222c1d8cc84f1f0e320c82b6877d665df66175e44b3517185c08c8c77e5"
+    },
+    {
+      "instance": 1532,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1532.dcm",
+      "bytes": 721516,
+      "sha256": "fad0efedbe60d400df601417547405c3b5266fc4493c5fa503456f10dfae9307"
+    },
+    {
+      "instance": 1533,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1533.dcm",
+      "bytes": 721516,
+      "sha256": "9d0c912131bc665e60cda37862f2691142259ab8046ef60260e4b0f578027039"
+    },
+    {
+      "instance": 1534,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1534.dcm",
+      "bytes": 721516,
+      "sha256": "69e1a5217f0d0f7aad2a9b4c5794a168f3a72f2eadd10d79c6b97fc42946d6c4"
+    },
+    {
+      "instance": 1535,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1535.dcm",
+      "bytes": 721516,
+      "sha256": "10ac70aaa7b677d0806e24153a55b278221e13ea1bc1db73f3b6de1689e91c39"
+    },
+    {
+      "instance": 1536,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1536.dcm",
+      "bytes": 721516,
+      "sha256": "8a90d4f1017b958e862ec02fa7e62a114ce22cc4167c0bcf22043c98184b3bca"
+    },
+    {
+      "instance": 1537,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1537.dcm",
+      "bytes": 721516,
+      "sha256": "c2af4b4cc2eb90c6002d06877b8d45a162b48a449472e8dd5a3bcba773605cc0"
+    },
+    {
+      "instance": 1538,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1538.dcm",
+      "bytes": 721516,
+      "sha256": "36ec992cc5e322b560ba463b74ed11a5e9d1173d5e8f0b219beddd787b9ac709"
+    },
+    {
+      "instance": 1539,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1539.dcm",
+      "bytes": 721516,
+      "sha256": "9e4e164a35a6f58e6d4df75299f53e1c2b1f6012b3304dfa14cc668c628321fc"
+    },
+    {
+      "instance": 1540,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1540.dcm",
+      "bytes": 721516,
+      "sha256": "f5cce8e71fcec6f459b1e4b6dd011a7c02fb6aaf9eda4f02e97402cd181cc54f"
+    },
+    {
+      "instance": 1541,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1541.dcm",
+      "bytes": 721516,
+      "sha256": "32650d6f06c3d7ef164113080351c0f23ab5b8bdd3ec9549d178bd66f98fa471"
+    },
+    {
+      "instance": 1542,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1542.dcm",
+      "bytes": 721516,
+      "sha256": "0acb772d5a75f20fb0b9daed24bfd131c170806f20bfa166a67be486eaa74df2"
+    },
+    {
+      "instance": 1543,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1543.dcm",
+      "bytes": 721516,
+      "sha256": "ecc6805c25e89211d2e4fcfe8178d4b941304f887322d76fdd922762a95f7523"
+    },
+    {
+      "instance": 1544,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1544.dcm",
+      "bytes": 721516,
+      "sha256": "8730391a62decebf80384a6ae8c8e53bcbf5ea634d23d8f6a03f2f725d235ef9"
+    },
+    {
+      "instance": 1545,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1545.dcm",
+      "bytes": 721516,
+      "sha256": "88ce5abc74da7c069627fa1f02567d6ffba0a05584ebf037fa525243c7fb6a0e"
+    },
+    {
+      "instance": 1546,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1546.dcm",
+      "bytes": 721516,
+      "sha256": "7898340bbe20cb950e8f436ef8de336158fe8c074c98dec925b71309d2d72577"
+    },
+    {
+      "instance": 1547,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1547.dcm",
+      "bytes": 721516,
+      "sha256": "4b35a1c7c8ba3af79990c17b357aa119d272ce8224d2df5aeec833ad298f2f6c"
+    },
+    {
+      "instance": 1548,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1548.dcm",
+      "bytes": 721516,
+      "sha256": "c9f3e585880ad6ef36e8a6b54c183a22a8d27b0cb2c62a43094a6326731cd98c"
+    },
+    {
+      "instance": 1549,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1549.dcm",
+      "bytes": 721516,
+      "sha256": "3b27ab1c079fa8276945c22aabf41e1da3955cd0e0da9397111e6bf82a37ff39"
+    },
+    {
+      "instance": 1550,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1550.dcm",
+      "bytes": 721516,
+      "sha256": "7bf3a1e069f25d4a9db9426c9ddf3bdc248e08bdd83110ac77617059435a7955"
+    },
+    {
+      "instance": 1551,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1551.dcm",
+      "bytes": 721516,
+      "sha256": "3e3f547c9f03341431c0793dea35921a67ee61a9544acba74f7ce74412de9bd1"
+    },
+    {
+      "instance": 1552,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1552.dcm",
+      "bytes": 721516,
+      "sha256": "88853ce913a4233aace4f1b5dd4c38c65aae73c3ebd0f57ef74b625d7c2718d3"
+    },
+    {
+      "instance": 1553,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1553.dcm",
+      "bytes": 721516,
+      "sha256": "3c9795ed9cf07f335e36cae83fbc3bc7814f6190ccc5c80a3ec68ca1d76a5f3c"
+    },
+    {
+      "instance": 1554,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1554.dcm",
+      "bytes": 721516,
+      "sha256": "560e040c0a964e38e6fee23947c1c9137aa1e9b3597cfb86610f2ac442350771"
+    },
+    {
+      "instance": 1555,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1555.dcm",
+      "bytes": 721516,
+      "sha256": "4d75e3d3d48b9a7e8cbffe76b97eab70f38320b21c65ac889dafbf9be976d0c0"
+    },
+    {
+      "instance": 1556,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1556.dcm",
+      "bytes": 721516,
+      "sha256": "455937ce410db37a16804c98954c97233a6967bb0919eac9b593d4462c32180b"
+    },
+    {
+      "instance": 1557,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1557.dcm",
+      "bytes": 721516,
+      "sha256": "d4b691393acdd9347d05c75d084552eb25e3f5e88babd9652aa01f4026b50649"
+    },
+    {
+      "instance": 1558,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1558.dcm",
+      "bytes": 721516,
+      "sha256": "bfb366e112a5d9d33f62c8900ab7c9946faae6a836eb9f4b313dacd4f97c76cd"
+    },
+    {
+      "instance": 1559,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1559.dcm",
+      "bytes": 721516,
+      "sha256": "3509f2b49e8e18cadd06f43d407a0910527005dea39fc2b1da7fe3c4bf9502a7"
+    },
+    {
+      "instance": 1560,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1560.dcm",
+      "bytes": 721516,
+      "sha256": "1b854d025e3b02705d3b0574ce0aa6df0b67616dd17bcf9439c6b3d5bca94550"
+    },
+    {
+      "instance": 1561,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1561.dcm",
+      "bytes": 721516,
+      "sha256": "e2c8b88fd086b242e02ecd0e4ea2ba417265e89b80a786c56e8407bb0797cfc9"
+    },
+    {
+      "instance": 1562,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1562.dcm",
+      "bytes": 721516,
+      "sha256": "d5ee09d56544b64281b9d04803a4e944c9efcb084294e74417f37ebd00bf63bb"
+    },
+    {
+      "instance": 1563,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1563.dcm",
+      "bytes": 721516,
+      "sha256": "18b57f8570ea093355cad444f89797f8dec60cebf1505314fce97df12a164aa8"
+    },
+    {
+      "instance": 1564,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1564.dcm",
+      "bytes": 721516,
+      "sha256": "3a2bcc32eac686075b108c686d320df6aae49bc3bddcabf61268ba0be6ebd38f"
+    },
+    {
+      "instance": 1565,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1565.dcm",
+      "bytes": 721516,
+      "sha256": "6dd29998165881f8f64900f6ce65c3bb54934cf2559213b1ec0e8df9c9d7154d"
+    },
+    {
+      "instance": 1566,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1566.dcm",
+      "bytes": 721516,
+      "sha256": "87f93735a1ece092b16f9d997a618e05fdf636085c4be1df2a59b535012d1a98"
+    },
+    {
+      "instance": 1567,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1567.dcm",
+      "bytes": 721516,
+      "sha256": "16ed206131434149764dbf4e845fdbe97e202d85fc3e1ac286d4270e590df7eb"
+    },
+    {
+      "instance": 1568,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1568.dcm",
+      "bytes": 721516,
+      "sha256": "025996de7e757533b600a29b8062b9c30b6a10cdcbf097a74df12e5da623f231"
+    },
+    {
+      "instance": 1569,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1569.dcm",
+      "bytes": 721516,
+      "sha256": "0811fb730316400eb63c8ca0c94cc430f7e65a1302eb3db8f6de5f04bff8e94d"
+    },
+    {
+      "instance": 1570,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1570.dcm",
+      "bytes": 721516,
+      "sha256": "7c3f63f86003591f4dc88de6f6347711225e5d6f8c32ca5e709e4b6e6271c739"
+    },
+    {
+      "instance": 1571,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1571.dcm",
+      "bytes": 721516,
+      "sha256": "f76ba8e2d0a157de3b00b0892e949dfb9d1e3ff234c1fe03a8c47cfb1647361f"
+    },
+    {
+      "instance": 1572,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1572.dcm",
+      "bytes": 721512,
+      "sha256": "b3a3e6279fbba0e561afae24ec80b2c80baf2b62046ea0eca47a3195d8dad6a5"
+    },
+    {
+      "instance": 1573,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1573.dcm",
+      "bytes": 721516,
+      "sha256": "cefb27448bc6ae84a75f15a7228e43231ad1f2a7b059c78c49148c4c92e05eeb"
+    },
+    {
+      "instance": 1574,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1574.dcm",
+      "bytes": 721516,
+      "sha256": "ddff7f5c7d520429e07b3358656dbee686b90d44f2941f6eb9ae3db30238a634"
+    },
+    {
+      "instance": 1575,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1575.dcm",
+      "bytes": 721516,
+      "sha256": "8a6ad914891570ebd64ccf93c593a8dc57f513006444259b0d83924e22863713"
+    },
+    {
+      "instance": 1576,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1576.dcm",
+      "bytes": 721516,
+      "sha256": "ced7597edfdc60eac0d51c57abb61c1d750d5e3d7e04117c02f117ad54e4bfad"
+    },
+    {
+      "instance": 1577,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1577.dcm",
+      "bytes": 721516,
+      "sha256": "3bd34023a70c59fd61db456d3d7638a0c213c3bf08c9be5d92f35825c6cc5908"
+    },
+    {
+      "instance": 1578,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1578.dcm",
+      "bytes": 721516,
+      "sha256": "1a91a5b2b78b0118bf960acc071bf4a777b5e99eefe0102aa53ad1d21589aa18"
+    },
+    {
+      "instance": 1579,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1579.dcm",
+      "bytes": 721516,
+      "sha256": "8df15be1c4ef0c8195ada7142a26205451616dd36e8d70e0556871a2779737b1"
+    },
+    {
+      "instance": 1580,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1580.dcm",
+      "bytes": 721516,
+      "sha256": "817df28429e7523512980059a7e37a84cfdccc7a3dca5fbfed3470665cb391e8"
+    },
+    {
+      "instance": 1581,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1581.dcm",
+      "bytes": 721516,
+      "sha256": "aea21d927355bfdabf93af2b2a48e8cb83f44c5dd26e78ba0f5e4a3790f8863a"
+    },
+    {
+      "instance": 1582,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1582.dcm",
+      "bytes": 721516,
+      "sha256": "789efdf21729e58b06c112066a7061fc39476a9ce5fad71af7d1a3fbce2d10b2"
+    },
+    {
+      "instance": 1583,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1583.dcm",
+      "bytes": 721516,
+      "sha256": "324234f9c4551c2f8a2299b48abf04c18c45ffd2c4bc55e7b403c32f530769b6"
+    },
+    {
+      "instance": 1584,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1584.dcm",
+      "bytes": 721516,
+      "sha256": "cb6c1c82bfbd78fecfb67b8380265d20946a399227cf17cb73d1948a57dacc67"
+    },
+    {
+      "instance": 1585,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1585.dcm",
+      "bytes": 721516,
+      "sha256": "f264da3bf6d1627d50bd0ea201b05461ccf550fa59764687cd152d976d81df86"
+    },
+    {
+      "instance": 1586,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1586.dcm",
+      "bytes": 721516,
+      "sha256": "2000be3441603c9fd24b164c3f6d3193b726945487d9b12810ec76379e6f58bc"
+    },
+    {
+      "instance": 1587,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1587.dcm",
+      "bytes": 721516,
+      "sha256": "be02d356e597300d5b7cd15c7b0449ddf06cbf5988e672b4e2b0264d1b9f9754"
+    },
+    {
+      "instance": 1588,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1588.dcm",
+      "bytes": 721516,
+      "sha256": "eacb22dc2226c0e66339ae9b7d174ab7423b24be7c6c826f7f501497e9b8d5af"
+    },
+    {
+      "instance": 1589,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1589.dcm",
+      "bytes": 721516,
+      "sha256": "4df1c3f8549da76f5b8153b84619f54f68f2b715944f44bcc3fd9c69edcbab6f"
+    },
+    {
+      "instance": 1590,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1590.dcm",
+      "bytes": 721516,
+      "sha256": "024f8d03aeadd8d38f7fbd13069e2d0c92c3d2252d7faaae14479d17d05974d3"
+    },
+    {
+      "instance": 1591,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1591.dcm",
+      "bytes": 721516,
+      "sha256": "fadfd0b371ca5be978d9da476fca9e9e240b65e38d144c9023f76dc153c7df74"
+    },
+    {
+      "instance": 1592,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1592.dcm",
+      "bytes": 721516,
+      "sha256": "27bfbf3a1197425b8f84e1d745d5a83abfbf11b7fac01cca7813a7afdc519b42"
+    },
+    {
+      "instance": 1593,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1593.dcm",
+      "bytes": 721516,
+      "sha256": "d2e47ed2488562dca2de39d3cd60263e7a5d72f32149c0a25c37ffd26f1f8ad3"
+    },
+    {
+      "instance": 1594,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1594.dcm",
+      "bytes": 721516,
+      "sha256": "532ae1a60caa15c639d23faca7a6d7997691d7dadcf250f98da42db85ca2cb05"
+    },
+    {
+      "instance": 1595,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1595.dcm",
+      "bytes": 721516,
+      "sha256": "ce0fd7fe22cbee30e584cff386c40a7b7c2d63a3801f5193055a1551e12d51b2"
+    },
+    {
+      "instance": 1596,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1596.dcm",
+      "bytes": 721516,
+      "sha256": "f7e9a9e3df7b017b1f5e335bb1e04998a8c1eb89c48d17069bd0f2e92e238b02"
+    },
+    {
+      "instance": 1597,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1597.dcm",
+      "bytes": 721516,
+      "sha256": "551e0587dc0677cb01850b2ebeef7fd2be36d48be843aa7e8a182d9426e0571e"
+    },
+    {
+      "instance": 1598,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1598.dcm",
+      "bytes": 721516,
+      "sha256": "840310a5890bbcaf1d651eb36a46e9cffc3bb8ff0f71f2ddc8cd8a45441cf4ee"
+    },
+    {
+      "instance": 1599,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1599.dcm",
+      "bytes": 721516,
+      "sha256": "65511ba1e535549e2efe19844c9c26e3ca8778f1d1c4b22d97ff19db908d263f"
+    },
+    {
+      "instance": 1600,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1600.dcm",
+      "bytes": 721516,
+      "sha256": "5b151f7460203b91a706294f48c834dd29fa3d475991bb4846f244f7d4510cbd"
+    },
+    {
+      "instance": 1601,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1601.dcm",
+      "bytes": 721516,
+      "sha256": "55a23a0541a302019875982cd400719f72facbaf1a180afaafa0d0a24ffb78d1"
+    },
+    {
+      "instance": 1602,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1602.dcm",
+      "bytes": 721516,
+      "sha256": "585046b4d732dcdda014467aaa3238f7d1994db46db63c383beb488564a2d338"
+    },
+    {
+      "instance": 1603,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1603.dcm",
+      "bytes": 721516,
+      "sha256": "f663091862bdebe44105eb4b59a5f816bf969662f6a25e86bc83ac048ad34298"
+    },
+    {
+      "instance": 1604,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1604.dcm",
+      "bytes": 721516,
+      "sha256": "b124fc421e366b0e5781018716aadec6902427f6f479f5e41ccb5155f148150d"
+    },
+    {
+      "instance": 1605,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1605.dcm",
+      "bytes": 721516,
+      "sha256": "d08b6fd6e9193dc608d1f08be25fd7da3de514d060487c7e20cb87289ce41180"
+    },
+    {
+      "instance": 1606,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1606.dcm",
+      "bytes": 721516,
+      "sha256": "af893ece4f24dead6aa1041c2dbf2cee45465ddbb7a43dc45187194ad0064793"
+    },
+    {
+      "instance": 1607,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1607.dcm",
+      "bytes": 721516,
+      "sha256": "0fae88a528f622909c99a6b8af1bb9633fdf580d7ddbb452b13c3b7c579fc080"
+    },
+    {
+      "instance": 1608,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1608.dcm",
+      "bytes": 721516,
+      "sha256": "f59250c9909adbed8cc9f7230febe5d3e6b881933ecb64fbc84ae823961023fc"
+    },
+    {
+      "instance": 1609,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1609.dcm",
+      "bytes": 721516,
+      "sha256": "9901a51efc9c1d4a4f26faf628b1849ffc3e1727dc4b815525eb445f41e6b5de"
+    },
+    {
+      "instance": 1610,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1610.dcm",
+      "bytes": 721516,
+      "sha256": "0ef19613c1e417377047ed2d8529403e8f4c8e86f40b7077e9558b1759ffa004"
+    },
+    {
+      "instance": 1611,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1611.dcm",
+      "bytes": 721516,
+      "sha256": "360cfb492c8221955204f5d05fc0cd4beb0b954a7d66199651031e01d001d6fc"
+    },
+    {
+      "instance": 1612,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1612.dcm",
+      "bytes": 721516,
+      "sha256": "9dd49dd0c5e826c120608a98f0a07aba250c6fd2f6f3a475a2a91ca001f0f7da"
+    },
+    {
+      "instance": 1613,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1613.dcm",
+      "bytes": 721516,
+      "sha256": "c5af12cef6e0c6b112b985a1f5c43df22e17937e47ba20e6a97a042c6820d58c"
+    },
+    {
+      "instance": 1614,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1614.dcm",
+      "bytes": 721516,
+      "sha256": "dfe93fdddc4b5c45881745a6a4427932b9439edb689bef0394a165ff424898a9"
+    },
+    {
+      "instance": 1615,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1615.dcm",
+      "bytes": 721516,
+      "sha256": "2fb9ed45228c011a24e346759900a19c42d1668bdcc6bef602525716f873a507"
+    },
+    {
+      "instance": 1616,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1616.dcm",
+      "bytes": 721516,
+      "sha256": "74aa2ef24c4b9cec2aa828def766744faf65bf98cdabd48fd5ff9bb937cbcfa2"
+    },
+    {
+      "instance": 1617,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1617.dcm",
+      "bytes": 721516,
+      "sha256": "bfcc09ff422b6a2870f59f47cfbf9e52ee3be143100ed3c45ed9733bd8055d37"
+    },
+    {
+      "instance": 1618,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1618.dcm",
+      "bytes": 721516,
+      "sha256": "deb8fa54f3537ebf1ea7f2c538e5a63ecd6a989acf23a0a38cc2fed7ad06979f"
+    },
+    {
+      "instance": 1619,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1619.dcm",
+      "bytes": 721516,
+      "sha256": "649770e62d574b21be45933cac59df64a3c73796222ae67f29198f5471e76790"
+    },
+    {
+      "instance": 1620,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1620.dcm",
+      "bytes": 721516,
+      "sha256": "8eed1d5f75de67683e87c915dd02ae40358b360f7e54f903b545abcf3c0f3339"
+    },
+    {
+      "instance": 1621,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1621.dcm",
+      "bytes": 721516,
+      "sha256": "8ee1068868b415ebbdd1920f2d383b12905a8db896b9db95a24b239fc35025c7"
+    },
+    {
+      "instance": 1622,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1622.dcm",
+      "bytes": 721516,
+      "sha256": "fdcb2ac2a31b5ca1153b3534233800fcb6d40c0446f7f10e383db4893c171880"
+    },
+    {
+      "instance": 1623,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1623.dcm",
+      "bytes": 721516,
+      "sha256": "9615bb750aa51a41d0f2433118a025b055b3b6c867d83774a1b7f48c76098d60"
+    },
+    {
+      "instance": 1624,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1624.dcm",
+      "bytes": 721516,
+      "sha256": "5c846c22a3aff68647d37b2d1ff90945aa909c608476d15e17cc91c7539e6311"
+    },
+    {
+      "instance": 1625,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1625.dcm",
+      "bytes": 721516,
+      "sha256": "f7c4f95d130ae528ae495b23c4482134b736927a55d5027f44e0b3f401ec0d5d"
+    },
+    {
+      "instance": 1626,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1626.dcm",
+      "bytes": 721516,
+      "sha256": "827712284543be351b025f59578d9fa227d57c5ef50ce5d59d3dc07ca17beb58"
+    },
+    {
+      "instance": 1627,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1627.dcm",
+      "bytes": 721516,
+      "sha256": "dd12dc2c352659067a2a0a50fbb15b442aed5270a68b93dac64fad46676c7118"
+    },
+    {
+      "instance": 1628,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1628.dcm",
+      "bytes": 721516,
+      "sha256": "284dad01a18fb21bcff61da920a63e9f85d6342a425caca1ec7a6b81f10b2786"
+    },
+    {
+      "instance": 1629,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1629.dcm",
+      "bytes": 721516,
+      "sha256": "5d04cc634f028c43f3d5930b021787496cc904d0d6d2e0c698e949ecfd5f085e"
+    },
+    {
+      "instance": 1630,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1630.dcm",
+      "bytes": 721516,
+      "sha256": "b5841902a899ebfd5c7b812fba7f6ab9794c3eef3e204d487b9d7f82f06cd417"
+    },
+    {
+      "instance": 1631,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1631.dcm",
+      "bytes": 721516,
+      "sha256": "0853cac7f04ebc307f2a77d6ddd93eec71e9c776dfaeeac662af8521ee9d8240"
+    },
+    {
+      "instance": 1632,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1632.dcm",
+      "bytes": 721516,
+      "sha256": "7e63bfd63eb4300d054be612294e12be9547324985fe9ad9ce69a057f5a6cfa8"
+    },
+    {
+      "instance": 1633,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1633.dcm",
+      "bytes": 721516,
+      "sha256": "5f18e1d17b0e29394ddb0b61f91ee6394383af45b246ad8d860bc2ea950965b8"
+    },
+    {
+      "instance": 1634,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1634.dcm",
+      "bytes": 721516,
+      "sha256": "e6b47760099d6f2ae604b1b688c4e2b7621b473a36f5d56321d7c3e74320a630"
+    },
+    {
+      "instance": 1635,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1635.dcm",
+      "bytes": 721516,
+      "sha256": "dabe33fb56b28351d1a477e73e8e264e099ac4a3bf6db3fa082aff726c0b1dad"
+    },
+    {
+      "instance": 1636,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1636.dcm",
+      "bytes": 721516,
+      "sha256": "da7182ebf595bf3bb5ce2b43813a8d8409e27b63c17b80b0727c74c5555584b4"
+    },
+    {
+      "instance": 1637,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1637.dcm",
+      "bytes": 721516,
+      "sha256": "d973d2d7ae30048fe6f020aaa5a40fee13eb93874f40f360a0d7f574f0519b96"
+    },
+    {
+      "instance": 1638,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1638.dcm",
+      "bytes": 721516,
+      "sha256": "718ed4b2ac9a874139c46c1bec2c96dce584b7b539f095b121f949f79c9797c9"
+    },
+    {
+      "instance": 1639,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1639.dcm",
+      "bytes": 721516,
+      "sha256": "be902e2fcdc1a426f98bf2ec00b8364e330b67d30c6095817f57adeb855d6115"
+    },
+    {
+      "instance": 1640,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1640.dcm",
+      "bytes": 721516,
+      "sha256": "57d7dc3418fcfc125f8a406c1cd3115f6f826d064c9623c344a0f0abc16e5645"
+    },
+    {
+      "instance": 1641,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1641.dcm",
+      "bytes": 721516,
+      "sha256": "d96ee57f8c3a90b1765d3d50b1cc143745c3d2363b5c26dac1a5213a573aafc7"
+    },
+    {
+      "instance": 1642,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1642.dcm",
+      "bytes": 721516,
+      "sha256": "423c5660dea96824db8a4534d870510d7957d0f50b8bf67204f7b9684b846558"
+    },
+    {
+      "instance": 1643,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1643.dcm",
+      "bytes": 721516,
+      "sha256": "8596858c868efd47480a3533446ddb38630448f19289cebb96975ca58342ef1c"
+    },
+    {
+      "instance": 1644,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1644.dcm",
+      "bytes": 721516,
+      "sha256": "135cb7ceefe67f2e8c8ee161b3fa1b68a37992b895b96d0ac96a283ab4756625"
+    },
+    {
+      "instance": 1645,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1645.dcm",
+      "bytes": 721516,
+      "sha256": "8ca4c52ca91a59f460a850ca810ff1cd4b17b70cf8574c529886a14dd6bb374b"
+    },
+    {
+      "instance": 1646,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1646.dcm",
+      "bytes": 721516,
+      "sha256": "401ebbd602a9bd2fb7a987372c74eef46ac5d62d8f7f279d13b98fae82d69dfe"
+    },
+    {
+      "instance": 1647,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1647.dcm",
+      "bytes": 721516,
+      "sha256": "67daf9ab447bdae4d5f01cf3c105b5b47a5bae1866aa04fc75ac37ab55667e13"
+    },
+    {
+      "instance": 1648,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1648.dcm",
+      "bytes": 721516,
+      "sha256": "398c2efe120f53c3348140325d96efca9583de32e67e071aca1e648f72d20787"
+    },
+    {
+      "instance": 1649,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1649.dcm",
+      "bytes": 721516,
+      "sha256": "bcbf99e103b82e221ac18d8803263abb8e94fb8083f371bd31647b43c5709702"
+    },
+    {
+      "instance": 1650,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1650.dcm",
+      "bytes": 721516,
+      "sha256": "68ee58334a3c5eab25543105377b3405c4f953fcd818f914df3871c3a76ee654"
+    },
+    {
+      "instance": 1651,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1651.dcm",
+      "bytes": 721516,
+      "sha256": "b1ddffbe6d2c7a31aa9a031ee4a2cf21b82f1e661a83dcd2b30ba84bd0b65e4c"
+    },
+    {
+      "instance": 1652,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1652.dcm",
+      "bytes": 721516,
+      "sha256": "01c657a90eb5e3b2f957d41e65af1a66af8e77e90aa4b1d7cbc213379fd85d8a"
+    },
+    {
+      "instance": 1653,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1653.dcm",
+      "bytes": 721516,
+      "sha256": "4a95785c8a81c12d849c25709dfe8a5898e8898f80a3ffe6b9f7261cb5891f23"
+    },
+    {
+      "instance": 1654,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1654.dcm",
+      "bytes": 721516,
+      "sha256": "8e1489046b2f74710b68a90fab427426bfaadf62819d58e5ff4916c85553722a"
+    },
+    {
+      "instance": 1655,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1655.dcm",
+      "bytes": 721516,
+      "sha256": "4303f976024c4f607a214db7469f2ad8f31a06e6be3f4626e0a2545071ab4818"
+    },
+    {
+      "instance": 1656,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1656.dcm",
+      "bytes": 721516,
+      "sha256": "79eeb26faa63e97d496cd4f00b06a6dcc9475aa846300463a50aef1b16c9b486"
+    },
+    {
+      "instance": 1657,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1657.dcm",
+      "bytes": 721516,
+      "sha256": "21e355076db860bb8cecb34756189f8a65a0d546dacd73b56324ecea05663786"
+    },
+    {
+      "instance": 1658,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1658.dcm",
+      "bytes": 721516,
+      "sha256": "2f5528c43038e60cfe3a373514b4ef2e1708e8231a5d693ac3b9085ced15f67f"
+    },
+    {
+      "instance": 1659,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1659.dcm",
+      "bytes": 721516,
+      "sha256": "a6d9f8775fd6f7a0d8635ad0df51aa8617d4d60d8f036db9ad87336c7f2edf91"
+    },
+    {
+      "instance": 1660,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1660.dcm",
+      "bytes": 721516,
+      "sha256": "14e4a02e048ef51ef869533fded6172ea11a696a1a0afbb1b42c4c525b29b6e7"
+    },
+    {
+      "instance": 1661,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1661.dcm",
+      "bytes": 721516,
+      "sha256": "ab0fe87b0ff44b87af41ca1d9f17d6866f00de2b7b4d846e014d153e4b8f2638"
+    },
+    {
+      "instance": 1662,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1662.dcm",
+      "bytes": 721516,
+      "sha256": "bfeeeba7a34f480768bf383736962bb170853095c0e5e134132930f39c03051e"
+    },
+    {
+      "instance": 1663,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1663.dcm",
+      "bytes": 721516,
+      "sha256": "f50d421dc67d78ad9a180d8d5930393f88bd4fd375875d6abcbb61ddd79cbfcf"
+    },
+    {
+      "instance": 1664,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1664.dcm",
+      "bytes": 721516,
+      "sha256": "2d3f89e45c4c54017a9986ea569a22639f5ad7b08b3a95318875517d447d6d94"
+    },
+    {
+      "instance": 1665,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1665.dcm",
+      "bytes": 721516,
+      "sha256": "df368a6d78075fa3be701ad48aea5300543919f37a081769ae616170313bae29"
+    },
+    {
+      "instance": 1666,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1666.dcm",
+      "bytes": 721516,
+      "sha256": "9bdd9d29eae91535af19ca91a5c003b156a1189cbab61e1f11ef5d02078810bc"
+    },
+    {
+      "instance": 1667,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1667.dcm",
+      "bytes": 721516,
+      "sha256": "e0bfd7a8984b3922eea7bfb927cbd696b7809e513136e883fcab8bc1c94e041d"
+    },
+    {
+      "instance": 1668,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1668.dcm",
+      "bytes": 721516,
+      "sha256": "28da03f0e7fc46de899202bb5d2a41094eb3fccbb23bada358eb3ba002a69ea2"
+    },
+    {
+      "instance": 1669,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1669.dcm",
+      "bytes": 721516,
+      "sha256": "684c53e297ba28eedde5036f14a85f4dde42231eb870e7e0c5d82a7b81116447"
+    },
+    {
+      "instance": 1670,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1670.dcm",
+      "bytes": 721516,
+      "sha256": "53189fea5e7793d5a558f5d7b816ec7fa3176f8c0dd82275dd99187172eb5358"
+    },
+    {
+      "instance": 1671,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1671.dcm",
+      "bytes": 721516,
+      "sha256": "60b6db35b8869a14a687f680b796f3eb6b3af5a489e86cf81836f358f946760a"
+    },
+    {
+      "instance": 1672,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1672.dcm",
+      "bytes": 721512,
+      "sha256": "ef8012342f82d58d4dc5e51f2e401e751c5904bbbf78fc9a36d6272b4810d51e"
+    },
+    {
+      "instance": 1673,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1673.dcm",
+      "bytes": 721516,
+      "sha256": "32548ad602fc58ec8e5d3f82e03b3c2a7b1635dd5ed87505f9e50a891c3878d0"
+    },
+    {
+      "instance": 1674,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1674.dcm",
+      "bytes": 721516,
+      "sha256": "763cec609d99272321895657f6d404df028cc721d92dfed16218e7847226c04a"
+    },
+    {
+      "instance": 1675,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1675.dcm",
+      "bytes": 721516,
+      "sha256": "d035e0332df591b05dd7a9933e742dc9f64323017a5b73f2f1171118e030bc85"
+    },
+    {
+      "instance": 1676,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1676.dcm",
+      "bytes": 721516,
+      "sha256": "ac6a9c86a9ba9ef5a9fcaee1dd2ecb80f8d2a6bb6cdf5c906b6830fd07c7c15a"
+    },
+    {
+      "instance": 1677,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1677.dcm",
+      "bytes": 721516,
+      "sha256": "ae8896a958c41321a691b765cdc54fe3de9fdd62e70fd6dc0c549d57decb72de"
+    },
+    {
+      "instance": 1678,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1678.dcm",
+      "bytes": 721516,
+      "sha256": "f0193c89dc174e423ccd2ffb66e323b06b69012286764de944995fb2d7fad15d"
+    },
+    {
+      "instance": 1679,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1679.dcm",
+      "bytes": 721516,
+      "sha256": "af3b3c3ec170879c0dc2a2d19a10368e1a4f6a9f9e5aabebf93ea8f8d55d027f"
+    },
+    {
+      "instance": 1680,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1680.dcm",
+      "bytes": 721516,
+      "sha256": "25c9c2ba815e8a6401d65f3ff65ad14fa9aba38843294826a80e7898aa4af656"
+    },
+    {
+      "instance": 1681,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1681.dcm",
+      "bytes": 721516,
+      "sha256": "6cd19b54413b84b42ff105d71ed848361536680be746e852e2fd9a9118a15b04"
+    },
+    {
+      "instance": 1682,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1682.dcm",
+      "bytes": 721516,
+      "sha256": "fba93a6f31eb3330ed0563da1591a9c095527f30977d4918bec6d0b12a62c87e"
+    },
+    {
+      "instance": 1683,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1683.dcm",
+      "bytes": 721516,
+      "sha256": "6f661476d6fd907effe6c65802d30d3e3df49ea0f6c852e3036486f9d0bb1a78"
+    },
+    {
+      "instance": 1684,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1684.dcm",
+      "bytes": 721516,
+      "sha256": "9d3861fa0217be6be8051d7452958d07a92934605353f449198f036883cbeefc"
+    },
+    {
+      "instance": 1685,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1685.dcm",
+      "bytes": 721516,
+      "sha256": "e03819ac7ca8ac6478a71a097ab8b8a60fff7c1a0bcf6b8394fdc11091f17a70"
+    },
+    {
+      "instance": 1686,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1686.dcm",
+      "bytes": 721516,
+      "sha256": "8a0bc503a376e07b5b920241843a3e47588a9e31bda82789c3e79fb8e5969150"
+    },
+    {
+      "instance": 1687,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1687.dcm",
+      "bytes": 721516,
+      "sha256": "c16c06b738049e79d8babcdaf79ad91b256a72cb3dd9650399d62110add49da4"
+    },
+    {
+      "instance": 1688,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1688.dcm",
+      "bytes": 721516,
+      "sha256": "9199acb273f330bb01dff02bde34802947e2dc1653463e8eceb8f0b370febcf6"
+    },
+    {
+      "instance": 1689,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1689.dcm",
+      "bytes": 721516,
+      "sha256": "995633923a4a04af295dcce948a98c000902cdd9fc2eaba33b1ff436453132a2"
+    },
+    {
+      "instance": 1690,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1690.dcm",
+      "bytes": 721516,
+      "sha256": "3fdaac6aeefab1e625af554ba962c06d4527af3d74efc9b43208d47e95377898"
+    },
+    {
+      "instance": 1691,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1691.dcm",
+      "bytes": 721516,
+      "sha256": "e1ddba31da48cd616bd6be18d583f81e9a15a388e0f8ba1851cadbca767a5a30"
+    },
+    {
+      "instance": 1692,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1692.dcm",
+      "bytes": 721516,
+      "sha256": "7719c95847925f3e9ad9e4b008e21a8a608a96c91cf724dff012fc686dd3e274"
+    },
+    {
+      "instance": 1693,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1693.dcm",
+      "bytes": 721516,
+      "sha256": "44efcd3b68e2d1835b1ea290a4f6a1bbec21091753e86f901e292a13ff646dd6"
+    },
+    {
+      "instance": 1694,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1694.dcm",
+      "bytes": 721516,
+      "sha256": "e1898e348992d718799a2ed721deb4c09f318e852d3b247be2810ae7be0beacb"
+    },
+    {
+      "instance": 1695,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1695.dcm",
+      "bytes": 721516,
+      "sha256": "99e2ff3db6850d663b6e519d8f13d4f9ba42b925b793cfe85fa6742ce3a31a7e"
+    },
+    {
+      "instance": 1696,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1696.dcm",
+      "bytes": 721516,
+      "sha256": "d48393e7b9e5c8a72e0eacce0163970df949ee39e6baaa25154843403f18b3d9"
+    },
+    {
+      "instance": 1697,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1697.dcm",
+      "bytes": 721516,
+      "sha256": "d01bab8a00a5e10edf587dd87b907ab14153226da2585c05a6212a9a54293b13"
+    },
+    {
+      "instance": 1698,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1698.dcm",
+      "bytes": 721512,
+      "sha256": "565a169bf49333b5eccaaa1f838e368d136f378ca622f139f6cb85112fa29928"
+    },
+    {
+      "instance": 1699,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1699.dcm",
+      "bytes": 721516,
+      "sha256": "b4b09d8af395f4a8787911356f52b814eeec417f4a356d157a0c06b86657154a"
+    },
+    {
+      "instance": 1700,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1700.dcm",
+      "bytes": 721516,
+      "sha256": "01d4e63b9e4dee9e89765b04191f5a3a1e30d3887e70fd84c201bbec49a792e4"
+    },
+    {
+      "instance": 1701,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1701.dcm",
+      "bytes": 721516,
+      "sha256": "fd1c3d1df0a9701e3051fe57b08f676fac018faa89e1d2469bd83b2e9fb697a7"
+    },
+    {
+      "instance": 1702,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1702.dcm",
+      "bytes": 721516,
+      "sha256": "5c6c36a2929371e4217fc6a862400a0e79e4af8a1967cfdd31f76d0e7b465bde"
+    },
+    {
+      "instance": 1703,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1703.dcm",
+      "bytes": 721516,
+      "sha256": "c90b95222c78f675514063e4429e7046468d65bdf718ae0648b907904bd1eb02"
+    },
+    {
+      "instance": 1704,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1704.dcm",
+      "bytes": 721516,
+      "sha256": "2f64fa970c4f11ee55a6931310140802375b8b519c5822fa6d5bc30625015813"
+    },
+    {
+      "instance": 1705,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1705.dcm",
+      "bytes": 721516,
+      "sha256": "a1eea9245ea3a8e4d5227801800d5c435a8b5b531612b3a606163735d7a30895"
+    },
+    {
+      "instance": 1706,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1706.dcm",
+      "bytes": 721516,
+      "sha256": "9874b2d825b0a58fca21bd157c115739378a63fecd766df4737d7ab81ed9eef9"
+    },
+    {
+      "instance": 1707,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1707.dcm",
+      "bytes": 721516,
+      "sha256": "58f73349df531e1677bb83cc2210e35a17145f991ee826c18a5029ab11b8c151"
+    },
+    {
+      "instance": 1708,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1708.dcm",
+      "bytes": 721516,
+      "sha256": "fc66e9406fb05e1fd98717964cc1f3c942c9239f818d3d3d4359cfa41328da20"
+    },
+    {
+      "instance": 1709,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1709.dcm",
+      "bytes": 721516,
+      "sha256": "0481171df44f42483d52578a30a69da59b07fc4b5e422c464d37f4e917fef2e1"
+    },
+    {
+      "instance": 1710,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1710.dcm",
+      "bytes": 721516,
+      "sha256": "bb7c845a2d1edb54b5a578bace20d2a88ee05ae6d016ed9470f316e27c6a01c0"
+    },
+    {
+      "instance": 1711,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1711.dcm",
+      "bytes": 721516,
+      "sha256": "4a605ecea3f5b8e4b145407dac63c7e2c8d7e36faaa91c3b9eeb1b64d87563c0"
+    },
+    {
+      "instance": 1712,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1712.dcm",
+      "bytes": 721516,
+      "sha256": "0b9ecb9982c7e1ffb5ab6a36cab332c898d035441132b8898961b0e6ad3acd50"
+    },
+    {
+      "instance": 1713,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1713.dcm",
+      "bytes": 721516,
+      "sha256": "b947dadacb7f3b59c6d9a72eb10c4796a8a01d2b3617ad2b81d685ee437cbd30"
+    },
+    {
+      "instance": 1714,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1714.dcm",
+      "bytes": 721516,
+      "sha256": "cfaa7bfce7950cd35658f05292a77f6b01f01042c605539d9de032733ce8a66c"
+    },
+    {
+      "instance": 1715,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1715.dcm",
+      "bytes": 721516,
+      "sha256": "73600b7216bcbb5e48bad423012c1d981d45a4a98270a7e0847907a1120e6834"
+    },
+    {
+      "instance": 1716,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1716.dcm",
+      "bytes": 721516,
+      "sha256": "250cd11b43b6d9257029589800c24537424f535acdcaaf83fccec21d7c3bf9bf"
+    },
+    {
+      "instance": 1717,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1717.dcm",
+      "bytes": 721516,
+      "sha256": "0605246ad6181a3475256407755e62982e868a4a198151a66d2e63b40c1f6e49"
+    },
+    {
+      "instance": 1718,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1718.dcm",
+      "bytes": 721516,
+      "sha256": "6b4bfc3c699cb0aad276eac66fd60a851b12f4b343b2ca741827a19716968790"
+    },
+    {
+      "instance": 1719,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1719.dcm",
+      "bytes": 721516,
+      "sha256": "b867b6ca654ea1d7c31f9f0fdf363e32c97b11719545ab475facbaa1c0d82e07"
+    },
+    {
+      "instance": 1720,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1720.dcm",
+      "bytes": 721516,
+      "sha256": "df2bb0a6831a73c69e6c6f12f21559525b05be2d1c258558b857b2727a644292"
+    },
+    {
+      "instance": 1721,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1721.dcm",
+      "bytes": 721512,
+      "sha256": "5d4f20fc9fcbdc0ca80128a1dfa1e0d7812b92564ad2862b6cecc3f907cc4a88"
+    },
+    {
+      "instance": 1722,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1722.dcm",
+      "bytes": 721516,
+      "sha256": "71cac0bb12dd5f59e812fc8cb9f8771f58b9cf6fc51bd732419a97cede71ef95"
+    },
+    {
+      "instance": 1723,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1723.dcm",
+      "bytes": 721516,
+      "sha256": "d0458a9725c7d4ec50f7587e048642ae2e8319f62df6286f4387473982afe1f9"
+    },
+    {
+      "instance": 1724,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1724.dcm",
+      "bytes": 721516,
+      "sha256": "3cc46ebf4512b7a489cce765cc7857325b8cbae06b27d6871bdac6497510d514"
+    },
+    {
+      "instance": 1725,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1725.dcm",
+      "bytes": 721516,
+      "sha256": "0bc29c95394ac0d8e7a5f7fc735d8829fb707ae46cfa38f555347effdec70d64"
+    },
+    {
+      "instance": 1726,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1726.dcm",
+      "bytes": 721516,
+      "sha256": "50f65527bdc0de54e282a0bc49eecbf9956f46f381c580fe05c491eb9e4401e4"
+    },
+    {
+      "instance": 1727,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1727.dcm",
+      "bytes": 721516,
+      "sha256": "c6b25ff88a0ad499390fd492995b59884e6612e4625d17da24efe4e7db072a29"
+    },
+    {
+      "instance": 1728,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1728.dcm",
+      "bytes": 721516,
+      "sha256": "9171f8f78ca49e49d3227db3b08032a60477384e2d422736ead5d6905d8db91f"
+    },
+    {
+      "instance": 1729,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1729.dcm",
+      "bytes": 721516,
+      "sha256": "3a088923d3280a02a4235b5b9ba715d769a24c1cc1bbce1b01c91577b0b4e3fa"
+    },
+    {
+      "instance": 1730,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1730.dcm",
+      "bytes": 721516,
+      "sha256": "94c19012a3c78cca2a849e24f54bfa25e3bd7374b582946fbdefebc1824bf78d"
+    },
+    {
+      "instance": 1731,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1731.dcm",
+      "bytes": 721516,
+      "sha256": "5429b5dea60f081e376395f0839d0d39dc1d46c83ac060d037085c9c5e376156"
+    },
+    {
+      "instance": 1732,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1732.dcm",
+      "bytes": 721516,
+      "sha256": "959b7827adf522fe4961c9703eb6b8bee4255538b23f93b89c159a7620ad140b"
+    },
+    {
+      "instance": 1733,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1733.dcm",
+      "bytes": 721516,
+      "sha256": "4349878efbcfff80462f7bcb69dc0c370af7d393d8b66cd3587951ffeb22b8ce"
+    },
+    {
+      "instance": 1734,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1734.dcm",
+      "bytes": 721516,
+      "sha256": "31cd1760946997b5efdf9e9ee6756330b4ead6681bda2de741f90d92e2bda296"
+    },
+    {
+      "instance": 1735,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1735.dcm",
+      "bytes": 721516,
+      "sha256": "4a3a6be4118e774dfd87d89d09ecba27421949435f8c11dbe443312d72a4047f"
+    },
+    {
+      "instance": 1736,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1736.dcm",
+      "bytes": 721516,
+      "sha256": "f45d70a1e2f7b8aa84dfbcfd89f1d2faa12563e3dc446e866bff57f0c81f18dd"
+    },
+    {
+      "instance": 1737,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1737.dcm",
+      "bytes": 721516,
+      "sha256": "de511766bb9896a23af89158336203c2ddd6d95ae45f51ef0b1427e402b0e97f"
+    },
+    {
+      "instance": 1738,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1738.dcm",
+      "bytes": 721516,
+      "sha256": "9ddfb5e32be1dffc8054bbb070476f88a48f9cccc958d302c1d5be65ea16c426"
+    },
+    {
+      "instance": 1739,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1739.dcm",
+      "bytes": 721516,
+      "sha256": "717eeaa51eda4f3020ce1a89d816be77add4280f598938d969d8f53ba5a051e8"
+    },
+    {
+      "instance": 1740,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1740.dcm",
+      "bytes": 721516,
+      "sha256": "dd5c5d4f9fd81c660bf103a0f53f35cdee640a6d777fcdf03cd2cc982cc4c3fa"
+    },
+    {
+      "instance": 1741,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1741.dcm",
+      "bytes": 721516,
+      "sha256": "2c0b4683431db9fbdc38003ae97d6650381d3a6e8ca515b4f49dac765b5ecfc3"
+    },
+    {
+      "instance": 1742,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1742.dcm",
+      "bytes": 721516,
+      "sha256": "adffec3f6387a794aae0a69ce48d89b8160b223347ce9fbc5ce0f2f16c41ddb2"
+    },
+    {
+      "instance": 1743,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1743.dcm",
+      "bytes": 721516,
+      "sha256": "4925aa1e78691bfbeb6c32a11e37f1d1791d3a893f349e9fd40884859c80f5fa"
+    },
+    {
+      "instance": 1744,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1744.dcm",
+      "bytes": 721516,
+      "sha256": "9cf3fe37e48c4fe57986d780359a28894e7df8be9757284764da057cd5f415c3"
+    },
+    {
+      "instance": 1745,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1745.dcm",
+      "bytes": 721516,
+      "sha256": "c1d87f1a8cae60c4843fdcbb15ba99d03cb4960571f8a6446e8ae55c2b48324c"
+    },
+    {
+      "instance": 1746,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1746.dcm",
+      "bytes": 721516,
+      "sha256": "6b427ce9e489ade2cfe92af08e0723fd9eeb7500a7f9b5d9360fb32de87c3dba"
+    },
+    {
+      "instance": 1747,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1747.dcm",
+      "bytes": 721516,
+      "sha256": "392083610d161a5afbc4b2d881f92ec410b7b2187b751235c3dd644b91341059"
+    },
+    {
+      "instance": 1748,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1748.dcm",
+      "bytes": 721516,
+      "sha256": "183a66a3849281f46a3a5bc1c3f774b892393e59e9c79d8c51b3cb40ba4155be"
+    },
+    {
+      "instance": 1749,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1749.dcm",
+      "bytes": 721516,
+      "sha256": "3f77e8b4c593b66c0d5a9207babb642881ed9628d622d56b6cfaeb266e461d3c"
+    },
+    {
+      "instance": 1750,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1750.dcm",
+      "bytes": 721516,
+      "sha256": "991c8427e7cc75599ddaa2dd7193dfd8895554488aa2756d8aea4afdf14f063a"
+    },
+    {
+      "instance": 1751,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1751.dcm",
+      "bytes": 721516,
+      "sha256": "8a296ae9d2b7f41c32f6e531847cc8c3a32f1a680dbeb0af9d2f5b25a2bcae1d"
+    },
+    {
+      "instance": 1752,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1752.dcm",
+      "bytes": 721516,
+      "sha256": "1557ecdb3736402c123fa3aa9264d8e18873ccd9945e6cd15eefeaca52ef0602"
+    },
+    {
+      "instance": 1753,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1753.dcm",
+      "bytes": 721516,
+      "sha256": "8df32ffe100a371c1b475a84ef681ebdb8faa506093375dc1f7fdbae32eef024"
+    },
+    {
+      "instance": 1754,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1754.dcm",
+      "bytes": 721516,
+      "sha256": "14c15d62bcddb7d319d6f6af9f5039faa4d64305e671976c381f489229af57c0"
+    },
+    {
+      "instance": 1755,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1755.dcm",
+      "bytes": 721516,
+      "sha256": "84833ef2b43836542b6120fee1a1de05932b4c9456f8f3b34d0f6ca6037ca1cf"
+    },
+    {
+      "instance": 1756,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1756.dcm",
+      "bytes": 721516,
+      "sha256": "60ea227892b43ebab6b16db78cd482034f2803786fda110d2a5129238b96e7e5"
+    },
+    {
+      "instance": 1757,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1757.dcm",
+      "bytes": 721516,
+      "sha256": "119e59b2bf6da297f39bbc9a8b09512e6ca408db8a441c577d9eda9cfbd76324"
+    },
+    {
+      "instance": 1758,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1758.dcm",
+      "bytes": 721516,
+      "sha256": "8a35fc82b44547686b07ae0bf47bad8166920970f7d5cdb4cdfcb50b24aeb44e"
+    },
+    {
+      "instance": 1759,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1759.dcm",
+      "bytes": 721516,
+      "sha256": "663e275f27464c3e53982e962e83fc0a534a5685a2286e6deec9ec88775b6b23"
+    },
+    {
+      "instance": 1760,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1760.dcm",
+      "bytes": 721516,
+      "sha256": "bfcd36376e6466b6189ac1fd849bbf4330de6cb0554d2cc6e4866e99ad6876e4"
+    },
+    {
+      "instance": 1761,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1761.dcm",
+      "bytes": 721516,
+      "sha256": "022926f966748ac6946f50b501ef99f2d05507b8626efd9dff1928c1dd0192d4"
+    },
+    {
+      "instance": 1762,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1762.dcm",
+      "bytes": 721516,
+      "sha256": "6487e478860a78ce46041466ed54b930edfeed41a47732158ff32a5a55b698f3"
+    },
+    {
+      "instance": 1763,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1763.dcm",
+      "bytes": 721516,
+      "sha256": "05869a12911c0b33b592b56acf4ea9dbf1771caef63471e57c886eb8073fc31c"
+    },
+    {
+      "instance": 1764,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1764.dcm",
+      "bytes": 721516,
+      "sha256": "0c19f03a5322fce89b1e27bb125580a08a445a895b17ae0d9843e66c9cc04514"
+    },
+    {
+      "instance": 1765,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1765.dcm",
+      "bytes": 721516,
+      "sha256": "eaa9746c98f18da58188951d3a1f873db2507fc2d35f26125b18763179796edc"
+    },
+    {
+      "instance": 1766,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1766.dcm",
+      "bytes": 721516,
+      "sha256": "9c0abe5a85bb47db691c9ed68c7334cada6197a9d8068ded2604341377b9c9ed"
+    },
+    {
+      "instance": 1767,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1767.dcm",
+      "bytes": 721516,
+      "sha256": "0f765165916c914696381fa1fe8215b700666439724d69ef0b78073d88198bee"
+    },
+    {
+      "instance": 1768,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1768.dcm",
+      "bytes": 721516,
+      "sha256": "5997fec5cee892acbc93194748910fe62591591a6b71e2140f4a8ee04c09e381"
+    },
+    {
+      "instance": 1769,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1769.dcm",
+      "bytes": 721516,
+      "sha256": "95e878625dc1347ba2269787b0426322faf9f10469ef51840309f62f1b3eb508"
+    },
+    {
+      "instance": 1770,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1770.dcm",
+      "bytes": 721516,
+      "sha256": "655411eca846f8f4d2aefb4864a7db859831fd5e51e0a2cdd61fcdf41223ffbf"
+    },
+    {
+      "instance": 1771,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1771.dcm",
+      "bytes": 721516,
+      "sha256": "c984d76cd30f578620e3308a76ce79d4cd362b18993ec8fa7f36f8d04377ddb3"
+    },
+    {
+      "instance": 1772,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1772.dcm",
+      "bytes": 721512,
+      "sha256": "071e57335decbe0102cabf5d5f273241c387ca27a82e8f507374cea7045053c6"
+    },
+    {
+      "instance": 1773,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1773.dcm",
+      "bytes": 721516,
+      "sha256": "10a5dc1a087b60161fea6f910cfef454e40b3c36bd0a48755b72daf8785ba8eb"
+    },
+    {
+      "instance": 1774,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1774.dcm",
+      "bytes": 721516,
+      "sha256": "e8a1ad64b42dcfe7c09bd1943e5177bc49f0f7713370c3fd05b8343d00ffed2a"
+    },
+    {
+      "instance": 1775,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1775.dcm",
+      "bytes": 721516,
+      "sha256": "9ff373d9b483ff037643b940436020e803d6b24b06a7f08cbe419f6ed9681976"
+    },
+    {
+      "instance": 1776,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1776.dcm",
+      "bytes": 721516,
+      "sha256": "02d028e368db1cc89d99081ab73af782129a28e48dfefbc4c1b842cea6a5f548"
+    },
+    {
+      "instance": 1777,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1777.dcm",
+      "bytes": 721516,
+      "sha256": "0c9ea81b40411fc9de3c668dbf1abd69ecc447a008d6ae2cc9a7c248d8760e8c"
+    },
+    {
+      "instance": 1778,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1778.dcm",
+      "bytes": 721516,
+      "sha256": "3c3e57ffacfed7535dbfd58a7820f2dc85d69d949ff38ac5e1290c85c82b7b3b"
+    },
+    {
+      "instance": 1779,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1779.dcm",
+      "bytes": 721516,
+      "sha256": "b28c434b8bc8f5e44bd5bc934c1ae7d80d7d0fbc079903789dd13ab316f3ff4b"
+    },
+    {
+      "instance": 1780,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1780.dcm",
+      "bytes": 721516,
+      "sha256": "f7a9d7514ba12570e7f005a7963580ee3756714136431d61b1fcc921290574a3"
+    },
+    {
+      "instance": 1781,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1781.dcm",
+      "bytes": 721516,
+      "sha256": "b2c0764d900177d15898ecd65be8fe4baaaaedbf4bae05be6904dd20c7768e4e"
+    },
+    {
+      "instance": 1782,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1782.dcm",
+      "bytes": 721516,
+      "sha256": "bcde673d88551083b8c314cc1712f4938860f1360aafdda38d0f89413d44de74"
+    },
+    {
+      "instance": 1783,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1783.dcm",
+      "bytes": 721516,
+      "sha256": "4bad80199b5cd2a0fd4fa9592c226888be6d9207218d808c4edf52f35ba79488"
+    },
+    {
+      "instance": 1784,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1784.dcm",
+      "bytes": 721516,
+      "sha256": "92a1d6242cbe5d49d5fde523c7af3988ec4b3f852d3f520bb2d2df0fc94b2823"
+    },
+    {
+      "instance": 1785,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1785.dcm",
+      "bytes": 721512,
+      "sha256": "f1783b6badfbd254702f2ac098845b8c0d374f1062031c09e9205b0f224c356a"
+    },
+    {
+      "instance": 1786,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1786.dcm",
+      "bytes": 721516,
+      "sha256": "802296dca93d129aa8ab23f21d8a684d235a2fba95b01261e014293b32a2b0d6"
+    },
+    {
+      "instance": 1787,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1787.dcm",
+      "bytes": 721516,
+      "sha256": "846b86754d6ddd2c3ae73b16b886934b9361ad51022918f1e18f3ecb0ff410cc"
+    },
+    {
+      "instance": 1788,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1788.dcm",
+      "bytes": 721516,
+      "sha256": "40bf39a2c2df42d50e95d3d0ea0d729c55c15a7d4a0fa82a531870b61fd5e99d"
+    },
+    {
+      "instance": 1789,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1789.dcm",
+      "bytes": 721516,
+      "sha256": "e2a9aea57797f3b589ae6f4c27f9a0f70f774ea1fbfd5d47644023c5135b0132"
+    },
+    {
+      "instance": 1790,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1790.dcm",
+      "bytes": 721516,
+      "sha256": "2d13f3a7590252111f81e096b8f1a73e9d3eb795cb2361959c74445994f82c7c"
+    },
+    {
+      "instance": 1791,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1791.dcm",
+      "bytes": 721516,
+      "sha256": "c9287fa1012910e4289bc467521db492d9ce518d8101c0f1273795805fbcc198"
+    },
+    {
+      "instance": 1792,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1792.dcm",
+      "bytes": 721516,
+      "sha256": "80bdc2882a59c6d4dcaeb701b04a3280dec0cfaba2729695b63d296b83ba15e8"
+    },
+    {
+      "instance": 1793,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1793.dcm",
+      "bytes": 721516,
+      "sha256": "f9370bcc85dc5f70266998ef5542a066720f536dd44f20153d1a421e566b76cb"
+    },
+    {
+      "instance": 1794,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1794.dcm",
+      "bytes": 721516,
+      "sha256": "e3e7110baa40c8939d745d321fffc90e290e3dabee960ebc1df2e87f77f9002d"
+    },
+    {
+      "instance": 1795,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1795.dcm",
+      "bytes": 721516,
+      "sha256": "9fca3c0305c59fb310fe34aaa1810b01bd00eeb178a96110305c2e7e74e705c5"
+    },
+    {
+      "instance": 1796,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1796.dcm",
+      "bytes": 721516,
+      "sha256": "a0903aec4dfd7db96c356dff0bd232abac9d22dffefb967850a3113ba7d18756"
+    },
+    {
+      "instance": 1797,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1797.dcm",
+      "bytes": 721516,
+      "sha256": "946a686f0b2b88aa97bc555d1364eaac437ae72751f9e6657b1c6bcfd95f322b"
+    },
+    {
+      "instance": 1798,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1798.dcm",
+      "bytes": 721516,
+      "sha256": "2cd44270515a6065d255c400fdf4b4385ffbbbcffe275bab9177016ee07d749d"
+    },
+    {
+      "instance": 1799,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1799.dcm",
+      "bytes": 721516,
+      "sha256": "f482494b1da11239f94827d961ffaab78a11716af156243bd6e9f831418a0617"
+    },
+    {
+      "instance": 1800,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1800.dcm",
+      "bytes": 721516,
+      "sha256": "6be218e123254c10e80a1b093b03c90472877b9691f728113a2a7d1d5a54ecdb"
+    },
+    {
+      "instance": 1801,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1801.dcm",
+      "bytes": 721516,
+      "sha256": "07e94132736095321ca4f7a0fd4f867e2967f08c870780e811eb002ad828ec06"
+    },
+    {
+      "instance": 1802,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1802.dcm",
+      "bytes": 721516,
+      "sha256": "f75f057b05250431f8c7ec94768bce4786d93aa8239e9863cfcbc25c16d08d6d"
+    },
+    {
+      "instance": 1803,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1803.dcm",
+      "bytes": 721516,
+      "sha256": "65ac3a9be79ed55859b9a7d203c745a890c56fe108d3439890a1cbf463390f26"
+    },
+    {
+      "instance": 1804,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1804.dcm",
+      "bytes": 721516,
+      "sha256": "253de54dac635625a9bb28fbbeafc9bfc13674ca669d2ba7232826aa5bf4a3ac"
+    },
+    {
+      "instance": 1805,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1805.dcm",
+      "bytes": 721516,
+      "sha256": "0a69fbdee319eb67b165714c2f8220a2f3359be41666526a281e5155372046c1"
+    },
+    {
+      "instance": 1806,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1806.dcm",
+      "bytes": 721516,
+      "sha256": "4824fd897a9fb03922a9c6ff7fd661bc317d486785f187d3c1a6ca1007f4cafa"
+    },
+    {
+      "instance": 1807,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1807.dcm",
+      "bytes": 721516,
+      "sha256": "b9ae3ea62c76362f194543f15762751d78ea22186ae3a5d2c585a355543e24a0"
+    },
+    {
+      "instance": 1808,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1808.dcm",
+      "bytes": 721516,
+      "sha256": "4773cd0bf0df60e5c807a6ca65dada8e933e02a72feb7d80c2a10b7af9de9601"
+    },
+    {
+      "instance": 1809,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1809.dcm",
+      "bytes": 721516,
+      "sha256": "3182e2acee65440ddf23a29fd131b4343a8f2c8ea674d161413746998d956e13"
+    },
+    {
+      "instance": 1810,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1810.dcm",
+      "bytes": 721516,
+      "sha256": "e0cb7a183c9932dd86c84002475185b630492f7a455a428a76f2f686552bcf08"
+    },
+    {
+      "instance": 1811,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1811.dcm",
+      "bytes": 721516,
+      "sha256": "6551fa3f037b744823403fd5c92020ff5f5f59a86c697eaf1f17586710ce2cb0"
+    },
+    {
+      "instance": 1812,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1812.dcm",
+      "bytes": 721516,
+      "sha256": "a21553f6540f7cf77030f7b9581ba452f5f3d56b3ab8882f107fde707fb58618"
+    },
+    {
+      "instance": 1813,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1813.dcm",
+      "bytes": 721516,
+      "sha256": "b575ba2b066ddda885b896e6a075edcf0f385ce6bcb2d2545329ee4b518e19cc"
+    },
+    {
+      "instance": 1814,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1814.dcm",
+      "bytes": 721516,
+      "sha256": "44c26dd6a542493c3db1c5a6a9f38a684aa6cc46a830f8b57734fb61baa16b4a"
+    },
+    {
+      "instance": 1815,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1815.dcm",
+      "bytes": 721516,
+      "sha256": "e0132289c5e9826b8562234b999f9bd9ed5b2f4e642446a8fab268be15f6bdd3"
+    },
+    {
+      "instance": 1816,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1816.dcm",
+      "bytes": 721512,
+      "sha256": "c54d500bf5a4aaffa616c6d898d007968e605e60215c3f75eb84543328819081"
+    },
+    {
+      "instance": 1817,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1817.dcm",
+      "bytes": 721516,
+      "sha256": "881bfc958ed694c6e0106afdf618e6fadbbab3f8cca930f0a5d95dfe8d9e0f5a"
+    },
+    {
+      "instance": 1818,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1818.dcm",
+      "bytes": 721516,
+      "sha256": "658667c71f8adb7ea85eb7ae9c2415e3657e38d8086c96a86a69648f37f8e589"
+    },
+    {
+      "instance": 1819,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1819.dcm",
+      "bytes": 721516,
+      "sha256": "33a619118e63ce9237ad6560e1bac258cd283b296288e9f3233804f1575e5ed6"
+    },
+    {
+      "instance": 1820,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1820.dcm",
+      "bytes": 721512,
+      "sha256": "de7ccd3894442a116d664f12ab558b66c45ebbcc87ef898e747258f0b6c93a14"
+    },
+    {
+      "instance": 1821,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1821.dcm",
+      "bytes": 721516,
+      "sha256": "270b97495c7b8e1ce87afb3d2ff7859a3b8700d2ef82b407819d5f3e2f3a8e0b"
+    },
+    {
+      "instance": 1822,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1822.dcm",
+      "bytes": 721516,
+      "sha256": "9e03c7351ca24df203f06ce75a17990abea2cda068ff9f1c2187892c2f483931"
+    },
+    {
+      "instance": 1823,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1823.dcm",
+      "bytes": 721516,
+      "sha256": "f72785853559fda50c87732389d8e1d1f67d07ab6d0870337ebb37f8082ba729"
+    },
+    {
+      "instance": 1824,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1824.dcm",
+      "bytes": 721516,
+      "sha256": "42443014138e3e26ef1b98c32c9d5c3bf8c010021cfc0113db71449a2cbf67fa"
+    },
+    {
+      "instance": 1825,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1825.dcm",
+      "bytes": 721516,
+      "sha256": "9b1f0d90033d2733a8373ebe47a4f2e3c0995d0299f883f85c5627ad00c5bfea"
+    },
+    {
+      "instance": 1826,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1826.dcm",
+      "bytes": 721516,
+      "sha256": "6ddd2f6525777a3054fa0bc045089d0e83c444d7dd9de8a0a0ddc411f8b36b47"
+    },
+    {
+      "instance": 1827,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1827.dcm",
+      "bytes": 721516,
+      "sha256": "96ca6f5aeb75f23e34e6370c5e82679d54524a3fd26b705b8387b641ba44960a"
+    },
+    {
+      "instance": 1828,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1828.dcm",
+      "bytes": 721516,
+      "sha256": "27155006b7f141906704d20e6661db876cae58b456e03324631268d38ebe1289"
+    },
+    {
+      "instance": 1829,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1829.dcm",
+      "bytes": 721516,
+      "sha256": "ea06cf2486dda125659d1f76cf4d452e2498c4562b5802e003b139d6fbb37ad8"
+    },
+    {
+      "instance": 1830,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1830.dcm",
+      "bytes": 721516,
+      "sha256": "efea7cbd6689483b89fe4a3a86eae4d1c61548f7aa82f6266a1513dc409cbd82"
+    },
+    {
+      "instance": 1831,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1831.dcm",
+      "bytes": 721516,
+      "sha256": "633421d47b836a2e9c3c74640c35d711e6c513c8f7a2800ccc0e47be6d2717c0"
+    },
+    {
+      "instance": 1832,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1832.dcm",
+      "bytes": 721516,
+      "sha256": "fdaccc66efb9775e9163e162cf7ce93dc5e71ffb2c4ec8087283e6c07f14ffd5"
+    },
+    {
+      "instance": 1833,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1833.dcm",
+      "bytes": 721516,
+      "sha256": "87853026c8cdb100d3230b9d75ef07c728583e267d0c8d62171533aed133d25f"
+    },
+    {
+      "instance": 1834,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1834.dcm",
+      "bytes": 721516,
+      "sha256": "3a40573dffddec30781b83b9251a2e3a496efce4b65a13bd4b0cb33ab00b95f6"
+    },
+    {
+      "instance": 1835,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1835.dcm",
+      "bytes": 721516,
+      "sha256": "07dad62c38756d58ea144919053cc1c47cfa36e41b7d8988a65ba51d112b32a8"
+    },
+    {
+      "instance": 1836,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1836.dcm",
+      "bytes": 721516,
+      "sha256": "184eca7cbec57f8cb85ee4d8725590cfb92f0ea5669272e7e8ee01acd65eada1"
+    },
+    {
+      "instance": 1837,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1837.dcm",
+      "bytes": 721516,
+      "sha256": "2b47ef61e8155e0809139458fbe144770b48d49022bd576d11fbd379158d5101"
+    },
+    {
+      "instance": 1838,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1838.dcm",
+      "bytes": 721516,
+      "sha256": "8e1294b97e12d47a1d1cf02244e0cfdbbe6072c8fbc70de185468d3b68a0031e"
+    },
+    {
+      "instance": 1839,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1839.dcm",
+      "bytes": 721516,
+      "sha256": "fdcf5231ed29306cb1af9e2a88d3e90ddb369a204f235959b7d38ab2f002595c"
+    },
+    {
+      "instance": 1840,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1840.dcm",
+      "bytes": 721516,
+      "sha256": "6e6fe1d3eaad4cb920ddeaf1629f0b9b7011d28b0df3f4d49b8d7abcaa9d2d98"
+    },
+    {
+      "instance": 1841,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1841.dcm",
+      "bytes": 721516,
+      "sha256": "5a596ff77251b9780fadc93b8311e3a9ceaafe45fb66bea6094aa3a36a295817"
+    },
+    {
+      "instance": 1842,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1842.dcm",
+      "bytes": 721512,
+      "sha256": "e43d674baeacd35ec43b8ea34eefa7e7d6e559ca0fea66327b362f889701c0b5"
+    },
+    {
+      "instance": 1843,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1843.dcm",
+      "bytes": 721516,
+      "sha256": "c71adbc1513277fb74ef010b36e1cfe64e1208381733b7632f075aa5e44a2926"
+    },
+    {
+      "instance": 1844,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1844.dcm",
+      "bytes": 721516,
+      "sha256": "f4a47ac4c9193ad2c4b38326a64e4a1b1c9766bc26b3b75989f5112b665bda46"
+    },
+    {
+      "instance": 1845,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1845.dcm",
+      "bytes": 721516,
+      "sha256": "e727c5456f35cd93e9dff5adb13baf3b0375076aed2d0177f74b71018252e1ba"
+    },
+    {
+      "instance": 1846,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1846.dcm",
+      "bytes": 721516,
+      "sha256": "c385c5d3d240d206f6f9d511306f1ebf150c99dd18705edb17055e585f9f941e"
+    },
+    {
+      "instance": 1847,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1847.dcm",
+      "bytes": 721516,
+      "sha256": "bcf8ddc72ce0bf66bde9b382dc9b19caf6b358e1d663dc6cb102bcc049c561d9"
+    },
+    {
+      "instance": 1848,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1848.dcm",
+      "bytes": 721516,
+      "sha256": "1bd5776020274221b43899b9bdf2fa1f233a9460b1c883f695ab6988e953c088"
+    },
+    {
+      "instance": 1849,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1849.dcm",
+      "bytes": 721516,
+      "sha256": "6e9261144934ffde311912f8028a6c14390838fb9cf2dc86b6dba218fdf5f517"
+    },
+    {
+      "instance": 1850,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1850.dcm",
+      "bytes": 721516,
+      "sha256": "e0888b4f69f241f67e23a52692fbc6ea2cf0aaa54cef9d97bc218c63f9ceb123"
+    },
+    {
+      "instance": 1851,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1851.dcm",
+      "bytes": 721516,
+      "sha256": "c59c93a1c6a5dd42d579db9191614c58b3df5f53a518659afb68ca2c424282b6"
+    },
+    {
+      "instance": 1852,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1852.dcm",
+      "bytes": 721516,
+      "sha256": "ecd85c5769d019555e2b59cf8176d84d7d7ce62d5af3c87fafdac8cc9094c1b0"
+    },
+    {
+      "instance": 1853,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1853.dcm",
+      "bytes": 721516,
+      "sha256": "15c638a112874b17226d4bdb901839f502a2cbe860e3a69bf7ac9d822db92319"
+    },
+    {
+      "instance": 1854,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1854.dcm",
+      "bytes": 721516,
+      "sha256": "1a4a2dfdcb5ff25d160b32e0fbc599a4346c5d3557a52f8ebf367a2eb9f2a9d9"
+    },
+    {
+      "instance": 1855,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1855.dcm",
+      "bytes": 721516,
+      "sha256": "2bae4b9df44e3a79b536ec1b1f2f4580eed6f9bf4e162071585db20d90dd145d"
+    },
+    {
+      "instance": 1856,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1856.dcm",
+      "bytes": 721516,
+      "sha256": "d5656d8e05e202f941099b6052fac37e85e8a724f458fcec5086f2a5bfc7d9e6"
+    },
+    {
+      "instance": 1857,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1857.dcm",
+      "bytes": 721516,
+      "sha256": "4bb33c59c3486dd07067659a8a2d3fa0a86a81e7942922d259c9bc6ba50bfbc9"
+    },
+    {
+      "instance": 1858,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1858.dcm",
+      "bytes": 721516,
+      "sha256": "18d48d0edcf60b8a9b5f2b5677af879799705a912c4753ce54fe2af34ac45ef6"
+    },
+    {
+      "instance": 1859,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1859.dcm",
+      "bytes": 721516,
+      "sha256": "210b9bd91849f2fa841d270d0f68116b59a88eb3a4e9a30dc401f4013b76038c"
+    },
+    {
+      "instance": 1860,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1860.dcm",
+      "bytes": 721516,
+      "sha256": "6e77e9a851a750934a4bf261ff5938b0785cfb00e3dc24a1b94ed923dd4b7a7d"
+    },
+    {
+      "instance": 1861,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1861.dcm",
+      "bytes": 721516,
+      "sha256": "1ee23763b0adbc357fada344bc5f66a08e15814f08c7970750d83e74c14ebf24"
+    },
+    {
+      "instance": 1862,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1862.dcm",
+      "bytes": 721516,
+      "sha256": "323f43aa93ca5535b5cfdb4a24847c73127fa5c8ce40edcab5bdfe8646734592"
+    },
+    {
+      "instance": 1863,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1863.dcm",
+      "bytes": 721516,
+      "sha256": "361588891494ca8fd5fd9ede75300ce8df45c0d2f2fc632818c09344e4217f8f"
+    },
+    {
+      "instance": 1864,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1864.dcm",
+      "bytes": 721516,
+      "sha256": "0db13a1ff9f1a1f14c558e3177d2b91b353ba19c5d3e8b342bbaa2be220282d2"
+    },
+    {
+      "instance": 1865,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1865.dcm",
+      "bytes": 721516,
+      "sha256": "014c944f60bdc6d7d9101c891bac8f72fec9c7131586e496e33d850358890f31"
+    },
+    {
+      "instance": 1866,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1866.dcm",
+      "bytes": 721516,
+      "sha256": "d36a0a8495a6fb825a49909b7c7607229c3bc738b0784e1f2dd406b85139069e"
+    },
+    {
+      "instance": 1867,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1867.dcm",
+      "bytes": 721516,
+      "sha256": "f7b9d5d9ebcca03a65aa49af6f5fe6ab2621cf5414553bbedbd4aa72a3e9d6ff"
+    },
+    {
+      "instance": 1868,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1868.dcm",
+      "bytes": 721516,
+      "sha256": "4d3e5762d30584da8bf1e19a6c0b3f6b347fadece36146c0d904b5c87b17bc51"
+    },
+    {
+      "instance": 1869,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1869.dcm",
+      "bytes": 721516,
+      "sha256": "ac67b63c15314ed32fd65d22ca2d22806da9779b41a7496ccb523f0e0323f1c5"
+    },
+    {
+      "instance": 1870,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1870.dcm",
+      "bytes": 721516,
+      "sha256": "1471dbe250ae25760c97be6144e1073f36d6b4ef6bbb15ac0a92e9b850cfa071"
+    },
+    {
+      "instance": 1871,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1871.dcm",
+      "bytes": 721516,
+      "sha256": "733c9d36fc7be9a795f0d0445db6be6d1b1d6bf8118e8f3ff6258e987a707101"
+    },
+    {
+      "instance": 1872,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1872.dcm",
+      "bytes": 721512,
+      "sha256": "5a3e270297f079cb2d73c2cfd2676f06251ee4837e85c837326fea63a19a2076"
+    },
+    {
+      "instance": 1873,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1873.dcm",
+      "bytes": 721516,
+      "sha256": "054ad6279792e0b412231dcc1a57ff03a86f7ae23e2b6eb3516c4924b6ff1e18"
+    },
+    {
+      "instance": 1874,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1874.dcm",
+      "bytes": 721516,
+      "sha256": "c08794ba08296627bc36680c41206a697f006341d8130bacf07f72cff69b5abf"
+    },
+    {
+      "instance": 1875,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1875.dcm",
+      "bytes": 721516,
+      "sha256": "c222ee87d52d57b59a56e1db05f230d99a27ed6de97f4c51dd23d9cf1c0b6344"
+    },
+    {
+      "instance": 1876,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1876.dcm",
+      "bytes": 721516,
+      "sha256": "a92081fa28de3af4388aec010c41a92d32ebb408707e5a1cc435e5c075fad722"
+    },
+    {
+      "instance": 1877,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1877.dcm",
+      "bytes": 721516,
+      "sha256": "160cdaaa749dc7a06cf8b6f17a617df7d31c31fcf0bb8a1446fcb351f87e20d7"
+    },
+    {
+      "instance": 1878,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1878.dcm",
+      "bytes": 721516,
+      "sha256": "df612ce9419b8907c84cdf75729af015f944bf35d47904d94a4df6891c79888a"
+    },
+    {
+      "instance": 1879,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1879.dcm",
+      "bytes": 721516,
+      "sha256": "293c6a8c05ad49aabdccc0bf75adf7f05d9fe6af9b61e0c0a758bad192669c84"
+    },
+    {
+      "instance": 1880,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1880.dcm",
+      "bytes": 721516,
+      "sha256": "24176f95f6caab810870cb60a076125053be08bbe8a98e9404f60106e446292b"
+    },
+    {
+      "instance": 1881,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1881.dcm",
+      "bytes": 721516,
+      "sha256": "7fa5ef7633ebddb0094906cffc6a07fa24721259b06f21ef5c1a668768183772"
+    },
+    {
+      "instance": 1882,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1882.dcm",
+      "bytes": 721516,
+      "sha256": "6f270d5e9ca02aa4e540455058fbf80a180513fe657a01a1d3fb1fd7f126532c"
+    },
+    {
+      "instance": 1883,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1883.dcm",
+      "bytes": 721516,
+      "sha256": "e8a3bc03e7d94224c3cba20f042fccbaed5ad6221c1232db51e75bdc01ff2c99"
+    },
+    {
+      "instance": 1884,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1884.dcm",
+      "bytes": 721516,
+      "sha256": "8ca5ae2b4ed0d41694174babb5e79ad1c2f924f831fdb17e892dd5bd3b854eee"
+    },
+    {
+      "instance": 1885,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1885.dcm",
+      "bytes": 721516,
+      "sha256": "5343eb59b111a2ddbda2ccae9be8f071496779e03f0f6d2b0be7063bb8838848"
+    },
+    {
+      "instance": 1886,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1886.dcm",
+      "bytes": 721516,
+      "sha256": "384229756c9afc9aa78add05e50ea32cf68bd28ba1171d8a40fc9be657a2c9db"
+    },
+    {
+      "instance": 1887,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1887.dcm",
+      "bytes": 721516,
+      "sha256": "49e3f2334e6a1b296e18f2d2dae8225763fda5468ab62cfedbc0d6d267434975"
+    },
+    {
+      "instance": 1888,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1888.dcm",
+      "bytes": 721516,
+      "sha256": "9bc1863029cba2bbade9af74ac5dbaebb486a14bcf3658e04bfe33fed69c0cf6"
+    },
+    {
+      "instance": 1889,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1889.dcm",
+      "bytes": 721516,
+      "sha256": "4c3789475cd2988fda8a8d6baec17d8a8160a66d1a0233efabfaa9caa7c266f4"
+    },
+    {
+      "instance": 1890,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1890.dcm",
+      "bytes": 721516,
+      "sha256": "5c9f23132d3db9970084a7433b66b2e078dea3eac67f62aff8987c2f7511b078"
+    },
+    {
+      "instance": 1891,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1891.dcm",
+      "bytes": 721516,
+      "sha256": "e8c76103d61c3af0a20d9c7b3feef76a6c69c71ecfe65ce7a527c71e611f9b78"
+    },
+    {
+      "instance": 1892,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1892.dcm",
+      "bytes": 721516,
+      "sha256": "d16f7e557625ba769d6dbbdb235510e017534debd8fe7ccccea73a8247bc39c6"
+    },
+    {
+      "instance": 1893,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1893.dcm",
+      "bytes": 721516,
+      "sha256": "713498f6bdaf9bd11f5d87313d29c3c8488e627898e905c77bf92abd03f5c2c3"
+    },
+    {
+      "instance": 1894,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1894.dcm",
+      "bytes": 721516,
+      "sha256": "5c06e1367b8efc0d6e3892a8629fb6c80cc5c240cf1783526b7a267a2a903d45"
+    },
+    {
+      "instance": 1895,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1895.dcm",
+      "bytes": 721516,
+      "sha256": "ead728640bc7bc21806e56559025353e9de613d8fef1eb4e458e535bcd7bce1a"
+    },
+    {
+      "instance": 1896,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1896.dcm",
+      "bytes": 721516,
+      "sha256": "3fc312d2906489806320a062a6e4ba9a26afdbbdb8d31fb12b85be52dee3bf4b"
+    },
+    {
+      "instance": 1897,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1897.dcm",
+      "bytes": 721516,
+      "sha256": "f968faa632bc285c2217520a02ec9cdce6731315a785a1a380123ae798f02a67"
+    },
+    {
+      "instance": 1898,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1898.dcm",
+      "bytes": 721516,
+      "sha256": "341ec1c75709f2c82d219a586a7b4aeab94b7b2c1846455deb63d6503277becd"
+    },
+    {
+      "instance": 1899,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1899.dcm",
+      "bytes": 721516,
+      "sha256": "41a14d8fb403a88476c7ee04db46d75fda44e8767631df7d45beaccfd002ee4e"
+    },
+    {
+      "instance": 1900,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1900.dcm",
+      "bytes": 721516,
+      "sha256": "512690494f988a0544fdb9614a9ca039c7dc2b9af8c1b33f66fdc323468af148"
+    },
+    {
+      "instance": 1901,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1901.dcm",
+      "bytes": 721516,
+      "sha256": "083195988c9ee00c36f9b311966a6443d44b5d23aa0c6cbbde52e2d384f00e15"
+    },
+    {
+      "instance": 1902,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1902.dcm",
+      "bytes": 721516,
+      "sha256": "6b0b9a8947c398e3e22e34e2cd19ec194af1452dcfc87b985a1426f5baef205d"
+    },
+    {
+      "instance": 1903,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1903.dcm",
+      "bytes": 721516,
+      "sha256": "af7b9ba697b6603ec1cf04d8a6bcf2c3fe58fd661b2778283bc4c725aff51754"
+    },
+    {
+      "instance": 1904,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1904.dcm",
+      "bytes": 721516,
+      "sha256": "1efd01b8ab27341791783d056da472185e65d62a94246f949859a73248006af9"
+    },
+    {
+      "instance": 1905,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1905.dcm",
+      "bytes": 721516,
+      "sha256": "1f52635744176ee638a6983bd2f580ccd154e8049723e851678ce5f1dce82529"
+    },
+    {
+      "instance": 1906,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1906.dcm",
+      "bytes": 721516,
+      "sha256": "b0074b1c2ccf4d4a670d76928f11ee0b6c85a418291b8a26df2e61dbf2a16961"
+    },
+    {
+      "instance": 1907,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1907.dcm",
+      "bytes": 721516,
+      "sha256": "55bcfb2ee439e5f585aba6d6723cab157ad7a855bf890b5ed6904f73e845efc6"
+    },
+    {
+      "instance": 1908,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1908.dcm",
+      "bytes": 721516,
+      "sha256": "fb50888d7828900b731663ea14142ec2cd770b6f63732970b111ffb3c8414783"
+    },
+    {
+      "instance": 1909,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1909.dcm",
+      "bytes": 721516,
+      "sha256": "e22486856a3643f97d269a8c41931c4db19383bebdb6e5794cc190f74c610cd4"
+    },
+    {
+      "instance": 1910,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1910.dcm",
+      "bytes": 721516,
+      "sha256": "f1ccd7d5faed9b762491c4063299af87ae81086aa963a6d3dec7c39bbb6dc60c"
+    },
+    {
+      "instance": 1911,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1911.dcm",
+      "bytes": 721516,
+      "sha256": "f8603f200ce4a10c4de7632fa89cd161c729197b8b66f737af213e50277eb957"
+    },
+    {
+      "instance": 1912,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1912.dcm",
+      "bytes": 721516,
+      "sha256": "62b576e6b347d8a9769ee23790f8f819397926860fd8604c03d2b1363991b523"
+    },
+    {
+      "instance": 1913,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1913.dcm",
+      "bytes": 721516,
+      "sha256": "1b7402ff5ae77e46a1f14e2238e278fc32f103938247c21c3f3d5a6427541fbe"
+    },
+    {
+      "instance": 1914,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1914.dcm",
+      "bytes": 721516,
+      "sha256": "9c42d17d97136e0877cba17a9759708aaf0f7520ec8ce0b0410fbdcd592f04e3"
+    },
+    {
+      "instance": 1915,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1915.dcm",
+      "bytes": 721516,
+      "sha256": "d50ad940a1b777ef56de5fe16d0912b02f929004818e2a12064fbfad8b714be8"
+    },
+    {
+      "instance": 1916,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1916.dcm",
+      "bytes": 721516,
+      "sha256": "29e346e0ef7dbc1eb6c27c92f7138632417d618ac4d1458d1f6784633959c984"
+    },
+    {
+      "instance": 1917,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1917.dcm",
+      "bytes": 721516,
+      "sha256": "f57b3d9fbb6c8671a0f4f1008e7d7b709eea2fc2c83d57b05740465837c21201"
+    },
+    {
+      "instance": 1918,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1918.dcm",
+      "bytes": 721516,
+      "sha256": "261a2d125940b91e986ec17d2690cb8c596eafc8d07314cfa3307944e9f41c4e"
+    },
+    {
+      "instance": 1919,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1919.dcm",
+      "bytes": 721516,
+      "sha256": "0ee8f68f74536867cd99c235f74518e79ed9a060e12a0a3aa5f4531f616823f2"
+    },
+    {
+      "instance": 1920,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1920.dcm",
+      "bytes": 721516,
+      "sha256": "f7e1420e3f38b73a500afcc08c8481099cbdca13876654aafc979bc0b9ade68c"
+    },
+    {
+      "instance": 1921,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1921.dcm",
+      "bytes": 721516,
+      "sha256": "5d4053a963594737bc9d1be71225ee46b5f2f8d809b448436dd49c45820d3861"
+    },
+    {
+      "instance": 1922,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1922.dcm",
+      "bytes": 721516,
+      "sha256": "e5ae0e61be7b02d9fa14209f29fb61a2a747ded6aa4e729bc999bac872a4874d"
+    },
+    {
+      "instance": 1923,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1923.dcm",
+      "bytes": 721516,
+      "sha256": "1398794200196842cf8596319932b8aa72f58e742e983f9039bff8eb91aedae0"
+    },
+    {
+      "instance": 1924,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1924.dcm",
+      "bytes": 721516,
+      "sha256": "0570ae5c5e26bb3848766f5bfe812b971098ffa645adbf08deeceb59b90e37e9"
+    },
+    {
+      "instance": 1925,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1925.dcm",
+      "bytes": 721516,
+      "sha256": "f4777984bb35bbc7a9f37c0ab71ae5d82b162bc95c9155b829dceb3821452525"
+    },
+    {
+      "instance": 1926,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1926.dcm",
+      "bytes": 721516,
+      "sha256": "0ce48ef8fabb1c45582f201f054cd6b0868a02aee9a5440ad813668d03560715"
+    },
+    {
+      "instance": 1927,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1927.dcm",
+      "bytes": 721516,
+      "sha256": "4367bc95b46c7a7b9fbe58f62085798f58869f1af252b58deaa3f7ec87138c8a"
+    },
+    {
+      "instance": 1928,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1928.dcm",
+      "bytes": 721516,
+      "sha256": "54bf703113da7ab6b782d9a2eb5b727ba83559e215006bad8d87496121b3edb3"
+    },
+    {
+      "instance": 1929,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1929.dcm",
+      "bytes": 721516,
+      "sha256": "65ea36fa907bdee73d3c2abfe4a83c375f783790e3e35f416b9fd32604ea9d71"
+    },
+    {
+      "instance": 1930,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1930.dcm",
+      "bytes": 721516,
+      "sha256": "e635de12c0f062e3a94c9e25d4b928906809d1bb4e29fbab281acb9bd4aee47c"
+    },
+    {
+      "instance": 1931,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1931.dcm",
+      "bytes": 721516,
+      "sha256": "4d83bb2e7d1497f72a7a74532fc25de6aba026ed5ecbc7fa9cde8407a942a7e6"
+    },
+    {
+      "instance": 1932,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1932.dcm",
+      "bytes": 721516,
+      "sha256": "65ed9b6b5d4883eda72f33ae84202dca8402bcdee45fb898e9b7c301975f02f0"
+    },
+    {
+      "instance": 1933,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1933.dcm",
+      "bytes": 721516,
+      "sha256": "dc4790c02d20c5d3dc0e7d9f13ee07f9c2af49a5212bb684f28dc9aa1ea5056a"
+    },
+    {
+      "instance": 1934,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1934.dcm",
+      "bytes": 721516,
+      "sha256": "3605f750575649b3ce75db9d1fef04b66808c03e109992eb439e8e52230da2d4"
+    },
+    {
+      "instance": 1935,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1935.dcm",
+      "bytes": 721516,
+      "sha256": "ebbc5e86a5dd633741ff58e47ae69f777714c95b129525ff939d8084f845dcf7"
+    },
+    {
+      "instance": 1936,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1936.dcm",
+      "bytes": 721516,
+      "sha256": "76872edf7e4032e3a34bd8d06d0e02f280ee5f1dfda9a4254f6dfbe8d4bba7ba"
+    },
+    {
+      "instance": 1937,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1937.dcm",
+      "bytes": 721516,
+      "sha256": "f8dbb8c885a7d562ea9f9681d784e76979835bcf013d42ba4e02f0a785c55eb8"
+    },
+    {
+      "instance": 1938,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1938.dcm",
+      "bytes": 721516,
+      "sha256": "255e773ce11b0a74b9d75f6cd1579600d40db86d3d41982159be95d6820468f8"
+    },
+    {
+      "instance": 1939,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1939.dcm",
+      "bytes": 721516,
+      "sha256": "7b80cf5ba9a957294dc97bb217511e15e33f72f2226b91c5938d2c7dac104d64"
+    },
+    {
+      "instance": 1940,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1940.dcm",
+      "bytes": 721516,
+      "sha256": "60d0cc62d4ae6badce4c160614e926fde8df0ea9f4d0e0bae7afcd907ee1ea4e"
+    },
+    {
+      "instance": 1941,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1941.dcm",
+      "bytes": 721516,
+      "sha256": "f7ac7b1a0122a2379d4de008de02ac97ee8a7be6d90118e60a5d3010834dcd26"
+    },
+    {
+      "instance": 1942,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1942.dcm",
+      "bytes": 721516,
+      "sha256": "8456526d50f2a277c2db7f25c847bc813fbf934d96a45204cb7d19bc16fe72d7"
+    },
+    {
+      "instance": 1943,
+      "path": "data/topo/mod_normal_mouse/IM-0001-1943.dcm",
+      "bytes": 721516,
+      "sha256": "704a1b68cddcb06b16077bf4fd69f0efc1907bf0d72a98b7a03ba50ebf76d0a9"
+    }
+  ]
+}

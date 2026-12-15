@@ -1,0 +1,902 @@
+{
+  "settings": {
+    "run_folder": "runs/1011water12",
+    "requested_depths_mm": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0
+    ],
+    "sampled_depths_mm": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0
+    ],
+    "depth_samples": [
+      {
+        "depth_mm": 1.0,
+        "method": "linear interpolation",
+        "label": "Interpolated at 1 mm",
+        "source_indices": [
+          0,
+          1
+        ],
+        "source_centers_mm": [
+          0.5,
+          1.5
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "depth_mm": 2.0,
+        "method": "linear interpolation",
+        "label": "Interpolated at 2 mm",
+        "source_indices": [
+          1,
+          2
+        ],
+        "source_centers_mm": [
+          1.5,
+          2.5
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "depth_mm": 3.0,
+        "method": "linear interpolation",
+        "label": "Interpolated at 3 mm",
+        "source_indices": [
+          2,
+          3
+        ],
+        "source_centers_mm": [
+          2.5,
+          3.5
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "depth_mm": 4.0,
+        "method": "linear interpolation",
+        "label": "Interpolated at 4 mm",
+        "source_indices": [
+          3,
+          4
+        ],
+        "source_centers_mm": [
+          3.5,
+          4.5
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "depth_mm": 5.0,
+        "method": "linear interpolation",
+        "label": "Interpolated at 5 mm",
+        "source_indices": [
+          4,
+          5
+        ],
+        "source_centers_mm": [
+          4.5,
+          5.5
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "depth_mm": 6.0,
+        "method": "linear interpolation",
+        "label": "Interpolated at 6 mm",
+        "source_indices": [
+          5,
+          6
+        ],
+        "source_centers_mm": [
+          5.5,
+          6.5
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "depth_mm": 7.0,
+        "method": "linear interpolation",
+        "label": "Interpolated at 7 mm",
+        "source_indices": [
+          6,
+          7
+        ],
+        "source_centers_mm": [
+          6.5,
+          7.5
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "depth_mm": 8.0,
+        "method": "linear interpolation",
+        "label": "Interpolated at 8 mm",
+        "source_indices": [
+          7,
+          8
+        ],
+        "source_centers_mm": [
+          7.5,
+          8.5
+        ],
+        "weights": [
+          0.5,
+          0.5
+        ]
+      }
+    ],
+    "slice_index": null,
+    "profile_selection": "linear depth interpolation; exact centres use scored slices",
+    "peak_halfwidth_mm": 0.0,
+    "valley_halfwidth_mm": 0.2,
+    "x_roi_mm": [
+      -25.0,
+      25.0
+    ],
+    "y_roi_mm": [
+      -2.0,
+      2.0
+    ],
+    "depth_roi_mm": [
+      0.0,
+      50.0
+    ],
+    "axis_x_roi_mm": [
+      -0.5,
+      0.5
+    ],
+    "axis_y_roi_mm": [
+      -0.5,
+      0.5
+    ],
+    "coordinates": "x/y from box centre; depth from upstream water face; all mm",
+    "averaging": "physical x/y voxel overlap fractions; no extrapolation",
+    "depth_sampling": "linear interpolation of raw maps; exact slice centres preserved; no extrapolation",
+    "spacing_mm": [
+      0.1,
+      0.1,
+      1.0
+    ],
+    "dose_units": "Gy accumulated over transported particles; original source-history normalization is separate"
+  },
+  "beam_metrics": [
+    {
+      "requested_depth_mm": 1.0,
+      "sampled_depth_mm": 1.0,
+      "depth_method": "linear interpolation",
+      "source_indices": [
+        0,
+        1
+      ],
+      "source_centers_mm": [
+        0.5,
+        1.5
+      ],
+      "source_weights": [
+        0.5,
+        0.5
+      ],
+      "pvdr": 24.44060299648504,
+      "pvdr_window": 23.68167378275287,
+      "mean_peak_dose_Gy": 0.0007987148338021151,
+      "mean_valley_dose_Gy": 3.267983338696608e-05,
+      "mean_fwhm_mm": 1.0019033886191324,
+      "peak_count": 15,
+      "status": "Resolved",
+      "details": {
+        "peak_positions_mm": [
+          -21.75,
+          -18.650000000000002,
+          -15.55,
+          -12.450000000000001,
+          -9.450000000000001,
+          -6.25,
+          -2.95,
+          -0.15000000000000002,
+          3.1500000000000004,
+          6.3500000000000005,
+          9.25,
+          12.450000000000001,
+          15.25,
+          18.55,
+          21.55
+        ],
+        "valley_positions_mm": [
+          -20.35,
+          -17.05,
+          -13.950000000000001,
+          -10.950000000000001,
+          -7.75,
+          -4.55,
+          -1.55,
+          1.55,
+          4.65,
+          7.65,
+          10.75,
+          13.950000000000001,
+          17.05,
+          20.150000000000002
+        ],
+        "mean_peak_dose": 0.0007987148338021151,
+        "mean_valley_dose": 3.267983338696608e-05,
+        "mean_peak_window_dose": 0.0007987148338021151,
+        "mean_valley_window_dose": 3.372712761476392e-05,
+        "peak_count": 15,
+        "pitch_mean_mm": 3.0928571428571425,
+        "fwhm_above_local_baseline_mm": [
+          1.0016830300700086,
+          1.0001451965476313,
+          1.0019536784956316,
+          1.0018872534988752,
+          1.0039333064090297,
+          0.9999181231259513,
+          1.0032869824539437,
+          1.0001315348772302,
+          1.0036586307697548,
+          1.0019138519277604,
+          1.003941598316823,
+          1.0019359524330458,
+          0.9998092016751414,
+          1.0025004163491786,
+          1.0018520723369804
+        ],
+        "pvdr_point": 24.44060299648504,
+        "pvdr_window": 23.68167378275287,
+        "peak_window_halfwidth_mm": 0.0,
+        "valley_window_halfwidth_mm": 0.2,
+        "pvdr_aggregation": "mean peaks / mean valleys",
+        "zero_valley_policy": "undefined ratios represented as null"
+      }
+    },
+    {
+      "requested_depth_mm": 2.0,
+      "sampled_depth_mm": 2.0,
+      "depth_method": "linear interpolation",
+      "source_indices": [
+        1,
+        2
+      ],
+      "source_centers_mm": [
+        1.5,
+        2.5
+      ],
+      "source_weights": [
+        0.5,
+        0.5
+      ],
+      "pvdr": 17.43143476806278,
+      "pvdr_window": 16.788956097017042,
+      "mean_peak_dose_Gy": 0.0007810399783455105,
+      "mean_valley_dose_Gy": 4.480640800586895e-05,
+      "mean_fwhm_mm": 1.006734014962211,
+      "peak_count": 15,
+      "status": "Resolved",
+      "details": {
+        "peak_positions_mm": [
+          -21.75,
+          -18.650000000000002,
+          -15.55,
+          -12.450000000000001,
+          -9.25,
+          -6.25,
+          -3.0500000000000003,
+          -0.05,
+          3.0500000000000003,
+          6.25,
+          9.25,
+          12.350000000000001,
+          15.55,
+          18.55,
+          21.75
+        ],
+        "valley_positions_mm": [
+          -19.950000000000003,
+          -16.95,
+          -13.950000000000001,
+          -10.950000000000001,
+          -7.8500000000000005,
+          -4.8500000000000005,
+          -1.55,
+          1.55,
+          4.75,
+          7.550000000000001,
+          10.65,
+          13.950000000000001,
+          17.05,
+          20.150000000000002
+        ],
+        "mean_peak_dose": 0.0007810399783455105,
+        "mean_valley_dose": 4.480640800586895e-05,
+        "mean_peak_window_dose": 0.0007810399783455105,
+        "mean_valley_window_dose": 4.652105668941983e-05,
+        "peak_count": 15,
+        "pitch_mean_mm": 3.107142857142857,
+        "fwhm_above_local_baseline_mm": [
+          1.008130143649936,
+          1.005305855156731,
+          1.0060320715608526,
+          1.0093621313352887,
+          1.0065339893302294,
+          1.0062437750011988,
+          1.0078968080291704,
+          1.003084561962494,
+          1.0085708695378748,
+          1.0088011850826835,
+          1.0071506738198543,
+          1.006739715259794,
+          1.0035882752372238,
+          1.0070638803709997,
+          1.0065062890988337
+        ],
+        "pvdr_point": 17.43143476806278,
+        "pvdr_window": 16.788956097017042,
+        "peak_window_halfwidth_mm": 0.0,
+        "valley_window_halfwidth_mm": 0.2,
+        "pvdr_aggregation": "mean peaks / mean valleys",
+        "zero_valley_policy": "undefined ratios represented as null"
+      }
+    },
+    {
+      "requested_depth_mm": 3.0,
+      "sampled_depth_mm": 3.0,
+      "depth_method": "linear interpolation",
+      "source_indices": [
+        2,
+        3
+      ],
+      "source_centers_mm": [
+        2.5,
+        3.5
+      ],
+      "source_weights": [
+        0.5,
+        0.5
+      ],
+      "pvdr": 12.623332004444832,
+      "pvdr_window": 12.162335261609385,
+      "mean_peak_dose_Gy": 0.0007432852428780745,
+      "mean_valley_dose_Gy": 5.88818580242011e-05,
+      "mean_fwhm_mm": 1.026255042829246,
+      "peak_count": 15,
+      "status": "Resolved",
+      "details": {
+        "peak_positions_mm": [
+          -21.650000000000002,
+          -18.55,
+          -15.55,
+          -12.350000000000001,
+          -9.25,
+          -6.15,
+          -3.0500000000000003,
+          0.05,
+          3.1500000000000004,
+          6.25,
+          9.25,
+          12.350000000000001,
+          15.55,
+          18.55,
+          21.75
+        ],
+        "valley_positions_mm": [
+          -20.25,
+          -17.25,
+          -14.05,
+          -10.75,
+          -7.75,
+          -4.75,
+          -1.55,
+          1.6500000000000001,
+          4.65,
+          7.8500000000000005,
+          10.850000000000001,
+          13.850000000000001,
+          17.05,
+          20.150000000000002
+        ],
+        "mean_peak_dose": 0.0007432852428780745,
+        "mean_valley_dose": 5.88818580242011e-05,
+        "mean_peak_window_dose": 0.0007432852428780745,
+        "mean_valley_window_dose": 6.111369460635301e-05,
+        "peak_count": 15,
+        "pitch_mean_mm": 3.1000000000000005,
+        "fwhm_above_local_baseline_mm": [
+          1.0250955076799393,
+          1.0225695342773626,
+          1.0290247791375435,
+          1.029317325323559,
+          1.025495601071274,
+          1.0284799976780352,
+          1.0361788159976917,
+          1.0156044799413708,
+          1.0291104366224744,
+          1.0274684253618354,
+          1.0293379329337782,
+          1.0204443708005044,
+          1.0262666388214363,
+          1.0253390549028651,
+          1.0240927418890209
+        ],
+        "pvdr_point": 12.623332004444832,
+        "pvdr_window": 12.162335261609385,
+        "peak_window_halfwidth_mm": 0.0,
+        "valley_window_halfwidth_mm": 0.2,
+        "pvdr_aggregation": "mean peaks / mean valleys",
+        "zero_valley_policy": "undefined ratios represented as null"
+      }
+    },
+    {
+      "requested_depth_mm": 4.0,
+      "sampled_depth_mm": 4.0,
+      "depth_method": "linear interpolation",
+      "source_indices": [
+        3,
+        4
+      ],
+      "source_centers_mm": [
+        3.5,
+        4.5
+      ],
+      "source_weights": [
+        0.5,
+        0.5
+      ],
+      "pvdr": 8.817956029835033,
+      "pvdr_window": 8.446652847341378,
+      "mean_peak_dose_Gy": 0.0006795112508621127,
+      "mean_valley_dose_Gy": 7.705995001143423e-05,
+      "mean_fwhm_mm": 1.0782568349475123,
+      "peak_count": 15,
+      "status": "Resolved",
+      "details": {
+        "peak_positions_mm": [
+          -21.650000000000002,
+          -18.55,
+          -15.55,
+          -12.450000000000001,
+          -9.35,
+          -6.15,
+          -3.1500000000000004,
+          0.05,
+          3.1500000000000004,
+          6.15,
+          9.35,
+          12.450000000000001,
+          15.450000000000001,
+          18.55,
+          21.75
+        ],
+        "valley_positions_mm": [
+          -20.25,
+          -17.05,
+          -14.05,
+          -10.75,
+          -7.8500000000000005,
+          -4.75,
+          -1.6500000000000001,
+          1.55,
+          4.65,
+          7.75,
+          10.850000000000001,
+          13.950000000000001,
+          17.05,
+          20.05
+        ],
+        "mean_peak_dose": 0.0006795112508621127,
+        "mean_valley_dose": 7.705995001143423e-05,
+        "mean_peak_window_dose": 0.0006795112508621127,
+        "mean_valley_window_dose": 8.044739888605602e-05,
+        "peak_count": 15,
+        "pitch_mean_mm": 3.1000000000000005,
+        "fwhm_above_local_baseline_mm": [
+          1.073097839656345,
+          1.0714481929670967,
+          1.0905690958694958,
+          1.0731521169789602,
+          1.0834593302647324,
+          1.081698011626755,
+          1.091416981286252,
+          1.064180795019576,
+          1.0834287804257912,
+          1.0780614092083045,
+          1.0870018171578035,
+          1.0746185006218951,
+          1.075111840688452,
+          1.078036792734391,
+          1.0685710197068339
+        ],
+        "pvdr_point": 8.817956029835033,
+        "pvdr_window": 8.446652847341378,
+        "peak_window_halfwidth_mm": 0.0,
+        "valley_window_halfwidth_mm": 0.2,
+        "pvdr_aggregation": "mean peaks / mean valleys",
+        "zero_valley_policy": "undefined ratios represented as null"
+      }
+    },
+    {
+      "requested_depth_mm": 5.0,
+      "sampled_depth_mm": 5.0,
+      "depth_method": "linear interpolation",
+      "source_indices": [
+        4,
+        5
+      ],
+      "source_centers_mm": [
+        4.5,
+        5.5
+      ],
+      "source_weights": [
+        0.5,
+        0.5
+      ],
+      "pvdr": 5.833043084829041,
+      "pvdr_window": 5.56969083564745,
+      "mean_peak_dose_Gy": 0.0006001360801691205,
+      "mean_valley_dose_Gy": 0.00010288559015276154,
+      "mean_fwhm_mm": 1.1680467448143768,
+      "peak_count": 15,
+      "status": "Resolved",
+      "details": {
+        "peak_positions_mm": [
+          -21.650000000000002,
+          -18.55,
+          -15.55,
+          -12.450000000000001,
+          -9.25,
+          -6.25,
+          -3.0500000000000003,
+          0.05,
+          3.1500000000000004,
+          6.15,
+          9.35,
+          12.450000000000001,
+          15.450000000000001,
+          18.650000000000002,
+          21.650000000000002
+        ],
+        "valley_positions_mm": [
+          -20.25,
+          -17.150000000000002,
+          -14.05,
+          -10.950000000000001,
+          -7.8500000000000005,
+          -4.75,
+          -1.6500000000000001,
+          1.55,
+          4.65,
+          7.75,
+          10.850000000000001,
+          13.950000000000001,
+          17.05,
+          20.05
+        ],
+        "mean_peak_dose": 0.0006001360801691205,
+        "mean_valley_dose": 0.00010288559015276154,
+        "mean_peak_window_dose": 0.0006001360801691205,
+        "mean_valley_window_dose": 0.00010775033980846758,
+        "peak_count": 15,
+        "pitch_mean_mm": 3.092857142857144,
+        "fwhm_above_local_baseline_mm": [
+          1.1517476455734084,
+          1.167346016807926,
+          1.173930318028198,
+          1.16524998996195,
+          1.1701988593385213,
+          1.1793544739981776,
+          1.176584342335342,
+          1.1681509803572343,
+          1.1828900842707988,
+          1.1583692676216888,
+          1.1576199096238842,
+          1.1753883892451018,
+          1.160185484548661,
+          1.1653823198463868,
+          1.1683030906583731
+        ],
+        "pvdr_point": 5.833043084829041,
+        "pvdr_window": 5.56969083564745,
+        "peak_window_halfwidth_mm": 0.0,
+        "valley_window_halfwidth_mm": 0.2,
+        "pvdr_aggregation": "mean peaks / mean valleys",
+        "zero_valley_policy": "undefined ratios represented as null"
+      }
+    },
+    {
+      "requested_depth_mm": 6.0,
+      "sampled_depth_mm": 6.0,
+      "depth_method": "linear interpolation",
+      "source_indices": [
+        5,
+        6
+      ],
+      "source_centers_mm": [
+        5.5,
+        6.5
+      ],
+      "source_weights": [
+        0.5,
+        0.5
+      ],
+      "pvdr": 3.7962187358777473,
+      "pvdr_window": 3.647567686213652,
+      "mean_peak_dose_Gy": 0.0005201361370324793,
+      "mean_valley_dose_Gy": 0.00013701426951948683,
+      "mean_fwhm_mm": 1.277039804334138,
+      "peak_count": 15,
+      "status": "Resolved",
+      "details": {
+        "peak_positions_mm": [
+          -21.650000000000002,
+          -18.55,
+          -15.450000000000001,
+          -12.450000000000001,
+          -9.25,
+          -6.25,
+          -3.0500000000000003,
+          -0.05,
+          3.1500000000000004,
+          6.15,
+          9.35,
+          12.350000000000001,
+          15.55,
+          18.650000000000002,
+          21.650000000000002
+        ],
+        "valley_positions_mm": [
+          -20.150000000000002,
+          -16.95,
+          -14.05,
+          -10.75,
+          -7.8500000000000005,
+          -4.75,
+          -1.55,
+          1.55,
+          4.75,
+          7.65,
+          10.850000000000001,
+          13.950000000000001,
+          17.05,
+          20.05
+        ],
+        "mean_peak_dose": 0.0005201361370324793,
+        "mean_valley_dose": 0.00013701426951948683,
+        "mean_peak_window_dose": 0.0005201361370324793,
+        "mean_valley_window_dose": 0.0001425980767946777,
+        "peak_count": 15,
+        "pitch_mean_mm": 3.092857142857143,
+        "fwhm_above_local_baseline_mm": [
+          1.2384628037951124,
+          1.2838171909435765,
+          1.2770004836878641,
+          1.2608828960194831,
+          1.2631621595499247,
+          1.2837029558421955,
+          1.2884107605246524,
+          1.2833867715280696,
+          1.294297171794688,
+          1.290902504562264,
+          1.2730689401246806,
+          1.2838439228152119,
+          1.2831924418493728,
+          1.2698392966703267,
+          1.2816267653046474
+        ],
+        "pvdr_point": 3.7962187358777473,
+        "pvdr_window": 3.647567686213652,
+        "peak_window_halfwidth_mm": 0.0,
+        "valley_window_halfwidth_mm": 0.2,
+        "pvdr_aggregation": "mean peaks / mean valleys",
+        "zero_valley_policy": "undefined ratios represented as null"
+      }
+    },
+    {
+      "requested_depth_mm": 7.0,
+      "sampled_depth_mm": 7.0,
+      "depth_method": "linear interpolation",
+      "source_indices": [
+        6,
+        7
+      ],
+      "source_centers_mm": [
+        6.5,
+        7.5
+      ],
+      "source_weights": [
+        0.5,
+        0.5
+      ],
+      "pvdr": 2.5711674099307773,
+      "pvdr_window": 2.47520278400415,
+      "mean_peak_dose_Gy": 0.00045139080876687555,
+      "mean_valley_dose_Gy": 0.00017555870030999972,
+      "mean_fwhm_mm": 1.3965729575940091,
+      "peak_count": 15,
+      "status": "Resolved",
+      "details": {
+        "peak_positions_mm": [
+          -21.650000000000002,
+          -18.55,
+          -15.450000000000001,
+          -12.450000000000001,
+          -9.25,
+          -6.25,
+          -3.0500000000000003,
+          -0.05,
+          3.1500000000000004,
+          6.25,
+          9.35,
+          12.450000000000001,
+          15.55,
+          18.650000000000002,
+          21.650000000000002
+        ],
+        "valley_positions_mm": [
+          -20.35,
+          -17.05,
+          -13.950000000000001,
+          -10.75,
+          -7.75,
+          -4.75,
+          -1.55,
+          1.4500000000000002,
+          4.65,
+          7.65,
+          10.950000000000001,
+          13.950000000000001,
+          17.150000000000002,
+          20.150000000000002
+        ],
+        "mean_peak_dose": 0.00045139080876687555,
+        "mean_valley_dose": 0.00017555870030999972,
+        "mean_peak_window_dose": 0.00045139080876687555,
+        "mean_valley_window_dose": 0.00018236518304033984,
+        "peak_count": 15,
+        "pitch_mean_mm": 3.092857142857144,
+        "fwhm_above_local_baseline_mm": [
+          1.3415908477653886,
+          1.4034921236914144,
+          1.38024640827933,
+          1.4181581821586686,
+          1.3963886340888436,
+          1.4101958074389573,
+          1.3965491426808998,
+          1.3898858587337517,
+          1.4012408468504534,
+          1.4290497163177127,
+          1.3957909662070183,
+          1.4136611529901781,
+          1.3964133804155399,
+          1.381822881133676,
+          1.3941084151582999
+        ],
+        "pvdr_point": 2.5711674099307773,
+        "pvdr_window": 2.47520278400415,
+        "peak_window_halfwidth_mm": 0.0,
+        "valley_window_halfwidth_mm": 0.2,
+        "pvdr_aggregation": "mean peaks / mean valleys",
+        "zero_valley_policy": "undefined ratios represented as null"
+      }
+    },
+    {
+      "requested_depth_mm": 8.0,
+      "sampled_depth_mm": 8.0,
+      "depth_method": "linear interpolation",
+      "source_indices": [
+        7,
+        8
+      ],
+      "source_centers_mm": [
+        7.5,
+        8.5
+      ],
+      "source_weights": [
+        0.5,
+        0.5
+      ],
+      "pvdr": 1.8645271403969144,
+      "pvdr_window": 1.8144956688802205,
+      "mean_peak_dose_Gy": 0.0004017157911904385,
+      "mean_valley_dose_Gy": 0.0002154518335972962,
+      "mean_fwhm_mm": 1.461937173308358,
+      "peak_count": 15,
+      "status": "Resolved",
+      "details": {
+        "peak_positions_mm": [
+          -21.55,
+          -18.55,
+          -15.55,
+          -12.350000000000001,
+          -9.15,
+          -6.25,
+          -3.1500000000000004,
+          0.05,
+          3.1500000000000004,
+          6.25,
+          9.25,
+          12.450000000000001,
+          15.450000000000001,
+          18.650000000000002,
+          21.75
+        ],
+        "valley_positions_mm": [
+          -20.25,
+          -17.05,
+          -13.850000000000001,
+          -10.75,
+          -7.75,
+          -4.75,
+          -1.55,
+          1.4500000000000002,
+          4.65,
+          7.8500000000000005,
+          10.950000000000001,
+          13.950000000000001,
+          17.150000000000002,
+          20.150000000000002
+        ],
+        "mean_peak_dose": 0.0004017157911904385,
+        "mean_valley_dose": 0.0002154518335972962,
+        "mean_peak_window_dose": 0.0004017157911904385,
+        "mean_valley_window_dose": 0.00022139253241554955,
+        "peak_count": 15,
+        "pitch_mean_mm": 3.092857142857144,
+        "fwhm_above_local_baseline_mm": [
+          1.461298647633349,
+          1.4576785151192801,
+          1.4834130377490542,
+          1.4978458470403293,
+          1.4403688155727803,
+          1.4724138573145673,
+          1.4657172405708052,
+          1.462827433765359,
+          1.4724573239279586,
+          1.4908955037847553,
+          1.3767159579924897,
+          1.4425976697683023,
+          1.4513189469853618,
+          1.460935768084937,
+          1.4925730343160417
+        ],
+        "pvdr_point": 1.8645271403969144,
+        "pvdr_window": 1.8144956688802205,
+        "peak_window_halfwidth_mm": 0.0,
+        "valley_window_halfwidth_mm": 0.2,
+        "pvdr_aggregation": "mean peaks / mean valleys",
+        "zero_valley_policy": "undefined ratios represented as null"
+      }
+    }
+  ]
+}
