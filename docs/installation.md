@@ -31,7 +31,7 @@ cd electronflash-simulator
 bash scripts/install.sh
 ```
 
-The clone is about 100 MB. `GIT_LFS_SKIP_SMUDGE=1` stops Git LFS, if it is
+The clone is about 130 MB. `GIT_LFS_SKIP_SMUDGE=1` stops Git LFS, if it is
 installed, from downloading the 450 MB of example mouse and egg CTs during the clone; add
 `--with-ct` to the installer when you want them.
 
